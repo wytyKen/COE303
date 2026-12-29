@@ -7,11 +7,11 @@
 <style>
   :root {
     --bg: #ffffff;
-    --soft: #f7f9fb;
-    --tint: #edf5f4;
+    --soft: #f6f8fa;
+    --tint: #ebf5f3;
     --ink: #162635;
-    --ink2: #495b6b;
-    --ink3: #788996;
+    --ink2: #445666;
+    --ink3: #768794;
     --navy: #14324a;
     --teal: #0b6e66;
     --brick: #a84425;
@@ -39,8 +39,8 @@
     z-index: 20;
   }
   .slide-footer {
-    position: absolute; left: 64px; right: 64px; bottom: 20px; height: 22px;
-    border-top: 1px solid var(--rule); padding-top: 7px;
+    position: absolute; left: 64px; right: 64px; bottom: 18px; height: 22px;
+    border-top: 1px solid var(--rule); padding-top: 6px;
     display: flex; align-items: center; justify-content: space-between;
     font-size: 11.5px; color: var(--ink3); z-index: 15;
   }
@@ -48,7 +48,7 @@
 
   .slide {
     position: absolute; inset: 0;
-    padding: 46px 64px 62px;
+    padding: 44px 64px 60px;
     display: flex; flex-direction: column;
     opacity: 0; pointer-events: none;
     transition: opacity 0.22s ease;
@@ -59,7 +59,7 @@
   /* Header */
   .head {
     border-bottom: 1.5px solid var(--navy);
-    padding-bottom: 14px; margin-bottom: 28px;
+    padding-bottom: 13px; margin-bottom: 26px;
     flex-shrink: 0;
     display: flex; align-items: flex-end; justify-content: space-between; gap: 20px;
   }
@@ -69,34 +69,44 @@
 
   /* Layout: strictly 2 clean blocks per slide */
   .body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 22px; }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; min-height: 0; }
   .grid-l { display: grid; grid-template-columns: 1.18fr 0.82fr; gap: 28px; flex: 1; min-height: 0; }
-  .grid-r { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 28px; flex: 1; min-height: 0; }
+  .grid-r { display: grid; grid-template-columns: 0.84fr 1.16fr; gap: 28px; flex: 1; min-height: 0; }
 
   .box {
     background: var(--soft);
     border: 1px solid var(--rule);
     border-radius: 6px;
-    padding: 22px 26px;
+    padding: 24px 28px;
     display: flex; flex-direction: column; min-height: 0;
   }
   .box.plain { background: var(--bg); }
   .box-h {
-    font-size: 15px; font-weight: 700; color: var(--navy);
-    margin-bottom: 14px;
+    font-size: 15.5px; font-weight: 700; color: var(--navy);
+    margin-bottom: 16px;
     display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
   }
   .box-h span { font-size: 12px; font-weight: 400; color: var(--ink3); }
 
-  /* Clean academic table */
-  table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+  /* Big hero figure inside right-side insight blocks */
+  .hero-num {
+    font-size: 56px; font-weight: 700; line-height: 1.05;
+    letter-spacing: -0.025em; font-variant-numeric: tabular-nums;
+    color: var(--navy);
+  }
+  .hero-num.teal { color: var(--teal); }
+  .hero-num.brick { color: var(--brick); }
+  .hero-num small { font-size: 22px; font-weight: 500; color: var(--ink3); margin-left: 4px; }
+  .hero-lbl { font-size: 15px; font-weight: 700; color: var(--ink); margin-top: 8px; }
+
+  /* Clean readable table */
+  table.tbl { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
   table.tbl th {
     background: var(--navy); color: #ffffff;
     font-weight: 600; text-align: left;
     padding: 9px 12px; font-size: 12.5px;
   }
   table.tbl td {
-    padding: 9.5px 12px;
+    padding: 10px 12px;
     border-bottom: 1px solid var(--rule2);
     color: var(--ink); line-height: 1.48;
   }
@@ -104,10 +114,9 @@
   table.tbl tbody tr.hl td { background: var(--tint); font-weight: 700; color: var(--navy); }
   table.tbl tbody tr.warn td { background: var(--brick-bg); font-weight: 700; }
   table.tbl th.r, table.tbl td.r { text-align: right; }
-  table.tbl th.c, table.tbl td.c { text-align: center; }
 
-  /* Concise bullet list */
-  ul.pts { list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 15px; line-height: 1.65; color: var(--ink2); }
+  /* Bullet points */
+  ul.pts { list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 15.5px; line-height: 1.65; color: var(--ink2); }
   ul.pts li { position: relative; padding-left: 16px; }
   ul.pts li::before {
     content: ""; position: absolute; left: 0; top: 10px;
@@ -117,24 +126,33 @@
 
   .foot-note {
     margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule2);
-    font-size: 13px; line-height: 1.6; color: var(--ink2);
+    font-size: 13.5px; line-height: 1.6; color: var(--ink2);
   }
   .foot-note strong { color: var(--navy); }
 
+  /* 5-batch strip (Slide 6) */
+  .batch-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 4px 0 18px; }
+  .batch-cell {
+    background: var(--tint); border: 1px solid #bddbd7; border-radius: 5px;
+    padding: 12px 6px; text-align: center;
+  }
+  .batch-cell .bn { font-size: 11.5px; color: var(--ink3); font-family: var(--mono); }
+  .batch-cell .br { font-size: 15px; font-weight: 700; color: var(--teal); margin-top: 4px; }
+
   /* Cover */
-  .cover { padding: 68px 76px 66px; justify-content: space-between; }
+  .cover { padding: 68px 76px 64px; justify-content: space-between; }
   .cover-top {
     display: flex; justify-content: space-between;
     border-bottom: 1px solid var(--rule); padding-bottom: 14px;
-    font-size: 13.5px; color: var(--ink2);
+    font-size: 14px; color: var(--ink2);
   }
   .cover-top strong { color: var(--teal); }
-  .cover-h1 { font-size: 42px; font-weight: 700; color: var(--navy); line-height: 1.28; letter-spacing: -0.015em; }
+  .cover-h1 { font-size: 44px; font-weight: 700; color: var(--navy); line-height: 1.26; letter-spacing: -0.015em; }
   .cover-en { margin-top: 12px; font-size: 17.5px; color: var(--ink3); }
   .cover-lead {
     margin-top: 28px; padding: 16px 22px;
     background: var(--soft); border-left: 3.5px solid var(--navy);
-    font-size: 15.5px; line-height: 1.72; color: var(--ink2); max-width: 960px;
+    font-size: 16.5px; line-height: 1.7; color: var(--ink2); max-width: 960px;
   }
   .cover-strip {
     display: grid; grid-template-columns: repeat(4, 1fr);
@@ -143,7 +161,7 @@
   .cover-strip > div { padding: 16px 18px 16px 0; }
   .cover-strip > div + div { padding-left: 20px; border-left: 1px solid var(--rule); }
   .cover-strip .k { font-size: 12px; font-weight: 700; color: var(--teal); margin-bottom: 6px; }
-  .cover-strip .v { font-size: 14px; color: var(--ink); line-height: 1.55; }
+  .cover-strip .v { font-size: 14.5px; color: var(--ink); line-height: 1.55; }
 
   /* Unified 3-column band (Slide 11) */
   .band-3 {
@@ -151,11 +169,11 @@
     background: var(--soft); border: 1px solid var(--rule); border-top: 3px solid var(--navy);
     border-radius: 6px; flex: 1;
   }
-  .band-3 > div { padding: 26px 26px; display: flex; flex-direction: column; gap: 12px; }
+  .band-3 > div { padding: 28px 28px; display: flex; flex-direction: column; gap: 12px; }
   .band-3 > div + div { border-left: 1px solid var(--rule); }
-  .band-3 .ck { font-size: 12.5px; font-weight: 700; color: var(--teal); }
-  .band-3 .ch { font-size: 17.5px; font-weight: 700; color: var(--navy); line-height: 1.4; }
-  .band-3 .cp { font-size: 14px; line-height: 1.7; color: var(--ink2); }
+  .band-3 .ck { font-size: 13px; font-weight: 700; color: var(--teal); }
+  .band-3 .ch { font-size: 19px; font-weight: 700; color: var(--navy); line-height: 1.38; }
+  .band-3 .cp { font-size: 14.5px; line-height: 1.72; color: var(--ink2); }
 
   .dark-bar {
     background: var(--navy); color: #eef3f7;
@@ -163,8 +181,8 @@
     display: flex; align-items: center; justify-content: space-between; gap: 28px;
     flex-shrink: 0;
   }
-  .dark-bar .dl { font-size: 12px; font-weight: 700; color: #8ad6cf; margin-bottom: 5px; }
-  .dark-bar .dt { font-size: 14.5px; line-height: 1.62; color: #e4edf3; }
+  .dark-bar .dl { font-size: 12.5px; font-weight: 700; color: #8ad6cf; margin-bottom: 4px; }
+  .dark-bar .dt { font-size: 15px; line-height: 1.62; color: #e6eff5; }
 
   code { font-family: var(--mono); font-size: 0.92em; background: #edf2f5; padding: 1px 5px; border-radius: 3px; color: var(--navy); }
   .ok { color: var(--teal); font-weight: 700; }
@@ -173,7 +191,7 @@
 
   /* Subtle hover controls */
   .hud {
-    position: absolute; right: 64px; bottom: 50px;
+    position: absolute; right: 64px; bottom: 48px;
     display: flex; gap: 4px; padding: 4px 6px;
     background: rgba(20, 50, 74, 0.92); border-radius: 6px;
     z-index: 30; opacity: 0; transition: opacity 0.2s;
@@ -184,10 +202,10 @@
   .hud kbd { font: 10.5px var(--mono); color: #8ad6cf; margin-left: 4px; }
 
   .notes {
-    position: absolute; left: 64px; right: 64px; bottom: 50px;
+    position: absolute; left: 64px; right: 64px; bottom: 48px;
     background: rgba(20, 38, 53, 0.96); color: #edf3f7;
     border-left: 3.5px solid #5ac4ba; border-radius: 4px;
-    padding: 14px 20px; font-size: 14px; line-height: 1.72;
+    padding: 15px 22px; font-size: 14.5px; line-height: 1.78;
     z-index: 25; display: none; box-shadow: 0 12px 30px rgba(0,0,0,0.3);
   }
   .notes.open { display: block; }
@@ -210,9 +228,9 @@
 <div class="stage" id="stage">
   <div class="top-rule"></div>
 
-  <!-- ==================== 01 COVER (2 blocks) ==================== -->
-  <section class="slide cover active" data-title="封面" data-src="COE303 课程项目 · 闭卷 HotpotQA · deepseek-flash（温度 0）"
-    data-notes="各位老师、同学好。下面汇报 COE303 课程项目成果，题目为《面向持久化大语言模型多智能体系统的失败感知选择性适配》。本项目全程仅使用 API 与本地 CPU，不训练基座参数，在闭卷 HotpotQA 上完成五项机制复现与选择性适配设计，系统评估了失败归因、角色更新、持久化记忆与单步修复的实际效果与开销。">
+  <!-- ==================== 01 COVER ==================== -->
+  <section class="slide cover active" data-title="封面" data-src="COE303 课程项目 · 闭卷 HotpotQA · deepseek-flash（温度 0）· 仅 API 与 CPU，不训练基座"
+    data-notes="各位老师好，我的项目研究的是大语言模型多智能体系统的失败感知选择性适配。简单来说，当多个 AI 合作完成问答任务并出错时，我们希望找到出错的那个 AI，针对性地改进它，检验系统下次表现能否变好、额外开销是否划算。">
     <div class="cover-top">
       <span><strong>COE303</strong> · 多智能体算法研究课程项目汇报</span>
       <span>2026 年 12 月</span>
@@ -222,27 +240,27 @@
       <h1 class="cover-h1">面向持久化大语言模型多智能体系统的<br>失败感知选择性适配</h1>
       <div class="cover-en">Failure-Aware Selective Adaptation for Persistent LLM Multi-Agent Systems</div>
       <div class="cover-lead">
-        在闭卷 HotpotQA 四角色协作链上完成五项多智能体机制复现与选择性适配设计，仅使用模型 API 与本地 CPU、不训练基座参数，系统评测归因定位、角色更新、跨批记忆与单步挽回的效果与成本。
+        多个 AI 协作答错后，定位责任角色并只改进对应模块，在闭卷多跳问答（HotpotQA）上系统检验“找出错因 → 改变决策 → 真正修好答案”的实际收益与开销。
       </div>
     </div>
 
     <div class="cover-strip">
-      <div><div class="k">复现范围</div><div class="v">Who&amp;When · ErrorProbe<br>Textual BP · MaAS · MNL</div></div>
-      <div><div class="k">任务与模型</div><div class="v">闭卷 HotpotQA<br>deepseek-flash（T = 0）</div></div>
-      <div><div class="k">核心实测</div><div class="v">1,800 次同题对照 · 96 题流<br>72 对双故障 · 196 条单步修复</div></div>
-      <div><div class="k">离线复核</div><div class="v">24 项单元测试<br>2,081 条响应零密钥重放</div></div>
+      <div><div class="k">复现方法</div><div class="v">5 种代表机制 + 原创 FASA</div></div>
+      <div><div class="k">运行约束</div><div class="v">仅 API 与 CPU · 零参数训练</div></div>
+      <div><div class="k">实测规模</div><div class="v">1,800 次对照 · 96 题流 · 196 条修复</div></div>
+      <div><div class="k">离线复核</div><div class="v">24 项单测 · 2,081 条响应留痕</div></div>
     </div>
   </section>
 
-  <!-- ==================== 02 FRAMEWORK (2 blocks) ==================== -->
-  <section class="slide" data-title="研究框架与复现范围" data-src="报告第 1 页 · 闭卷不读取证据段落，按归一化 EM 与官方词级 F1 评分"
-    data-notes="主系统为分解、求解、编辑、验证四角色闭卷链。批末由归因模块定位失败角色，驱动选择性提示词改写或失败笔记写入。下表列出五项论文机制的复现内容与简化边界。">
+  <!-- ==================== 02 FRAMEWORK ==================== -->
+  <section class="slide" data-title="研究框架与分工" data-src="报告第 1 页 · 复现 Who&amp;When (ICML'25)、ErrorProbe (arXiv'26)、Textual BP (ACL'26F)、MaAS (ICML'25)、MNL (arXiv'26)"
+    data-notes="我们让四个 AI 分工合作，分别负责拆解问题、回答问题、整理答案和检查答案。围绕这个流程，我们复现了五种已有方法，并设计了自己的 FASA 策略，让系统根据过去的错误，决定下一次应该改进哪一个角色。">
     <div class="head">
       <div>
-        <div class="sec">一、研究框架与复现范围</div>
-        <h2 class="title">四角色闭卷问答链与五项机制级复现</h2>
+        <div class="sec">一、系统流程与研究范围</div>
+        <h2 class="title">四角色分工协作链与五项机制复现</h2>
       </div>
-      <div class="meta">API + CPU · 零基座参数训练</div>
+      <div class="meta">闭卷 HotpotQA · 按归一化 EM 与 F1 评分</div>
     </div>
 
     <div class="body">
@@ -250,106 +268,101 @@
         <svg id="archSvg" viewBox="0 0 1100 124" width="1100" height="124"></svg>
       </div>
 
-      <div class="box plain" style="padding: 16px 20px; flex: 1;">
+      <div class="box plain" style="padding: 16px 22px; flex: 1;">
         <div class="box-h" style="margin-bottom: 10px;">
-          <span>机制复现矩阵</span>
-          <span>原创方法：FASA 选择角色更新 · FASA-M 过滤记忆来源</span>
+          <span>复现的五种已有方法与本项目设计</span>
+          <span>均为 API + CPU 机制级复现</span>
         </div>
         <table class="tbl">
           <thead>
-            <tr><th style="width:24%;">机制与论文</th><th style="width:43%;">本项目实现</th><th style="width:33%;">简化边界</th></tr>
+            <tr><th style="width:24%;">方法</th><th style="width:44%;">核心作用</th><th style="width:32%;">本项目实现边界</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>Who&amp;When</strong>（ICML'25）</td><td>整份日志、逐步判错、隐去内容 + 72 对双故障</td><td>首个 EM 失败作代理标签</td></tr>
-            <tr><td><strong>ErrorProbe</strong>（arXiv'26）</td><td>MAST 分类 + 逆向回溯 + Investigator/Arbiter</td><td>无代码沙盒，闭卷语义核查</td></tr>
-            <tr><td><strong>Textual BP</strong>（ACL'26F）</td><td>失败批评与单轮改写，拆分四角色组合消融</td><td>固定静态链，单轮改写</td></tr>
-            <tr><td><strong>MaAS</strong>（ICML'25）</td><td>按题难度路由至轻/中/深三种手工子图</td><td>手工子图，未训练超网</td></tr>
-            <tr><td><strong>MNL</strong>（arXiv'26）</td><td>失败聚类入册、落盘、词面 top-3 跨批追加</td><td>词面检索，未做笔记淘汰</td></tr>
+            <tr><td><strong>Who&amp;When</strong></td><td>读失败日志，判断出错角色与步骤</td><td>整份日志、逐步判错与同题平衡对照</td></tr>
+            <tr><td><strong>ErrorProbe</strong></td><td>按错误分类做逆向排查与双角色裁决</td><td>闭卷语义排查，不接外部代码沙盒</td></tr>
+            <tr><td><strong>Textual BP</strong></td><td>根据错题批评并改写角色提示词</td><td>固定四角色链，单轮改写与组合消融</td></tr>
+            <tr><td><strong>MaAS</strong></td><td>按问题难度分流，简单题走更短路径</td><td>三种手工子图路由，计入路由开销</td></tr>
+            <tr><td><strong>MNL / FASA</strong></td><td>整理错题本跨批注入；按归因选角色更新</td><td>词面检索 top-3；批末仅用自身反馈</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 03 NATURAL ATTRIBUTION (2 blocks) ==================== -->
-  <section class="slide" data-title="自然失败归因评估" data-src="报告第 2 页 · 主批次 45 条 + 补充批次 30 条 = 75 条可评分自然失败"
-    data-notes="在 75 条自然失败中，整份日志判官准确率 73.3%，优于逐步判错的 38.7%，但低于固定选求解器的 97.3%。原因在于 73 条均由求解器先错，其余 2 条编辑器标签来自求解器长度截断输出为空。自然样本无法区分判官对不同角色的判别力。">
+  <!-- ==================== 03 NATURAL ATTRIBUTION ==================== -->
+  <section class="slide" data-title="自然失败归因" data-src="报告第 2 页 · 主批次 45 条 + 补充批次 30 条 = 75 条可评分自然失败"
+    data-notes="我们首先让 AI 阅读失败记录来判断是谁出了错，准确率达到了 73%。但有意思的是，如果什么都不看、每次都猜求解器出错，准确率反而高达 97%。因为 75 条里 73 条都是求解器先错，所以这个结果还不能说明 AI 真的会分析错误。">
     <div class="head">
       <div>
-        <div class="sec">二、失败归因评估（自然失败）</div>
-        <h2 class="title">自然失败中，三类判官准确率均未超过固定选求解器</h2>
+        <div class="sec">二、自然失败样本归因</div>
+        <h2 class="title">读日志判断准确率为 73.3%，低于固定猜求解器的 97.3%</h2>
       </div>
-      <div class="meta">75 条可评分自然失败</div>
+      <div class="meta">75 条自然失败轨迹</div>
     </div>
 
     <div class="body">
       <div class="grid-l">
         <div class="box plain">
-          <div class="box-h"><span>四类方法角色与步骤命中率</span><span>步骤编号从 0 开始</span></div>
-          <svg id="natSvg" viewBox="0 0 600 280" width="100%" style="flex:1;"></svg>
-          <div class="foot-note">步骤 ±1 命中率：固定选求解器 <strong>100.0%</strong> · 隐去内容 92.0% · 整份日志 78.7% · 逐步判错 60.0%。</div>
+          <div class="box-h"><span>四类归因方法的准确率对比</span><span>步骤 ±1：固定 100% · 日志 78.7%</span></div>
+          <svg id="natSvg" viewBox="0 0 600 300" width="100%" style="flex:1;"></svg>
         </div>
 
         <div class="box">
-          <div class="box-h"><span>分布偏差成因</span></div>
-          <ul class="pts" style="margin-top: 8px;">
-            <li><strong>多数类主导：</strong>75 条可评分失败中，73 条由求解器率先答错。</li>
-            <li><strong>截断导致空值：</strong>仅有的 2 条编辑器标签均源于求解器触及长度上限、输出为空，评分规则跳过空值所致。</li>
-            <li><strong>判别盲区：</strong>两种日志判官均未命中这 2 条编辑器标签；若将截断计为首错，全部 77 条失败均指向求解器。</li>
+          <div class="box-h"><span>为什么固定猜测反而更高</span></div>
+          <div style="margin: 10px 0 22px;">
+            <div class="hero-num">73 <small>/ 75 条</small></div>
+            <div class="hero-lbl">自然失败由求解器率先答错</div>
+          </div>
+          <ul class="pts">
+            <li>剩余 <strong>2 条</strong>“编辑器错误”也是因为求解器输出超长被截断为空。</li>
+            <li>自然失败高度集中在单一角色，无法测出 AI 能否分辨不同错误来源。</li>
           </ul>
-          <div class="foot-note"><strong>结论：</strong>自然样本高度偏斜，需构造角色比例均衡的同题双故障单独检验判官能力。</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 04 MATCHED ATTRIBUTION (2 blocks) ==================== -->
-  <section class="slide" data-title="同题双故障归因对照" data-src="报告第 3 页 · results/review/matched_summary.json · 已删除参考答案、版本与评分理由"
-    data-notes="筛选 72 道同题双故障（求解错与编辑错各 72 条），遮蔽参考答案、版本和评分理由。日志判官总命中 81/144，高于固定猜测 72/144（p = 0.035），但求解器召回 94.4%、编辑器召回仅 18.1%，52 条编辑错仍被归给求解器。">
+  <!-- ==================== 04 MATCHED ATTRIBUTION ==================== -->
+  <section class="slide" data-title="同题双故障归因" data-src="报告第 3 页 · matched_summary.json · 已遮蔽参考答案、提示词版本与评分理由 · 符号检验 p = 0.035"
+    data-notes="为了解决这个问题，我们给同一道题准备了两种失败情况：一种是求解器答错了，另一种是编辑器把正确答案改错了，两类各 72 条。结果发现，AI 能识别出 94% 的求解器错误，却只能识别出 18% 的编辑器错误，72 条编辑错里有 52 条还是被判给了求解器。">
     <div class="head">
       <div>
-        <div class="sec">三、失败归因评估（平衡对照）</div>
-        <h2 class="title">72 对同题双故障中，日志判官对编辑器召回率仅 18.1%</h2>
+        <div class="sec">三、同题双故障平衡对照</div>
+        <h2 class="title">AI 识别出 94.4% 的求解器错误，仅识别出 18.1% 的编辑器错误</h2>
       </div>
-      <div class="meta">144 条轨迹 · 两类角色 1:1 平衡</div>
+      <div class="meta">72 对同题双故障（共 144 条）</div>
     </div>
 
     <div class="body">
       <div class="grid-l">
         <div class="box plain">
-          <div class="box-h"><span>整份日志判官分角色召回与误判分布</span><span>各 72 条同题轨迹</span></div>
-          <svg id="matchedSvg" viewBox="0 0 600 165" width="100%" style="margin: 8px 0 18px;"></svg>
-          <table class="tbl" style="margin-top: auto;">
-            <thead>
-              <tr><th>真实首错</th><th class="c">判求解</th><th class="c">判编辑</th><th class="c">判验证</th><th class="c">其他</th><th class="r">召回率</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>求解器先错</td><td class="c ok">68</td><td class="c">1</td><td class="c">2</td><td class="c">1</td><td class="r ok">94.4%</td></tr>
-              <tr class="warn"><td>编辑器改错</td><td class="c">52</td><td class="c">13</td><td class="c">6</td><td class="c">1</td><td class="r">18.1%</td></tr>
-            </tbody>
-          </table>
+          <div class="box-h"><span>日志判官对两类错误的识别率</span><span>已隐藏标准答案与提示词版本</span></div>
+          <svg id="matchedSvg" viewBox="0 0 600 265" width="100%" style="flex:1;"></svg>
+          <div class="foot-note">总体命中：日志判官 <strong>81 / 144（56.3%）</strong>，固定猜求解器 <strong>72 / 144（50.0%）</strong>。</div>
         </div>
 
         <div class="box">
-          <div class="box-h"><span>协议与统计结论</span></div>
-          <ul class="pts" style="margin-top: 8px;">
-            <li><strong>遮蔽协议：</strong>删除参考答案、提示词版本与评分理由，统一输出格式。</li>
-            <li><strong>总体对比：</strong>日志判官命中 <strong>81/144（56.3%）</strong>，固定选求解器 <strong>72/144（50.0%）</strong>。</li>
-            <li><strong>按题配对：</strong>12 题全中、57 题中一、3 题全错；相对固定猜测 12 胜 57 平 3 负，双侧符号检验 <strong>p = 0.035</strong>。</li>
+          <div class="box-h"><span>显著的角色偏向</span></div>
+          <div style="margin: 10px 0 22px;">
+            <div class="hero-num brick">52 <small>/ 72 条</small></div>
+            <div class="hero-lbl">编辑器改错仍被判给求解器</div>
+          </div>
+          <ul class="pts">
+            <li>即使人为把两类错误调成 <strong>1:1 平衡</strong>，判官仍强烈倾向归因给求解器。</li>
+            <li>按题配对仅 12 题两条全中、57 题中一条、3 题全错。</li>
           </ul>
-          <div class="foot-note"><strong>结论：</strong>平衡角色后判官仍存在显著求解器偏斜，72 条编辑器错误中有 <strong class="bad">52 条</strong>被归给求解器。</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 05 CONTROLS (2 blocks) ==================== -->
-  <section class="slide" data-title="同题六组对照与下游编辑" data-src="报告第 6 页 · results/controls/ctl_seed{99,202,303}_*.jsonl · 300 题次 × 6 条件"
-    data-notes="在 300 个题次上运行六组对照共 1,800 次。两角色更新使总 token 增加 92.2%，最终仅多对 1 题，翻转幅度与原样重跑接近。直接提供标准答案给求解器时，编辑后仍有 76 题失去精确匹配；而求解器全错时，编辑器仍救回 139 题。">
+  <!-- ==================== 05 CONTROLS ==================== -->
+  <section class="slide" data-title="同题六组对照" data-src="报告第 6 页 · 300 题次 × 6 条件 = 1,800 次运行 · 两角色更新总 token 637,675 → 1,225,547"
+    data-notes="我们又做了六组对照实验，发现同时修改两个角色的提示词后，模型消耗的 token 几乎翻倍，却只多答对了一道题。另外，即使直接给求解器标准答案，编辑器也会把其中 76 道题改到无法匹配标准答案；反过来求解器全错时编辑器也能救回 139 题。这说明前面答对了，最后也不一定能得分。">
     <div class="head">
       <div>
-        <div class="sec">四、受控诊断实验（1,800 次运行）</div>
-        <h2 class="title">同题六组对照显示，下游编辑显著改变最终精确匹配</h2>
+        <div class="sec">四、六组同题对照（1,800 次运行）</div>
+        <h2 class="title">改两个角色成本近翻倍仅多对 1 题；编辑器显著改写最终得分</h2>
       </div>
       <div class="meta">300 题次 × 6 条件</div>
     </div>
@@ -357,211 +370,191 @@
     <div class="body">
       <div class="grid-l">
         <div class="box plain">
-          <div class="box-h"><span>六组条件编辑前后正确数汇总（N = 300）</span><span>升降相对基线</span></div>
-          <table class="tbl">
-            <thead>
-              <tr><th>条件</th><th class="r">求解对</th><th class="r">最终对</th><th class="r">EM</th><th class="c">升/降</th><th class="r">F1</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>同日基线 A</td><td class="r">144</td><td class="r">147</td><td class="r">49.0%</td><td class="c">参照</td><td class="r">61.7%</td></tr>
-              <tr><td>原样重跑 A2</td><td class="r">145</td><td class="r">145</td><td class="r">48.3%</td><td class="c">13/15</td><td class="r">61.3%</td></tr>
-              <tr class="hl"><td>两角色更新 B</td><td class="r">148</td><td class="r">148</td><td class="r">49.3%</td><td class="c">14/13</td><td class="r">62.6%</td></tr>
-              <tr><td>直接猜测</td><td class="r">145</td><td class="r">149</td><td class="r">49.7%</td><td class="c">16/14</td><td class="r">63.3%</td></tr>
-              <tr><td>固定错误 NEG</td><td class="r">0</td><td class="r">139</td><td class="r">46.3%</td><td class="c">13/21</td><td class="r">60.7%</td></tr>
-              <tr class="warn"><td>标准答案 ORACLE</td><td class="r">300</td><td class="r">224</td><td class="r">74.7%</td><td class="c">79/2</td><td class="r">86.2%</td></tr>
-            </tbody>
-          </table>
-          <div class="foot-note">两角色更新总 token 增长 <strong>92.2%</strong>（637k → 1,226k），最终仅多答对 1 题；原样重跑亦产生 28 题对错翻转。</div>
+          <div class="box-h"><span>编辑前（求解器）到编辑后（最终输出）正确数变化</span><span>满分 300 题</span></div>
+          <svg id="ctrlSvg" viewBox="0 0 620 290" width="100%" style="flex:1;"></svg>
         </div>
 
         <div class="box">
-          <div class="box-h"><span>编辑环节的双向改写效应</span><span>○ 编辑前 → ● 编辑后</span></div>
-          <svg id="ctrlSvg" viewBox="0 0 430 190" width="100%" style="margin: 8px 0 14px;"></svg>
-          <ul class="pts" style="font-size: 14px; gap: 12px;">
-            <li><strong>精确匹配损耗（−76）：</strong>标准答案经编辑缩写或极性翻转（如 <code>William Jefferson Clinton</code> → <code>Bill Clinton</code>）。</li>
-            <li><strong>独立纠错（+139）：</strong>求解器全错时编辑器仍救回 139 题。定位上游错误不等于最终可保住正确结果。</li>
+          <div class="box-h"><span>三项核心对比</span></div>
+          <ul class="pts" style="margin-top: 6px; gap: 22px;">
+            <li><strong>改提示词性价比极低：</strong>两角色更新总 token 增加 <strong class="bad">92.2%</strong>，最终仅比基线多答对 <strong>1 题</strong>（147 → 148）。</li>
+            <li><strong>编辑会改丢正确匹配：</strong>直接给求解器标准答案（300/300），编辑后仍流失 <strong class="bad">76 题</strong>（如全称缩写为简称）。</li>
+            <li><strong>编辑也会独立救回：</strong>强制求解器全错（0/300），编辑器仍救回 <strong class="ok">139 题</strong>；上游答对不等于最终得分。</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 06 SELECTIVE UPDATE (2 blocks) ==================== -->
-  <section class="slide" data-title="独立新题流：选择性角色更新" data-src="报告第 8 页 · results/review/stream_summary.json · 排除 909 道历史题后抽取 96 题"
-    data-notes="在独立 96 题顺序流中，首批 16 题初始化，后五批 80 题计分。归因策略 50 票中有 47 票指向求解器，五批全选求解器。结果与固定改求解器逐题一致、均答对 30 题，但多花 34,699 token，开销增加 67%。">
+  <!-- ==================== 06 SELECTIVE UPDATE ==================== -->
+  <section class="slide" data-title="选择性角色更新" data-src="报告第 8 页 · stream_summary.json · 独立 96 题（后 80 题评分）· 固定策略相对 A 的 p ≥ 0.25"
+    data-notes="接下来，我们在 96 道全新题目上让系统自己决定每一批应该改进哪个角色。结果连续五批任务，它每次都选择了求解器，50 票里有 47 票指向求解器。最终和直接固定改进求解器一样，都答对了 30 道题，却额外消耗了 67% 的 token。">
     <div class="head">
       <div>
-        <div class="sec">五、独立新题顺序实测（选择性角色更新）</div>
-        <h2 class="title">96 题顺序流中，归因选择与固定改求解输出一致、开销增 67%</h2>
+        <div class="sec">五、独立新题顺序流（选择性更新）</div>
+        <h2 class="title">连续五批全选求解器：答对数相同，token 额外多花 67%</h2>
       </div>
       <div class="meta">首批 16 题初始化 · 后 5 批 80 题评分</div>
     </div>
 
     <div class="body">
-      <div class="grid-l">
-        <div class="box plain">
-          <div class="box-h"><span>六种更新策略对比（80 题评分集）</span><span>含首批与归因开销</span></div>
-          <table class="tbl">
-            <thead>
-              <tr><th>策略</th><th class="r">答对/80</th><th class="r">F1</th><th class="r">重试</th><th class="r">总 token</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>保持原配置 A</td><td class="r">28</td><td class="r">49.3%</td><td class="r">0</td><td class="r">39,761</td></tr>
-              <tr class="hl"><td>固定求解器 S</td><td class="r">30</td><td class="r">51.2%</td><td class="r">0</td><td class="r">51,753</td></tr>
-              <tr class="warn"><td>归因选一个 FASA</td><td class="r">30</td><td class="r">51.2%</td><td class="r">0</td><td class="r">86,452</td></tr>
-              <tr><td>固定验证器 V</td><td class="r">31</td><td class="r">54.9%</td><td class="r">15</td><td class="r">123,825</td></tr>
-              <tr><td>两角色都改 B</td><td class="r">31</td><td class="r">54.1%</td><td class="r">12</td><td class="r">132,258</td></tr>
-              <tr><td>随机选一个（各 40）</td><td class="r">32</td><td class="r">54.3%</td><td class="r">8</td><td class="r">88,302</td></tr>
-            </tbody>
-          </table>
-          <div class="foot-note">相对原配置 A，固定 S / V / B 精确检验 p 依次为 0.625、0.250、0.375；随机组仅单次分配。</div>
+      <div class="grid-r">
+        <div class="box">
+          <div class="box-h"><span>归因策略的五批实际选择</span><span>50 票中 47 票指求解器</span></div>
+          <div class="batch-row">
+            <div class="batch-cell"><div class="bn">批 2</div><div class="br">求解</div></div>
+            <div class="batch-cell"><div class="bn">批 3</div><div class="br">求解</div></div>
+            <div class="batch-cell"><div class="bn">批 4</div><div class="br">求解</div></div>
+            <div class="batch-cell"><div class="bn">批 5</div><div class="br">求解</div></div>
+            <div class="batch-cell"><div class="bn">批 6</div><div class="br">求解</div></div>
+          </div>
+          <div style="margin: 10px 0 18px;">
+            <div class="hero-num">30 <small>=</small> 30 <small>/ 80 题</small></div>
+            <div class="hero-lbl">归因选择与固定改进求解器逐题结果完全一致</div>
+          </div>
+          <div class="foot-note">不更新基线为 28 题；归因多调用 50 次判官，多花 <strong class="bad">34,699 token（+67%）</strong>。</div>
         </div>
 
         <div class="box plain">
-          <div class="box-h"><span>答对题数与总 token 分布</span><span>50 票中 47 票指求解器</span></div>
-          <svg id="scatterSvg" viewBox="0 0 440 295" width="100%" style="flex:1;"></svg>
-          <div class="foot-note">五批选择全部指向求解器，归因较固定改求解新增 <strong>50 次调用</strong>与 <strong class="bad">+34,699 token（+67.0%）</strong>。</div>
+          <div class="box-h"><span>六种更新策略的答对题数与总 token 对比</span><span>含首批与归因开销</span></div>
+          <svg id="scatterSvg" viewBox="0 0 600 320" width="100%" style="flex:1;"></svg>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 07 MEMORY & ROUTING (2 blocks) ==================== -->
-  <section class="slide" data-title="失败笔记积累与动态路由" data-src="报告第 7、9 页 · results/review/stream_summary.json, results/maas60_summary.json"
-    data-notes="MNL 笔记从 8 条增至 37 条，后 64 题中 48 题检索改变、14 题答案改变，但总分 29/80 未超冻结首批笔记 30/80。MaAS 60 题路由中 75% 进入中等路径，答对 34 对 32（p = 0.500），仅少 1 次调用、总 token 增 2.3%。">
+  <!-- ==================== 07 MEMORY & ROUTING ==================== -->
+  <section class="slide" data-title="错题本与难度路由" data-src="报告第 7、9 页 · MNL 词面检索 top-3；MaAS 60 题配对检验 p = 0.500"
+    data-notes="我们还尝试让 AI 整理自己的错题本，笔记从 8 条增加到了 37 条，但成绩没有提高，反而比冻结首批笔记少对 1 题。另外，我们也尝试让简单问题少走几个步骤，但判断问题难度本身也需要调用，最后基本没有省下成本。">
     <div class="head">
       <div>
-        <div class="sec">六、失败笔记（MNL）与动态结构路由（MaAS）</div>
-        <h2 class="title">失败笔记扩充与按题动态路由均未呈现稳定净收益</h2>
+        <div class="sec">六、错题本记忆（MNL）与按难度跳步（MaAS）</div>
+        <h2 class="title">错题本增至 37 条未提分；按难度路由未省下成本</h2>
       </div>
-      <div class="meta">MNL 80 题流 · MaAS 60 题配对</div>
+      <div class="meta">MNL 80 题流 · MaAS 60 题对照</div>
     </div>
 
     <div class="body">
       <div class="grid-l">
         <div class="box plain">
-          <div class="box-h"><span>MNL 跨批积累（8 → 37 条）每批命中数</span><span>每批 16 题 · 词面 top-3</span></div>
-          <svg id="mnlSvg" viewBox="0 0 600 255" width="100%" style="flex:1;"></svg>
-          <div class="foot-note">
-            总分：无笔记 <strong>28</strong> · 冻结 8 条 <strong class="ok">30</strong> · 逐批追加 <strong>29</strong> / 80。后 64 题中 48 题检索改变、14 题答案改变（相对冻结 +1/−2）。
-          </div>
+          <div class="box-h"><span>错题本从 8 条增至 37 条，每批答对题数（/ 16）</span><span>总分：无 28 · 冻结 30 · 追加 29</span></div>
+          <svg id="mnlSvg" viewBox="0 0 600 265" width="100%" style="flex:1;"></svg>
+          <div class="foot-note">后 64 题中 <strong>48 题</strong>检索内容确实变化、<strong>14 题</strong>答案改变，但总分未超过冻结初始笔记。</div>
         </div>
 
         <div class="box">
-          <div class="box-h"><span>MaAS 按难度路由（60 题）</span><span>3 种手工子图</span></div>
-          <div style="margin: 6px 0 18px;">
-            <div style="display:flex; height: 28px; border-radius: 3px; overflow: hidden; font-size: 12px; font-weight: 700; color: #fff;">
+          <div class="box-h"><span>按问题难度分流（60 题）</span><span>75% 落入中等路径</span></div>
+          <div style="margin: 4px 0 22px;">
+            <div style="display:flex; height: 30px; border-radius: 3px; overflow: hidden; font-size: 13px; font-weight: 700; color: #fff;">
               <div style="width:13.3%; background: var(--teal); display:flex; align-items:center; justify-content:center;">易 8</div>
               <div style="width:75%; background: var(--navy); display:flex; align-items:center; justify-content:center;">中等路径 45 题（75%）</div>
               <div style="width:11.7%; background: var(--brick); display:flex; align-items:center; justify-content:center;">难 7</div>
             </div>
-            <div style="font-size: 12px; color: var(--ink3); margin-top: 6px;">含路由调用：易 3 次 · 中 4 次 · 难 5 次</div>
           </div>
 
           <table class="tbl" style="margin-bottom: 16px;">
             <thead>
-              <tr><th>执行方式</th><th class="r">答对/60</th><th class="r">调用数</th><th class="r">总 token</th></tr>
+              <tr><th>方式</th><th class="r">答对/60</th><th class="r">调用数</th><th class="r">总 token</th></tr>
             </thead>
             <tbody>
-              <tr><td>固定深链</td><td class="r">32</td><td class="r">240</td><td class="r">137,055</td></tr>
-              <tr class="hl"><td>动态路由</td><td class="r">34</td><td class="r">239</td><td class="r">140,169</td></tr>
+              <tr><td>固定全流程</td><td class="r">32</td><td class="r">240</td><td class="r">137k</td></tr>
+              <tr class="hl"><td>按难度路由</td><td class="r">34</td><td class="r">239</td><td class="r">140k</td></tr>
             </tbody>
           </table>
 
-          <div class="foot-note">相对固定深链为 2 升 0 降（<strong>p = 0.500</strong>）；仅少 1 次调用，总 token 增加 <strong class="bad">2.3%</strong>。</div>
+          <div class="foot-note">判断难度自身占用 1 次调用：仅少调用 <strong>1 次</strong>，总 token 反增 <strong class="bad">2.3%</strong>。</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 08 ERRORPROBE & RECOVERABILITY (2 blocks) ==================== -->
-  <section class="slide" data-title="ErrorProbe 与反事实单步挽回" data-src="报告第 10 页 · results/review/{errorprobe,recoverability}_summary.json · 876 次调用零解析失败"
-    data-notes="在 72 对双故障上复现 ErrorProbe，总命中 81/144、编辑召回 16.7%，与单次日志判官打平且开销放大 3.7 倍。在 196 条失败上做盲态单步修复显示，编辑错挽回率 72.2%，求解错仅 1.4% 与自然流 11.5%。等预算对比中，零诊断成本的答案变化规则在双故障（53/144）与自然流（6/52）上均触及 100% 单步上限。">
+  <!-- ==================== 08 ERRORPROBE & RECOVERABILITY ==================== -->
+  <section class="slide" data-title="深入排查与单步修复" data-src="报告第 10 页 · errorprobe_summary.json (288 次) · recoverability_summary.json (588 次) · 全程不提供标准答案"
+    data-notes="我们进一步用 ErrorProbe 让 AI 更深入地排查错误，但成本增加了将近四倍，准确率仍然停在 81/144。不过，在实际尝试单步修复时我们发现，编辑器改错有 72% 可以直接修好，而求解器错很难靠单步挽回。在 144 条双故障里，只看编辑器有没有改动答案，就能救回 53 条，达到单步修复的全部上限 53 条，在自然失败里同样救回上限的 6/52 条。">
     <div class="head">
       <div>
-        <div class="sec">七、扩展研究一：ErrorProbe 与反事实单步挽回</div>
-        <h2 class="title">闭卷 ErrorProbe 未缓解偏斜；答案变化规则触及单步上限</h2>
+        <div class="sec">七、深入排查（ErrorProbe）与单步修复实测</div>
+        <h2 class="title">深入排查贵 3.7 倍仍打平；答案变化规则救回 53 / 144 条</h2>
       </div>
-      <div class="meta">ErrorProbe 288 次 + 盲态修复 588 次</div>
+      <div class="meta">144 条双故障 + 52 条自然失败单步修复</div>
     </div>
 
     <div class="body">
       <div class="grid-r">
         <div class="box">
-          <div class="box-h"><span>ErrorProbe 归因与单步可挽回性</span></div>
-          <ul class="pts" style="font-size: 14px; gap: 10px; margin-bottom: 18px;">
-            <li><strong>ErrorProbe（72 对）：</strong>总命中 <strong>81/144（56.3%）</strong>，与日志判官打平（p = 1.0）；编辑召回 <strong class="bad">16.7%</strong>，token 增至 <strong class="bad">3.7×</strong>。</li>
-            <li><strong>盲态单步修复：</strong>不提供标准答案，分别测试只修求解器与只修编辑器，可挽回性高度不对称。</li>
+          <div class="box-h"><span>深入排查 vs 单步修复难度</span></div>
+          <ul class="pts" style="font-size: 14.5px; gap: 12px; margin-bottom: 18px;">
+            <li><strong>ErrorProbe（72 对）：</strong>仍命中 <strong>81 / 144</strong>，编辑召回仅 <strong class="bad">16.7%</strong>，token 增至 <strong class="bad">3.7 倍</strong>。</li>
+            <li><strong>盲态单步修复：</strong>不给标准答案，分别只修一个角色，挽回率差距悬殊。</li>
           </ul>
           <table class="tbl">
             <thead>
-              <tr><th>失败样本集</th><th class="r">只修求解</th><th class="r">只修编辑</th></tr>
+              <tr><th>错误类型</th><th class="r">只修求解器</th><th class="r">只修编辑器</th></tr>
             </thead>
             <tbody>
-              <tr class="hl"><td>双故障·编辑错（72）</td><td class="r">0.0% (0)</td><td class="r">72.2% (52)</td></tr>
-              <tr><td>双故障·求解错（72）</td><td class="r">1.4% (1)</td><td class="r">0.0% (0)</td></tr>
-              <tr><td>自然新题失败（52）</td><td class="r">11.5% (6)</td><td class="r">0.0% (0)</td></tr>
+              <tr class="hl"><td>编辑改错（72 条）</td><td class="r">0 / 72</td><td class="r">52 / 72 (72.2%)</td></tr>
+              <tr><td>求解答错（72 条）</td><td class="r">1 / 72 (1.4%)</td><td class="r">0 / 72</td></tr>
+              <tr><td>自然失败（52 条）</td><td class="r">6 / 52 (11.5%)</td><td class="r">0 / 52</td></tr>
             </tbody>
           </table>
-          <div class="foot-note">无外部工具时提示词分解无法消除闭卷盲区；编辑失真具备高单步可挽回性。</div>
         </div>
 
         <div class="box plain">
-          <div class="box-h"><span>144 条双故障等预算路由对比（上限 53/144）</span><span>挽回率与单次挽回 token</span></div>
-          <svg id="recSvg" viewBox="0 0 600 260" width="100%" style="flex:1;"></svg>
+          <div class="box-h"><span>144 条双故障单步救回数对比</span><span>单步可挽回上限：53 / 144 条</span></div>
+          <svg id="recSvg" viewBox="0 0 600 265" width="100%" style="flex:1;"></svg>
           <div class="foot-note">
-            <strong>52 条自然失败验证：</strong>固定修求解 6/52 · 固定修编辑 0/52 · <strong class="ok">答案变化规则 6/52（100% 单步上限）</strong>。零诊断成本规则在双分布均达理论单步上限。
+            <strong>说明：</strong>144 条中单步最多可救回 <strong>53 条</strong>，答案变化规则救回全部 <strong>53 / 144 条</strong>（560 tok/次）；52 条自然失败中单步上限为 6 条，该规则同样救回 <strong class="ok">6 / 52 条</strong>。
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 09 TYPES & CASES (2 blocks) ==================== -->
-  <section class="slide" data-title="题型拆解与典型轨迹" data-src="报告第 11 页 · results/review/deep_dive_summary.json · 全部轨迹 ID 可离线核对"
-    data-notes="80 道新题拆解显示，比较题闭卷基线已达 77.8%，主要瓶颈是 62 道桥接题（22.6%），提示词更新增益全落在桥接题。右侧四条真实轨迹依次对应编辑失真挽回、验证器误拒回退、追加笔记修正格式以及自然失败修求解救回。">
+  <!-- ==================== 09 TYPES & CASES ==================== -->
+  <section class="slide" data-title="题型差异与实际案例" data-src="报告第 11 页 · deep_dive_summary.json · 80 题新题流（比较题 18 · 多线索桥接题 62）"
+    data-notes="进一步分析发现，AI 在比较类问题上已经能答对接近八成，但遇到需要串联多条线索的桥接题，正确率就只有两成多。修改提示词带来的提升也全部集中在后一类问题上。右边展示了四个实际的出错和修复案例。">
     <div class="head">
       <div>
-        <div class="sec">八、扩展研究二：题型拆解与典型轨迹</div>
-        <h2 class="title">闭卷误差集中于桥接题，四条轨迹对应四类典型机制</h2>
+        <div class="sec">八、题型差异与实际案例</div>
+        <h2 class="title">比较题答对近八成，多线索桥接题正确率仅两成多</h2>
       </div>
-      <div class="meta">Bridge（62 题）vs Comparison（18 题）</div>
+      <div class="meta">80 道独立新题拆解</div>
     </div>
 
     <div class="body">
       <div class="grid-r">
         <div class="box plain">
-          <div class="box-h"><span>80 题新题流按题型拆解</span><span>官方题型标签</span></div>
-          <svg id="typeSvg" viewBox="0 0 430 270" width="100%" style="flex:1;"></svg>
-          <div class="foot-note">提示词 EM 增益全部来自 <strong>bridge（14 → 16/62）</strong>；验证器更新使 bridge F1 提升 <strong class="ok">+5.6pp</strong>。</div>
+          <div class="box-h"><span>两类题型的闭卷正确率对比</span><span>桥接 62 题 · 比较 18 题</span></div>
+          <svg id="typeSvg" viewBox="0 0 430 275" width="100%" style="flex:1;"></svg>
+          <div class="foot-note">修改提示词带来的正确率提升全部落在 <strong>多线索桥接题（14 → 16 / 62）</strong>。</div>
         </div>
 
-        <div class="box plain" style="padding: 18px 20px;">
-          <div class="box-h"><span>四条真实留痕轨迹案例</span><span>均来自已存档日志</span></div>
+        <div class="box plain" style="padding: 18px 22px;">
+          <div class="box-h"><span>四条实际出错与修复案例</span><span>均来自已留痕轨迹</span></div>
           <table class="tbl" style="flex:1;">
             <thead>
-              <tr><th style="width:18%;">机制类型</th><th style="width:42%;">原始输出与故障表现</th><th style="width:40%;">诊断或干预结果</th></tr>
+              <tr><th style="width:19%;">类型</th><th style="width:41%;">原输出</th><th style="width:40%;">排查或修复结果</th></tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>编辑失真</strong><br><span style="font-size:11px;color:var(--ink3);font-family:var(--mono);">5a778c21</span></td>
-                <td>求解答对 <code>end of the 18th century</code>，编辑改为 <span class="bad">19th century</span></td>
-                <td>日志判官归求解；ErrorProbe 判编辑 FC2，修编辑恢复 <span class="ok">正确</span></td>
+                <td><strong>编辑改错</strong></td>
+                <td>求解正确 <code>end of the 18th century</code>，编辑改为 <span class="bad">19th century</span></td>
+                <td>ErrorProbe 判编辑出错，单步修编辑恢复 <span class="ok">正确</span></td>
               </tr>
               <tr>
-                <td><strong>验证误拒</strong><br><span style="font-size:11px;color:var(--ink3);font-family:var(--mono);">5ae5c8cf</span></td>
-                <td>重试前已答对 <span class="ok">Rockland</span>，B 组验证器判 <code>NOT OK</code></td>
-                <td>补跑重试改为 <span class="bad">Union, Maine</span> 并被放行</td>
+                <td><strong>验证误拒</strong></td>
+                <td>重试前已答对 <span class="ok">Rockland</span>，验证器判不通过</td>
+                <td>重试后反而改为 <span class="bad">Union, Maine</span> 并放行</td>
               </tr>
               <tr>
-                <td><strong>笔记精简</strong><br><span style="font-size:11px;color:var(--ink3);font-family:var(--mono);">5ab3fa09</span></td>
-                <td>第 2 批冻结组答 <span class="bad">Herculaneum, 79 AD</span>（EM 错）</td>
-                <td>逐批追加组受新笔记约束精简为 <span class="ok">79 AD</span>（EM 对）</td>
+                <td><strong>笔记纠偏</strong></td>
+                <td>冻结组答 <span class="bad">Herculaneum, 79 AD</span>（不匹配）</td>
+                <td>追加笔记约束格式，精简为 <span class="ok">79 AD</span> 答对</td>
               </tr>
               <tr>
-                <td><strong>求解挽回</strong><br><span style="font-size:11px;color:var(--ink3);font-family:var(--mono);">5ae7a817</span></td>
-                <td>原求解漏看排除条件答 <span class="bad">Sergio Pérez</span></td>
-                <td>修编辑仍错；反事实重做求解纠正为 <span class="ok">Pedro Rodríguez</span></td>
+                <td><strong>求解救回</strong></td>
+                <td>漏看排除词，原求解误答 <span class="bad">Sergio Pérez</span></td>
+                <td>修编辑无效，重做求解纠正为 <span class="ok">Pedro Rodríguez</span></td>
               </tr>
             </tbody>
           </table>
@@ -570,80 +563,80 @@
     </div>
   </section>
 
-  <!-- ==================== 10 AUDIT & VERIFY (2 blocks) ==================== -->
-  <section class="slide" data-title="实验审计与离线复核" data-src="报告第 7、12 页 · STATUS.md · 2,081 条响应支持无密钥离线重放"
-    data-notes="汇总结论前对早期代码与日志做了全面审计，修正了归因样本分布、300 题次重叠、18 条 NOT OK 漏重试、编辑器版本未切换与撤回配置冲突的 tb1 对照共五项问题。全仓库 24 项单测与 2,081 条模型响应可通过单条命令离线复核。">
+  <!-- ==================== 10 AUDIT & VERIFY ==================== -->
+  <section class="slide" data-title="流程审计与离线复核" data-src="报告第 7、12 页 · STATUS.md · 仓库根目录执行 python code/scripts/verify.py"
+    data-notes="为了保证实验结果可信，我们重新检查了整个实验流程，修正了样本重复、验证器漏判重试、提示词版本没有正确切换等问题。所有 2,081 条实验记录都已保存在仓库里，可以在不重新调用付费 API 的情况下一键离线复核。">
     <div class="head">
       <div>
-        <div class="sec">九、实验审计与离线可复核性</div>
-        <h2 class="title">早期实验问题修正记录与零密钥离线复核</h2>
+        <div class="sec">九、实验流程审计与离线复核</div>
+        <h2 class="title">全流程排查修正五项问题，全部记录支持无密钥离线复核</h2>
       </div>
-      <div class="meta">24 项单元测试 · 2,081 条响应</div>
+      <div class="meta">24 项单元测试 · 2,081 条留痕响应</div>
     </div>
 
     <div class="body">
       <div class="box plain" style="flex: 1;">
         <table class="tbl">
           <thead>
-            <tr><th style="width:18%;">核查项</th><th style="width:36%;">早期记录问题</th><th style="width:46%;">修正与复测结果</th></tr>
+            <tr><th style="width:18%;">核查项</th><th style="width:36%;">发现的早期问题</th><th style="width:46%;">修正与复测结果</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>归因分布</strong></td><td>自然失败 73/75 属求解器，总准确率易误读</td><td>构造 72 对平衡双故障，分角色报告召回率（94.4% / 18.1%）</td></tr>
-            <tr><td><strong>样本重叠</strong></td><td>300 题次含跨种子重复与 20 道先导题重叠</td><td>排重保留 279 题；新题流建立 909 题排除清单，零泄漏</td></tr>
-            <tr><td><strong>拒绝重试</strong></td><td>旧代码仅认 <code>WRONG</code>，漏判 18 条 <code>NOT OK</code></td><td>固定前四步补跑 18 条：0 题转对、3 题转错（B 组 148 → 145）</td></tr>
-            <tr><td><strong>编辑器版本</strong></td><td>早期 101 次编辑调用均固定执行 <code>v0</code></td><td>修复后 96 题固定求解复测：普通版 33 vs 压缩版 34（p = 1.0）</td></tr>
-            <tr><td><strong>tb1 对照</strong></td><td>前后配置相同且步骤标签冲突</td><td>撤回旧对照，改为 96 题新题流四角色组合同题消融</td></tr>
+            <tr><td><strong>归因分布</strong></td><td>自然失败几乎全在求解器，总准确率易误导</td><td>补做 72 对同题双故障，分角色报告召回率</td></tr>
+            <tr><td><strong>样本重叠</strong></td><td>早期 300 题次存在跨种子和先导题重复</td><td>事后排重至 279 题；新题流排除全部 909 道旧题</td></tr>
+            <tr><td><strong>拒绝重试</strong></td><td>旧代码漏判 18 条 <code>NOT OK</code>，未触发修复</td><td>固定前四步补跑 18 条：0 题转对、3 题转错</td></tr>
+            <tr><td><strong>编辑版本</strong></td><td>早期编辑调用未真正切换到压缩提示词</td><td>修复后 96 题复测：普通版 33 对 压缩版 34</td></tr>
+            <tr><td><strong>旧对照撤回</strong></td><td>早期一组提示词对照前后配置相同</td><td>撤回旧对照，改用新题流四组合同题消融</td></tr>
           </tbody>
         </table>
       </div>
 
-      <div class="dark-bar" style="font-family: var(--mono); font-size: 13.5px;">
+      <div class="dark-bar" style="font-family: var(--mono); font-size: 14px;">
         <div><span style="color:#8ad6cf;">$</span> <strong>python code/scripts/verify.py</strong></div>
         <div style="color:#d6e3ec;">
-          <span style="color:#7ce0b2;font-weight:700;">24 tests OK</span> · 核心 1,205 条 + 扩展 876 条 = <strong style="color:#fff;">2,081 条响应离线重放</strong> · 无需密钥
+          <span style="color:#7ce0b2;font-weight:700;">24 项单测通过</span> · <strong style="color:#fff;">2,081 条历史响应离线重放</strong> · 无需付费 API
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 11 CONCLUSION (2 blocks) ==================== -->
-  <section class="slide" data-title="研究结论与后续工作" data-src="完整材料：REPORT.md · output/pdf/COE303_FASA.pdf · code/scripts/verify.py"
-    data-notes="总结三点结论：第一，闭卷单模型归因存在角色偏斜，未改变决策时诊断形成纯开销；第二，提示词与词面笔记净收益有限，而编辑失真单步可挽回率达 72.2%，远高于闭卷求解知识错误；第三，零成本答案变化规则在双故障与自然流上均达单步上限。后续将接入外部工具验证并扩展至多任务域。汇报结束，谢谢各位老师和同学。">
+  <!-- ==================== 11 CONCLUSION ==================== -->
+  <section class="slide" data-title="总结与展望" data-src="完整报告：REPORT.md · output/pdf/COE303_FASA.pdf · 仓库：github.com/wytyKen/COE303"
+    data-notes="最后总结一下。我们最初想研究的是如何找到出错的 AI，但实验做下来发现，更重要的问题是找到错误之后能不能真正把它修好。具体有三点发现：第一，分析错误本身也有成本，没改变决策就浪费了；第二，不同角色造成的错误修复难度差别很大；第三，在目前实验中，只看编辑有没有改动答案这种简单规则就能取得很好的修复效果。未来可以加入联网检索和代码工具，进一步提高系统解决问题的能力。我的汇报到此结束，谢谢各位老师。">
     <div class="head">
       <div>
-        <div class="sec">十、研究结论与后续工作</div>
-        <h2 class="title">研究结论：归因收益受限于决策改变与步骤可挽回性</h2>
+        <div class="sec">十、项目总结与后续方向</div>
+        <h2 class="title">比找到出错的 AI 更重要的是，找到后能否真正修好</h2>
       </div>
-      <div class="meta">COE303 · FASA 总结</div>
+      <div class="meta">COE303 课程项目总结</div>
     </div>
 
     <div class="body">
       <div class="band-3">
         <div>
-          <div class="ck">结论一 · 归因偏斜与决策</div>
-          <div class="ch">闭卷判官偏向求解器，未改变决策即形成纯开销</div>
-          <div class="cp">日志判官与 ErrorProbe 在平衡集均命中 81/144，编辑召回不足 20%；96 题自然流五批全选求解器，输出一致但总 token 增加 67%。</div>
+          <div class="ck">发现一 · 诊断也有成本</div>
+          <div class="ch">没有改变后续决策，分析开销就浪费了</div>
+          <div class="cp">闭卷判官强烈偏向求解器；连续五批全选求解器时，结果与固定改进相同，却额外多花 67% token。</div>
         </div>
         <div>
-          <div class="ck">结论二 · 适配收益与可挽回性</div>
-          <div class="ch">提示词与笔记净增益有限，步骤可挽回性高度分化</div>
-          <div class="cp">提示词增益集中在 bridge（+2 题），笔记扩充未超冻结组（29 vs 30）；编辑错单步挽回率 72.2%，远高于求解错（1.4% / 11.5%）。</div>
+          <div class="ck">发现二 · 修复难度分化</div>
+          <div class="ch">编辑改错七成可救，求解知识错很难单步修好</div>
+          <div class="cp">盲态单步修复中，编辑器错误挽回率达 72.2%（52/72），而求解器错误仅 1.4%（双故障）与 11.5%（自然流）。</div>
         </div>
         <div>
-          <div class="ck">结论三 · 轻量结构路由</div>
-          <div class="ch">零诊断成本的答案变化规则在双分布均达单步上限</div>
-          <div class="cp">闭卷 LLM 判官单次挽回成本达 10.2k–33.0k token；仅检测编辑是否改写答案的零成本规则在双故障（53/53，560 tok/次）与自然流（6/6）均触顶。</div>
+          <div class="ck">发现三 · 简单规则够用</div>
+          <div class="ch">只看答案是否被改写，即可救回全部单步可挽回题</div>
+          <div class="cp">零诊断成本的答案变化规则在双故障救回 53/144 条、在自然失败救回 6/52 条，均达到单步修复上限且成本最低。</div>
         </div>
       </div>
 
       <div class="dark-bar">
         <div>
-          <div class="dl">后续工作方向</div>
-          <div class="dt">将外部检索或代码执行工具接入 ErrorProbe 弥补闭卷验证短板，与零成本结构路由串联构建分级适配，并扩展至代码修复与工具调用任务域。</div>
+          <div class="dl">下一步方向</div>
+          <div class="dt">引入联网检索与代码执行工具，补足闭卷场景下的知识与验证短板，并结合轻量结构规则扩展至代码修复等任务。</div>
         </div>
         <div style="text-align:right; flex-shrink:0; border-left: 1px solid rgba(255,255,255,0.2); padding-left: 24px;">
-          <div style="font-size:18px; font-weight:700;">汇报结束</div>
-          <div style="font-size:11.5px; font-family:var(--mono); color:#9eb4c4; margin-top:4px;">REPORT.md · verify.py</div>
+          <div style="font-size:18px; font-weight:700;">谢谢各位老师</div>
+          <div style="font-size:11.5px; font-family:var(--mono); color:#9eb4c4; margin-top:4px;">COE303 · FASA</div>
         </div>
       </div>
     </div>
@@ -679,7 +672,7 @@
 
 <script>
 const NS = 'http://www.w3.org/2000/svg';
-const P = { navy:'#14324a', ink:'#162635', ink2:'#495b6b', ink3:'#788996', teal:'#0b6e66', brick:'#a84425', rule:'#dce4ea', soft:'#eef2f5', grey:'#8a99a6' };
+const P = { navy:'#14324a', ink:'#162635', ink2:'#445666', ink3:'#768794', teal:'#0b6e66', brick:'#a84425', rule:'#dce4ea', soft:'#eef2f5', grey:'#8a99a6' };
 function S(p, tag, a = {}, t) {
   const e = document.createElementNS(NS, tag);
   for (const k in a) e.setAttribute(k, a[k]);
@@ -696,61 +689,62 @@ function mkArrow(svg, id, col) {
 (() => {
   const svg = document.getElementById('archSvg');
   mkArrow(svg, 'a1', P.ink2); mkArrow(svg, 'a2', P.teal);
-  const nodes = [['输入问题','HotpotQA',0,P.ink3],['分解器','decomposer',1,P.navy],['求解器','solver (+笔记)',1,P.teal],['编辑器','editor',1,P.brick],['验证器','verifier',1,P.navy],['最终输出','EM / F1',0,P.ink3]];
-  const w = 148, h = 52, gap = (1100 - w * 6) / 5, y = 8;
+  const nodes = [['输入问题','HotpotQA',0,P.ink3],['拆解问题','分解器 Decomposer',1,P.navy],['回答问题','求解器 Solver',1,P.teal],['整理答案','编辑器 Editor',1,P.brick],['检查答案','验证器 Verifier',1,P.navy],['最终得分','EM / F1',0,P.ink3]];
+  const w = 150, h = 52, gap = (1100 - w * 6) / 5, y = 8;
   nodes.forEach(([cn, en, box, col], i) => {
     const x = i * (w + gap);
     S(svg, 'rect', { x:x+.5, y:y+.5, width:w-1, height:h, rx:4, fill:box?'#f9fbfc':'#fff', stroke:col, 'stroke-width':box?1.5:1, 'stroke-dasharray':box?'none':'4 3' });
-    S(svg, 'text', { x:x+w/2, y:y+23, 'text-anchor':'middle', 'font-size':14.5, 'font-weight':700, fill:box?col:P.ink2 }, cn);
-    S(svg, 'text', { x:x+w/2, y:y+41, 'text-anchor':'middle', 'font-size':11, fill:P.ink3 }, en);
+    S(svg, 'text', { x:x+w/2, y:y+23, 'text-anchor':'middle', 'font-size':15, 'font-weight':700, fill:box?col:P.ink2 }, cn);
+    S(svg, 'text', { x:x+w/2, y:y+41, 'text-anchor':'middle', 'font-size':10.8, fill:P.ink3 }, en);
     if (i < 5) S(svg, 'line', { x1:x+w+5, x2:x+w+gap-5, y1:y+h/2, y2:y+h/2, stroke:P.ink2, 'stroke-width':1.2, 'marker-end':'url(#a1)' });
   });
   const cx = i => i * (w + gap) + w / 2;
   S(svg, 'path', { d:`M${cx(5)},${y+h+4} L${cx(5)},104 L${cx(2)},104 L${cx(2)},${y+h+6}`, fill:'none', stroke:P.teal, 'stroke-width':1.5, 'stroke-dasharray':'5 4', 'marker-end':'url(#a2)' });
-  S(svg, 'rect', { x:cx(2)+75, y:90, width:455, height:24, rx:3, fill:'#edf5f4', stroke:'#b6d8d4' });
-  S(svg, 'text', { x:cx(2)+302, y:106, 'text-anchor':'middle', 'font-size':12.2, 'font-weight':600, fill:P.teal }, '批末反馈：失败轨迹 → 归因定位 → 更新角色提示词 / 追加失败笔记');
+  S(svg, 'rect', { x:cx(2)+85, y:90, width:435, height:24, rx:3, fill:'#ebf5f3', stroke:'#b6d8d4' });
+  S(svg, 'text', { x:cx(2)+302, y:106, 'text-anchor':'middle', 'font-size':12.5, 'font-weight':600, fill:P.teal }, '批末复盘：从错题定位责任角色 → 选择改进谁 / 写入错题本');
 })();
 
 /* Slide 3: Natural Attribution */
 (() => {
   const svg = document.getElementById('natSvg');
   const rows = [
-    ['固定选求解器', '73/75', 97.3, P.navy],
+    ['总猜求解器', '73/75', 97.3, P.navy],
     ['隐去步骤内容', '67/75', 89.3, P.grey],
-    ['整份压缩日志', '55/75', 73.3, P.teal],
-    ['逐步判错', '29/75', 38.7, '#b5c2cc'],
+    ['AI 读完整日志', '55/75', 73.3, P.teal],
+    ['AI 逐步判错', '29/75', 38.7, '#b5c2cc'],
   ];
-  const L = 122, R = 485;
+  const L = 128, R = 478;
   [0, 25, 50, 75, 100].forEach(p => {
     const x = L + (R - L) * p / 100;
-    S(svg, 'line', { x1:x, x2:x, y1:14, y2:240, stroke:P.rule, 'stroke-width':0.7 });
-    S(svg, 'text', { x, y:260, 'text-anchor':'middle', 'font-size':11.5, fill:P.ink3 }, p + '%');
+    S(svg, 'line', { x1:x, x2:x, y1:16, y2:258, stroke:P.rule, 'stroke-width':0.7 });
+    S(svg, 'text', { x, y:280, 'text-anchor':'middle', 'font-size':12, fill:P.ink3 }, p + '%');
   });
   rows.forEach(([n, frac, v, c], i) => {
-    const y = 30 + i * 54;
+    const y = 32 + i * 58;
     const hi = i === 0 || i === 2;
-    S(svg, 'text', { x:0, y:y+18, 'font-size':14, 'font-weight':hi?700:400, fill:hi?P.ink:P.ink2 }, n);
-    S(svg, 'rect', { x:L, y, width:R-L, height:26, rx:3, fill:P.soft });
-    S(svg, 'rect', { x:L, y, width:(R-L)*v/100, height:26, rx:3, fill:c });
-    S(svg, 'text', { x:R+12, y:y+18, 'font-size':13.5, 'font-weight':700, fill:c==='#b5c2cc'?P.ink2:c }, `${v.toFixed(1)}% (${frac})`);
+    S(svg, 'text', { x:0, y:y+20, 'font-size':15, 'font-weight':hi?700:400, fill:hi?P.ink:P.ink2 }, n);
+    S(svg, 'rect', { x:L, y, width:R-L, height:30, rx:3, fill:P.soft });
+    S(svg, 'rect', { x:L, y, width:(R-L)*v/100, height:30, rx:3, fill:c });
+    S(svg, 'text', { x:R+12, y:y+20, 'font-size':14.5, 'font-weight':700, fill:c==='#b5c2cc'?P.ink2:c }, `${v.toFixed(1)}% (${frac})`);
   });
 })();
 
 /* Slide 4: Matched Attribution */
 (() => {
   const svg = document.getElementById('matchedSvg');
-  const L = 108, R = 475;
+  const L = 114, R = 468;
   [0, 25, 50, 75, 100].forEach(p => {
     const x = L + (R - L) * p / 100;
-    S(svg, 'line', { x1:x, x2:x, y1:12, y2:136, stroke:p===50?P.ink3:P.rule, 'stroke-width':p===50?1:0.7, 'stroke-dasharray':p===50?'3 3':'none' });
-    S(svg, 'text', { x, y:154, 'text-anchor':'middle', 'font-size':11.5, fill:P.ink3 }, p + '%');
+    S(svg, 'line', { x1:x, x2:x, y1:20, y2:216, stroke:p===50?P.ink3:P.rule, 'stroke-width':p===50?1.1:0.7, 'stroke-dasharray':p===50?'4 3':'none' });
+    S(svg, 'text', { x, y:238, 'text-anchor':'middle', 'font-size':12, fill:P.ink3 }, p + '%');
   });
-  [['求解器先错', 68, 94.4, P.teal], ['编辑器改错', 13, 18.1, P.brick]].forEach(([n, h, v, c], i) => {
-    const y = 26 + i * 56;
-    S(svg, 'text', { x:0, y:y+18, 'font-size':14, 'font-weight':700, fill:P.ink }, n);
-    S(svg, 'rect', { x:L, y, width:R-L, height:28, rx:3, fill:P.soft });
-    S(svg, 'rect', { x:L, y, width:(R-L)*v/100, height:28, rx:3, fill:c });
-    S(svg, 'text', { x:R+12, y:y+18, 'font-size':14, 'font-weight':700, fill:c }, `${v}% (${h}/72)`);
+  S(svg, 'text', { x:L+(R-L)*0.5, y:12, 'text-anchor':'middle', 'font-size':11.5, fill:P.ink3 }, '50% 固定猜测线');
+  [['求解器答错', 68, 94.4, P.teal], ['编辑器改错', 13, 18.1, P.brick]].forEach(([n, h, v, c], i) => {
+    const y = 46 + i * 90;
+    S(svg, 'text', { x:0, y:y+24, 'font-size':16, 'font-weight':700, fill:P.ink }, n);
+    S(svg, 'rect', { x:L, y, width:R-L, height:38, rx:3, fill:P.soft });
+    S(svg, 'rect', { x:L, y, width:(R-L)*v/100, height:38, rx:3, fill:c });
+    S(svg, 'text', { x:R+14, y:y+25, 'font-size':16, 'font-weight':700, fill:c }, `${v}% (${h}/72)`);
   });
 })();
 
@@ -758,22 +752,32 @@ function mkArrow(svg, id, col) {
 (() => {
   const svg = document.getElementById('ctrlSvg');
   mkArrow(svg, 'c1', P.teal); mkArrow(svg, 'c2', P.brick);
-  const L = 102, R = 412;
+  const L = 148, R = 590;
   const x = v => L + v / 300 * (R - L);
+  S(svg, 'text', { x:R, y:16, 'text-anchor':'end', 'font-size':12, fill:P.ink3 }, '○ 编辑前（求解器）    ● 编辑后（最终答案）');
   [0, 100, 200, 300].forEach(v => {
-    S(svg, 'line', { x1:x(v), x2:x(v), y1:16, y2:162, stroke:P.rule, 'stroke-width':0.8 });
-    S(svg, 'text', { x:x(v), y:180, 'text-anchor':'middle', 'font-size':11.5, fill:P.ink3 }, v);
+    S(svg, 'line', { x1:x(v), x2:x(v), y1:28, y2:252, stroke:P.rule, 'stroke-width':0.8 });
+    S(svg, 'text', { x:x(v), y:272, 'text-anchor':'middle', 'font-size':12, fill:P.ink3 }, v);
   });
-  [['常规基线 A',144,147,P.ink3],['固定错误 NEG',0,139,P.teal],['标准答案 ORACLE',300,224,P.brick]].forEach(([n,a,b,c],i) => {
-    const y = 40 + i * 48;
-    S(svg, 'text', { x:0, y:y+4, 'font-size':12.5, 'font-weight':i?700:400, fill:P.ink }, n);
+  const rows = [
+    ['常规基线 A', 144, 147, P.grey, '144 → 147'],
+    ['两角色更新 B', 148, 148, P.navy, '148（token +92%）'],
+    ['固定错误 NEG', 0, 139, P.teal, '0 → 139'],
+    ['标准答案 ORACLE', 300, 224, P.brick, '300 → 224'],
+  ];
+  rows.forEach(([n, a, b, c, txt], i) => {
+    const y = 58 + i * 54;
+    if (i === 2) S(svg, 'line', { x1:0, x2:R, y1:y-27, y2:y-27, stroke:P.rule, 'stroke-dasharray':'3 4' });
+    S(svg, 'text', { x:0, y:y+5, 'font-size':14.5, 'font-weight':i>=2?700:500, fill:P.ink }, n);
     if (Math.abs(b - a) > 10) {
       const up = b > a;
-      S(svg, 'line', { x1:x(a), x2:x(b)+(up?-8:8), y1:y, y2:y, stroke:c, 'stroke-width':2.5, 'marker-end':`url(#${up?'c1':'c2'})` });
-      S(svg, 'text', { x:(x(a)+x(b))/2, y:y-10, 'text-anchor':'middle', 'font-size':12.5, 'font-weight':700, fill:c }, `${up?'+':'−'}${Math.abs(b-a)}`);
+      S(svg, 'line', { x1:x(a), x2:x(b)+(up?-9:9), y1:y, y2:y, stroke:c, 'stroke-width':3, 'marker-end':`url(#${up?'c1':'c2'})` });
+      S(svg, 'text', { x:(x(a)+x(b))/2, y:y-11, 'text-anchor':'middle', 'font-size':14, 'font-weight':700, fill:c }, `${up?'+':'−'}${Math.abs(b-a)}`);
     }
-    S(svg, 'circle', { cx:x(a), cy:y, r:5, fill:'#fff', stroke:c, 'stroke-width':2 });
-    S(svg, 'circle', { cx:x(b), cy:y, r:5, fill:c });
+    S(svg, 'circle', { cx:x(a), cy:y, r:6, fill:'#fff', stroke:c, 'stroke-width':2.2 });
+    S(svg, 'circle', { cx:x(b), cy:y, r:6, fill:c });
+    const lx = i === 3 ? x(b) - 14 : Math.max(x(a), x(b)) + 14;
+    S(svg, 'text', { x:lx, y:y+5, 'text-anchor':i===3?'end':'start', 'font-size':13, 'font-weight':i>=2?700:400, fill:P.ink2 }, txt);
   });
 })();
 
@@ -781,28 +785,28 @@ function mkArrow(svg, id, col) {
 (() => {
   const svg = document.getElementById('scatterSvg');
   mkArrow(svg, 'sArr', P.brick);
-  const L = 44, R = 424, T = 20, B = 248;
+  const L = 52, R = 576, T = 24, B = 270;
   const x = t => L + (t - 32000) / 112000 * (R - L);
   const y = h => B - (h - 27) / 6 * (B - T);
   S(svg, 'rect', { x:L, y:T, width:R-L, height:B-T, fill:'#fbfcfd', stroke:P.rule });
   for (let h = 28; h <= 32; h++) {
     S(svg, 'line', { x1:L, x2:R, y1:y(h), y2:y(h), stroke:'#eef2f5' });
-    S(svg, 'text', { x:L-8, y:y(h)+4, 'text-anchor':'end', 'font-size':11.5, fill:P.ink3 }, h);
+    S(svg, 'text', { x:L-10, y:y(h)+5, 'text-anchor':'end', 'font-size':12.5, fill:P.ink3 }, h);
   }
-  [40, 70, 100, 130].forEach(k => S(svg, 'text', { x:x(k*1000), y:B+18, 'text-anchor':'middle', 'font-size':11.5, fill:P.ink3 }, k+'k'));
-  S(svg, 'text', { x:(L+R)/2, y:B+38, 'text-anchor':'middle', 'font-size':12, fill:P.ink2 }, '总 token（含首批与归因开销）');
-  S(svg, 'text', { x:6, y:14, 'font-size':11.5, fill:P.ink2 }, '答对 / 80');
+  [40, 70, 100, 130].forEach(k => S(svg, 'text', { x:x(k*1000), y:B+20, 'text-anchor':'middle', 'font-size':12.5, fill:P.ink3 }, k+'k'));
+  S(svg, 'text', { x:(L+R)/2, y:B+42, 'text-anchor':'middle', 'font-size':13, fill:P.ink2 }, '总 token（含首批与归因开销）');
+  S(svg, 'text', { x:6, y:16, 'font-size':12.5, fill:P.ink2 }, '答对 / 80');
   const y30 = y(30);
-  S(svg, 'line', { x1:x(51753)+10, x2:x(86452)-10, y1:y30, y2:y30, stroke:P.brick, 'stroke-width':1.8, 'stroke-dasharray':'4 3', 'marker-end':'url(#sArr)' });
-  S(svg, 'text', { x:(x(51753)+x(86452))/2, y:y30-9, 'text-anchor':'middle', 'font-size':12, 'font-weight':700, fill:P.brick }, '+34.7k (+67%)');
-  [['原配置 A',39761,28,P.grey,10,4,'start'],
-   ['固定求解 S',51753,30,P.teal,0,22,'middle',1],
-   ['归因 FASA',86452,30,P.brick,0,22,'middle',1],
-   ['随机选择',88302,32,'#9a6b16',10,4,'start'],
-   ['固定验证 V',123825,31,P.navy,-6,-12,'middle'],
-   ['两角色 B',132258,31,P.ink,0,22,'middle']].forEach(([n,t,h,c,dx,dy,a,hi]) => {
-    S(svg, 'circle', { cx:x(t), cy:y(h), r:hi?6.5:5, fill:c });
-    S(svg, 'text', { x:x(t)+dx, y:y(h)+dy, 'text-anchor':a, 'font-size':12, 'font-weight':hi?700:500, fill:c===P.grey?P.ink2:c }, n);
+  S(svg, 'line', { x1:x(51753)+12, x2:x(86452)-12, y1:y30, y2:y30, stroke:P.brick, 'stroke-width':2.2, 'stroke-dasharray':'5 4', 'marker-end':'url(#sArr)' });
+  S(svg, 'text', { x:(x(51753)+x(86452))/2, y:y30-11, 'text-anchor':'middle', 'font-size':13.5, 'font-weight':700, fill:P.brick }, '+34.7k token (+67%)');
+  [['不更新 28',39761,28,P.grey,12,5,'start'],
+   ['固定改求解器 30',51753,30,P.teal,0,26,'middle',1],
+   ['归因选择 30',86452,30,P.brick,0,26,'middle',1],
+   ['随机选一个 32',88302,32,'#9a6b16',12,5,'start'],
+   ['固定改验证器 31',123825,31,P.navy,-6,-14,'middle'],
+   ['两角色都改 31',132258,31,P.ink,0,26,'middle']].forEach(([n,t,h,c,dx,dy,a,hi]) => {
+    S(svg, 'circle', { cx:x(t), cy:y(h), r:hi?7.5:5.5, fill:c });
+    S(svg, 'text', { x:x(t)+dx, y:y(h)+dy, 'text-anchor':a, 'font-size':13.5, 'font-weight':hi?700:500, fill:c===P.grey?P.ink2:c }, n);
   });
 })();
 
@@ -811,16 +815,16 @@ function mkArrow(svg, id, col) {
   const svg = document.getElementById('mnlSvg');
   const data = [[8,6,5,5],[16,5,5,6],[23,6,8,7],[30,7,7,7],[37,4,5,4]];
   const cols = [['无笔记 (28)', P.grey], ['冻结 8 条 (30)', P.navy], ['逐批追加 (29)', P.teal]];
-  const L = 34, R = 588, T = 36, B = 216;
+  const L = 34, R = 588, T = 38, B = 224;
   const y = v => B - v / 9 * (B - T);
   cols.forEach(([n, c], i) => {
-    const lx = 110 + i * 155;
-    S(svg, 'rect', { x:lx, y:6, width:11, height:11, fill:c });
-    S(svg, 'text', { x:lx+17, y:16, 'font-size':12.5, fill:P.ink2 }, n);
+    const lx = 105 + i * 160;
+    S(svg, 'rect', { x:lx, y:6, width:12, height:12, fill:c });
+    S(svg, 'text', { x:lx+18, y:17, 'font-size':13, fill:P.ink2 }, n);
   });
   [0, 4, 8].forEach(v => {
     S(svg, 'line', { x1:L, x2:R, y1:y(v), y2:y(v), stroke:v?'#eef2f5':P.rule });
-    S(svg, 'text', { x:L-10, y:y(v)+4, 'text-anchor':'end', 'font-size':11.5, fill:P.ink3 }, v);
+    S(svg, 'text', { x:L-10, y:y(v)+4, 'text-anchor':'end', 'font-size':12, fill:P.ink3 }, v);
   });
   const gw = (R - L) / 5, bw = 22, gap = 6;
   data.forEach((d, i) => {
@@ -828,9 +832,9 @@ function mkArrow(svg, id, col) {
     d.slice(1).forEach((v, j) => {
       const bx = cx - (bw * 3 + gap * 2)/2 + j * (bw + gap);
       S(svg, 'rect', { x:bx, y:y(v), width:bw, height:B-y(v), rx:2, fill:cols[j][1] });
-      S(svg, 'text', { x:bx+bw/2, y:y(v)-6, 'text-anchor':'middle', 'font-size':11.5, 'font-weight':700, fill:cols[j][1] }, v);
+      S(svg, 'text', { x:bx+bw/2, y:y(v)-6, 'text-anchor':'middle', 'font-size':12, 'font-weight':700, fill:cols[j][1] }, v);
     });
-    S(svg, 'text', { x:cx, y:B+22, 'text-anchor':'middle', 'font-size':12.5, fill:P.ink2 }, `第 ${i+2} 批 / ${d[0]} 条`);
+    S(svg, 'text', { x:cx, y:B+22, 'text-anchor':'middle', 'font-size':13, fill:P.ink2 }, `第 ${i+2} 批 / ${d[0]} 条`);
   });
 })();
 
@@ -838,44 +842,44 @@ function mkArrow(svg, id, col) {
 (() => {
   const svg = document.getElementById('recSvg');
   const rows = [
-    ['固定修求解器', 1, '0.7%', '37.9k tok/次', P.grey],
-    ['ErrorProbe 路由', 12, '8.3%', '33.0k tok/次', P.brick],
-    ['日志判官路由', 13, '9.0%', '10.2k tok/次', P.brick],
-    ['固定修编辑器', 52, '36.1%', '424 tok/次', P.navy],
-    ['答案变化规则', 53, '36.8%', '560 tok/次', P.teal],
+    ['固定修求解器', 1, '37.9k tok/次', P.grey],
+    ['ErrorProbe 路由', 12, '33.0k tok/次', P.brick],
+    ['日志判官路由', 13, '10.2k tok/次', P.brick],
+    ['固定修编辑器', 52, '424 tok/次', P.navy],
+    ['答案变化规则', 53, '560 tok/次', P.teal],
   ];
-  const L = 122, R = 418, step = 48;
+  const L = 128, R = 420, step = 48;
   const w = v => Math.max(4, v / 56 * (R - L));
   const cx = L + w(53);
-  S(svg, 'line', { x1:cx, x2:cx, y1:14, y2:246, stroke:P.teal, 'stroke-dasharray':'4 3', 'stroke-width':1.1 });
-  S(svg, 'text', { x:cx, y:10, 'text-anchor':'middle', 'font-size':10.5, 'font-weight':700, fill:P.teal }, '上限 53');
-  rows.forEach(([n, v, pct, cost, c], i) => {
-    const y = 20 + i * step;
+  S(svg, 'line', { x1:cx, x2:cx, y1:16, y2:252, stroke:P.teal, 'stroke-dasharray':'4 3', 'stroke-width':1.2 });
+  S(svg, 'text', { x:cx, y:12, 'text-anchor':'middle', 'font-size':11.5, 'font-weight':700, fill:P.teal }, '单步上限 53 条');
+  rows.forEach(([n, v, cost, c], i) => {
+    const y = 24 + i * step;
     const hi = i === 4;
-    S(svg, 'text', { x:0, y:y+17, 'font-size':13.5, 'font-weight':hi?700:500, fill:hi?P.teal:P.ink }, n);
-    S(svg, 'rect', { x:L, y, width:R-L, height:24, rx:2.5, fill:P.soft });
-    S(svg, 'rect', { x:L, y, width:w(v), height:24, rx:2.5, fill:c });
-    S(svg, 'text', { x:R+10, y:y+17, 'font-size':13, 'font-weight':700, fill:c===P.grey?P.ink2:c }, `${v}/144 (${pct})`);
-    S(svg, 'text', { x:598, y:y+17, 'text-anchor':'end', 'font-size':11.5, fill:P.ink3 }, cost);
+    S(svg, 'text', { x:0, y:y+18, 'font-size':14, 'font-weight':hi?700:500, fill:hi?P.teal:P.ink }, n);
+    S(svg, 'rect', { x:L, y, width:R-L, height:25, rx:2.5, fill:P.soft });
+    S(svg, 'rect', { x:L, y, width:w(v), height:25, rx:2.5, fill:c });
+    S(svg, 'text', { x:R+12, y:y+18, 'font-size':14, 'font-weight':700, fill:c===P.grey?P.ink2:c }, `救回 ${v} / 144`);
+    S(svg, 'text', { x:598, y:y+18, 'text-anchor':'end', 'font-size':12, fill:P.ink3 }, cost);
   });
 })();
 
 /* Slide 9: Bridge vs Comparison */
 (() => {
   const svg = document.getElementById('typeSvg');
-  const data = [['原配置 A',22.6,77.8],['固定求解 S',25.8,77.8],['固定验证 V',25.8,83.3],['冻结笔记',24.2,83.3],['追加笔记',24.2,77.8]];
-  const L = 90, R = 376, step = 46;
-  S(svg, 'rect', { x:L, y:4, width:11, height:10, fill:P.brick });
-  S(svg, 'text', { x:L+16, y:13, 'font-size':12, fill:P.ink2 }, 'Bridge（62 题）');
-  S(svg, 'rect', { x:L+136, y:4, width:11, height:10, fill:P.teal });
-  S(svg, 'text', { x:L+152, y:13, 'font-size':12, fill:P.ink2 }, 'Comparison（18 题）');
+  const data = [['不更新 A',22.6,77.8],['改求解 S',25.8,77.8],['改验证 V',25.8,83.3],['冻结笔记',24.2,83.3],['追加笔记',24.2,77.8]];
+  const L = 86, R = 376, step = 47;
+  S(svg, 'rect', { x:L, y:4, width:12, height:11, fill:P.brick });
+  S(svg, 'text', { x:L+17, y:14, 'font-size':12.5, fill:P.ink2 }, '桥接题（62 题）');
+  S(svg, 'rect', { x:L+138, y:4, width:12, height:11, fill:P.teal });
+  S(svg, 'text', { x:L+155, y:14, 'font-size':12.5, fill:P.ink2 }, '比较题（18 题）');
   data.forEach(([n, b, c], i) => {
-    const y = 34 + i * step;
-    S(svg, 'text', { x:0, y:y+18, 'font-size':13, fill:P.ink }, n);
+    const y = 36 + i * step;
+    S(svg, 'text', { x:0, y:y+18, 'font-size':13.5, fill:P.ink }, n);
     S(svg, 'rect', { x:L, y, width:(R-L)*b/100, height:12, rx:1.5, fill:P.brick });
-    S(svg, 'text', { x:L+(R-L)*b/100+6, y:y+10, 'font-size':11.5, 'font-weight':700, fill:P.brick }, b.toFixed(1)+'%');
+    S(svg, 'text', { x:L+(R-L)*b/100+6, y:y+10, 'font-size':12, 'font-weight':700, fill:P.brick }, b.toFixed(1)+'%');
     S(svg, 'rect', { x:L, y:y+15, width:(R-L)*c/100, height:12, rx:1.5, fill:P.teal });
-    S(svg, 'text', { x:L+(R-L)*c/100+6, y:y+25, 'font-size':11.5, 'font-weight':700, fill:P.teal }, c.toFixed(1)+'%');
+    S(svg, 'text', { x:L+(R-L)*c/100+6, y:y+25, 'font-size':12, 'font-weight':700, fill:P.teal }, c.toFixed(1)+'%');
   });
 })();
 
