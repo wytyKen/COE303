@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "success": {
+      "n": 100,
+      "n_success": 54,
+      "rate": 0.54,
+      "by_difficulty": {
+        "hard": {
+          "n": 100,
+          "rate": 0.54
+        }
+      }
+    },
+    "usage": {
+      "api_calls": 400,
+      "prompt_tokens": 45679,
+      "completion_tokens": 173474,
+      "avg_calls_per_task": 4.0
+    }
+  },
+  "attribution": {
+    "single_agent": {
+      "n_scored": 45,
+      "agent_acc": 0.867,
+      "step_acc": 0.867,
+      "joint_acc": 0.867
+    },
+    "llm_log": {
+      "n_scored": 45,
+      "agent_acc": 0.778,
+      "step_acc": 0.778,
+      "joint_acc": 0.778
+    }
+  },
+  "adapted": {
+    "config": {
+      "verifier_version": "v1"
+    },
+    "success": {
+      "n": 100,
+      "n_success": 55,
+      "rate": 0.55,
+      "by_difficulty": {
+        "hard": {
+          "n": 100,
+          "rate": 0.55
+        }
+      }
+    },
+    "usage": {
+      "api_calls": 409,
+      "prompt_tokens": 53061,
+      "completion_tokens": 175327,
+      "avg_calls_per_task": 4.09
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="503.27559055118115" height="101" preserveAspectRatio="xMinYMin meet" viewBox="0 0 503 101" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="503.27559055118115" height="101"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-101)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="67" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,134) scale(1,-1)">求解器先错</text>
+			<rect x="90" y="63" width="296.27559055118115" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="90" y="63" width="279.81583552056" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="427.31953586368115" y="67" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 10px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,134) scale(1,-1)">68/72     94.4%</text>
+			<text x="0" y="37" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 10px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,74) scale(1,-1)">编辑器改错</text>
+			<rect x="90" y="33" width="296.27559055118115" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="90" y="33" width="53.49420384951881" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,29%,16%); fill-rule: evenodd;"/>
+			<text x="427.31953586368115" y="37" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 10px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,74) scale(1,-1)">13/72     18.1%</text>
+			<path d="M 90,24 L 90,88 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="84.095703125" y="9" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,18) scale(1,-1)">0%</text>
+			<path d="M 164.068898,24 L 164.068898,88 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="155.8188976377953" y="9" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,18) scale(1,-1)">25%</text>
+			<path d="M 238.137795,24 L 238.137795,88 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="229.88779527559058" y="9" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,18) scale(1,-1)">50%</text>
+			<path d="M 312.206693,24 L 312.206693,88 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="303.95669291338584" y="9" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,18) scale(1,-1)">75%</text>
+			<path d="M 386.275591,24 L 386.275591,88 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="375.67988742618115" y="9" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,18) scale(1,-1)">100%</text>
+		</g>
+	</g>
+</svg>

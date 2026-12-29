@@ -1,0 +1,42 @@
+{
+  "supernet": {
+    "success": 0.567,
+    "usage": {
+      "api_calls": 239,
+      "prompt_tokens": 32555,
+      "completion_tokens": 107614,
+      "avg_calls_per_task": 3.98
+    }
+  },
+  "uniform_deep": {
+    "success": 0.533,
+    "usage": {
+      "api_calls": 240,
+      "prompt_tokens": 30738,
+      "completion_tokens": 106317,
+      "avg_calls_per_task": 4.0
+    }
+  },
+  "by_routed_difficulty": {
+    "easy": {
+      "n": 8,
+      "success": 0.625,
+      "avg_api_calls": 3.0
+    },
+    "hard": {
+      "n": 7,
+      "success": 0.286,
+      "avg_api_calls": 5.0
+    },
+    "medium": {
+      "n": 45,
+      "success": 0.6,
+      "avg_api_calls": 4.0
+    }
+  },
+  "config": {
+    "n": 60,
+    "seed": 5,
+    "verifier": "v1"
+  }
+}

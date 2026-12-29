@@ -1,0 +1,41 @@
+{
+  "per_seed": {
+    "99": {
+      "A_no_adapt": 0.51,
+      "B_full_update": 0.54,
+      "C_fasa_selective": 0.53
+    },
+    "202": {
+      "A_no_adapt": 0.51,
+      "B_full_update": 0.46,
+      "C_fasa_selective": 0.47
+    },
+    "303": {
+      "A_no_adapt": 0.51,
+      "B_full_update": 0.52,
+      "C_fasa_selective": 0.48
+    }
+  },
+  "mean": {
+    "A_no_adapt": 0.51,
+    "B_full_update": 0.5067,
+    "C_fasa_selective": 0.4933
+  },
+  "paired_mcnemar": {
+    "A_vs_C": {
+      "improved": 12,
+      "regressed": 17,
+      "p": 0.4583
+    },
+    "A_vs_B": {
+      "improved": 14,
+      "regressed": 15,
+      "p": 1.0
+    },
+    "B_vs_C": {
+      "improved": 11,
+      "regressed": 15,
+      "p": 0.5572
+    }
+  }
+}

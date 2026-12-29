@@ -1,0 +1,114 @@
+{
+  "all": [
+    {
+      "pattern": "When the source answer is a specific date range, title, acronym, plural form, or official name and the draft paraphrases or shortens it.",
+      "lesson": "Mirror the source's exact surface form: keep the same phrasing, expanded acronym, full official title/name, capitalization, and singular/plural rather than substituting synonyms or shortened forms."
+    },
+    {
+      "pattern": "When a multi-hop question packs several constraints such as year, role, member, album, birthplace, or genre into identifying one entity.",
+      "lesson": "Resolve the entity by checking every clue against the source; reject any candidate that conflicts with even one constraint, and verify the final attribute in the same passage rather than relying on memory."
+    },
+    {
+      "pattern": "When the question asks for a category, type, role, or classification rather than a specific example.",
+      "lesson": "Return the category label or role that directly answers the question; do not substitute a related example, detailed description, or narrower named condition unless that is explicitly requested."
+    },
+    {
+      "pattern": "When the answer is a number, count, coordinate, or date requiring exact transcription.",
+      "lesson": "Copy the exact digits, units, and precision from the source; do not round, alter, or infer counts, and double-check coordinate minutes and numeric details."
+    },
+    {
+      "pattern": "When the question asks for a location, region, or relationship between places and the draft is either too broad, too narrow, or missing a qualifier.",
+      "lesson": "Answer at the granularity requested by the source and question: include the necessary city/region/country qualifier or relationship, but avoid adding extra administrative levels that are not part of the expected answer."
+    },
+    {
+      "pattern": "When a filmography, discography, or collaboration question requires selecting the correct work associated with a person or group.",
+      "lesson": "First identify the correct person or group, then verify the exact work title against their verified list; do not choose a famous associated work by memory or loose association."
+    },
+    {
+      "pattern": "A lookup produces no answer, a placeholder, or a broad umbrella category instead of the requested entity or role.",
+      "lesson": "Never return None or a vague label. Decompose the relation chain, search using the most unique clue, and answer with the most specific person, role, or entity supported by sources."
+    },
+    {
+      "pattern": "The requested answer is a named entity whose exact form matters, such as a town, monarch, institution, website, or source phrase.",
+      "lesson": "Use the canonical, source-supported form with the right granularity: include state/country when needed for towns, include regnal titles for monarchs, use the official domain/name, and avoid redundant or missing qualifiers."
+    },
+    {
+      "pattern": "Several similar entities fit the surface description, and the wrong one is chosen by ignoring a distinguishing constraint.",
+      "lesson": "Before answering, explicitly check every constraint in the question against the source: county, host versus team, version, ancestry versus birthplace, publisher location, tournament occurrence, or person identity. Do not substitute a familiar related entity."
+    },
+    {
+      "pattern": "The question requires temporal ordering, an ordinal occurrence, or a specific date.",
+      "lesson": "Find and compare the relevant dates or occurrence order for all candidates, then answer only after verifying which event/person/version matches the requested time or ordinal position."
+    },
+    {
+      "pattern": "The answer is a quantity such as production rate, word count, roster size, or price, including units or number format.",
+      "lesson": "Report quantities in the requested or source units, verify the order of magnitude, and preserve the exact numeral/word form required. Do not approximate or silently convert formats."
+    },
+    {
+      "pattern": "The question uses an ambiguous term such as origin, grow, or where, which can mean birthplace, ancestry, native range, climate, or host location.",
+      "lesson": "Resolve the intended sense from the exact wording and surrounding context, then answer with the appropriate qualifier rather than defaulting to the most obvious geographic meaning."
+    },
+    {
+      "pattern": "The correct answer is a specific span or phrasing from the source, but the response paraphrases, adds extra words, or drops required prepositions/titles.",
+      "lesson": "Match the source answer span closely enough to preserve required prepositions, titles, and qualifiers, while still keeping the answer concise and directly responsive."
+    }
+  ],
+  "solver_only": [
+    {
+      "pattern": "The answer is a date, range, count, or measurement and the response reformats, rounds, abbreviates, or changes units.",
+      "lesson": "Copy the exact number, range, unit, and format from the supporting source; do not compress ranges, convert units, or switch between numerals and words unless the question requires it."
+    },
+    {
+      "pattern": "The expected answer is a name, title, position, or category but the response uses a short form, acronym, singular/plural variant, or generic descriptor.",
+      "lesson": "Return the full canonical wording from the source: expand acronyms, preserve qualifiers, grammatical number/case, and use full legal or stage names when the source does."
+    },
+    {
+      "pattern": "Multiple similar entities, people, works, or places could satisfy part of the question.",
+      "lesson": "Check every constraint in the question against a reliable source before choosing; use exact-phrase searches for distinctive descriptions and reject candidates that fail any attribute."
+    },
+    {
+      "pattern": "The question depends on a relation such as collaborator, teammate, band member, director/writer, or company operation.",
+      "lesson": "Trace the relation explicitly and distinguish roles; verify that the person or work is connected in the required role rather than merely co-occurring or being associated."
+    },
+    {
+      "pattern": "The answer needs a location hierarchy or a specific classification.",
+      "lesson": "Give the most specific locality or class plus any broader qualifier required by the source; use the source's classification rather than a generic everyday label."
+    },
+    {
+      "pattern": "The question asks about chronology, event dates, or which item came first.",
+      "lesson": "Retrieve and compare dates for each candidate from authoritative sources, and confirm that the event is mapped to the correct place or entity before answering."
+    },
+    {
+      "pattern": "The agent cannot find a positive fact and is tempted to answer None or a broad generic category.",
+      "lesson": "Exhaust the relevant biography, career, company, and source pages first; prefer the specific listed fact or classification over None or a vague category."
+    },
+    {
+      "pattern": "A descriptive term in the question tempts an answer at the wrong level of specificity, either too narrow or too broad.",
+      "lesson": "Match the requested answer type and specificity: strip extra context terms unless asked, and avoid replacing a source category with a narrower colloquial label."
+    },
+    {
+      "pattern": "When the requested answer is a specific span or granularity (role, epithet, place name, institution name, date), the response includes extra words, drops required qualifiers, or gives a broader category.",
+      "lesson": "Answer only the missing slot: strip qualifiers already implied by the question, include city plus state/country when needed for disambiguation, and choose the most specific shared term rather than a generic hypernym."
+    },
+    {
+      "pattern": "When a multi-hop question chains through a clue, relation, or ordinal (such as product feature, parent, coach, county, or 'second'), the model locks onto a plausible but wrong candidate.",
+      "lesson": "Resolve each hop explicitly: list candidates matching the clue, apply every constraint and ordinal in order, then verify the final entity's attributes before answering."
+    },
+    {
+      "pattern": "When asked what two entities both are or where both grow, the model answers from one entity or with an overly broad category.",
+      "lesson": "Find the exact intersection: test the candidate property against each entity and prefer the specific shared attribute or condition over a general class or continent."
+    },
+    {
+      "pattern": "When asked for a count of members in a club or group, the model uses a similar set or the wrong time period.",
+      "lesson": "Identify the exact group and as-of date from the question, apply its membership definition, and count only entities that qualify at that time."
+    },
+    {
+      "pattern": "When asked where a magazine or publication was published, the model confuses a major city with the publisher or editorial location.",
+      "lesson": "Trace the publication to its publisher or editorial headquarters and verify the city and state rather than assuming a well-known media city."
+    },
+    {
+      "pattern": "When extracting release, date, or price details for a product or person, the model substitutes a neighboring version or the wrong relative's date.",
+      "lesson": "Confirm the exact product or person first, then pull the matching date, price, and version from the same source; cross-check numerical details against the clue."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="503.27559055118115" height="136" preserveAspectRatio="xMinYMin meet" viewBox="0 0 503 136" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="503.27559055118115" height="136"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-136)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="116" y="119" width="9" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="130" y="119" style="font-family: Microsoft YaHei; font-size: 9px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,238) scale(1,-1)">不注入</text>
+			<rect x="202" y="119" width="9" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="216" y="119" style="font-family: Microsoft YaHei; font-size: 9px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,238) scale(1,-1)">冻结初始笔记</text>
+			<rect x="318" y="119" width="9" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="332" y="119" style="font-family: Microsoft YaHei; font-size: 9px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,238) scale(1,-1)">逐批追加</text>
+			<path d="M 26,28 L 499.275591,28 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="9.30859375" y="25" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,50) scale(1,-1)">0</text>
+			<path d="M 26,60 L 499.275591,60 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="9.30859375" y="57" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,114) scale(1,-1)">4</text>
+			<path d="M 26,92 L 499.275591,92 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="9.30859375" y="89" style="font-family: Microsoft YaHei; font-size: 8px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,178) scale(1,-1)">8</text>
+			<rect x="47.327559055118115" y="28" width="14.0" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="51.67575241449312" y="79" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,158) scale(1,-1)">6</text>
+			<rect x="66.32755905511812" y="28" width="14.0" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="70.67575241449312" y="71" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,142) scale(1,-1)">5</text>
+			<rect x="85.32755905511812" y="28" width="14.0" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="89.67575241449312" y="71" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,142) scale(1,-1)">5</text>
+			<text x="46.88134323480561" y="10" style="font-family: Microsoft YaHei; font-size: 8.7px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,20) scale(1,-1)">第 1 批 / 8 条</text>
+			<rect x="141.98267716535435" y="28" width="14.0" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="146.33087052472933" y="71" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,142) scale(1,-1)">5</text>
+			<rect x="160.98267716535435" y="28" width="14.0" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="165.33087052472933" y="71" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,142) scale(1,-1)">5</text>
+			<rect x="179.98267716535435" y="28" width="14.0" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="184.33087052472933" y="79" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,158) scale(1,-1)">6</text>
+			<text x="138.98550919660434" y="10" style="font-family: Microsoft YaHei; font-size: 8.7px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,20) scale(1,-1)">第 2 批 / 16 条</text>
+			<rect x="236.63779527559058" y="28" width="14.0" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="240.98598863496557" y="79" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,158) scale(1,-1)">6</text>
+			<rect x="255.63779527559058" y="28" width="14.0" height="64" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="259.98598863496557" y="95" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,190) scale(1,-1)">8</text>
+			<rect x="274.6377952755906" y="28" width="14.0" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="278.98598863496557" y="87" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,174) scale(1,-1)">7</text>
+			<text x="233.64062730684057" y="10" style="font-family: Microsoft YaHei; font-size: 8.7px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,20) scale(1,-1)">第 3 批 / 23 条</text>
+			<rect x="331.2929133858268" y="28" width="14.0" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="335.6411067452018" y="87" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,174) scale(1,-1)">7</text>
+			<rect x="350.2929133858268" y="28" width="14.0" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="354.6411067452018" y="87" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,174) scale(1,-1)">7</text>
+			<rect x="369.2929133858268" y="28" width="14.0" height="56" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="373.6411067452018" y="87" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,174) scale(1,-1)">7</text>
+			<text x="328.29574541707683" y="10" style="font-family: Microsoft YaHei; font-size: 8.7px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,20) scale(1,-1)">第 4 批 / 30 条</text>
+			<rect x="425.94803149606304" y="28" width="14.0" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="430.296224855438" y="63" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,126) scale(1,-1)">4</text>
+			<rect x="444.94803149606304" y="28" width="14.0" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="449.296224855438" y="71" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,142) scale(1,-1)">5</text>
+			<rect x="463.94803149606304" y="28" width="14.0" height="32" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="468.296224855438" y="63" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.6px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,126) scale(1,-1)">4</text>
+			<text x="422.95086352731306" y="10" style="font-family: Microsoft YaHei; font-size: 8.7px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,20) scale(1,-1)">第 5 批 / 37 条</text>
+		</g>
+	</g>
+</svg>

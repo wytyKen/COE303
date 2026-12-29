@@ -1,0 +1,1512 @@
+{
+  "scores": {
+    "fixed": {
+      "n": 144,
+      "correct": 72,
+      "both": 0,
+      "by_role": {
+        "solver": {
+          "solver": 72
+        },
+        "editor": {
+          "solver": 72
+        }
+      }
+    },
+    "llm_log": {
+      "n": 144,
+      "correct": 81,
+      "both": 12,
+      "by_role": {
+        "solver": {
+          "solver": 68,
+          "verifier": 2,
+          "editor": 1,
+          "none": 1
+        },
+        "editor": {
+          "solver": 52,
+          "verifier": 6,
+          "editor": 13,
+          "decomposer": 1
+        }
+      },
+      "step_correct": 81
+    },
+    "changed": {
+      "n": 144,
+      "correct": 141,
+      "both": 69,
+      "by_role": {
+        "solver": {
+          "solver": 69,
+          "editor": 3
+        },
+        "editor": {
+          "editor": 72
+        }
+      }
+    },
+    "vs_fixed_by_question": {
+      "wins": 12,
+      "ties": 57,
+      "losses": 3,
+      "sign_test": 0.03515625
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "5ac131575542994d76dccdb6",
+      "traj_id": "c79601e65cac",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "52dd96da873a5f519141c1383eb52afec2a747a1a614772f7b67f978ee454593"
+    },
+    {
+      "task_id": "5ac131575542994d76dccdb6",
+      "traj_id": "b968a8558c46",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "681dbe18591828bcde8a9de8665e08406f3a163225f6a6b3e9d5c48b87a07c65"
+    },
+    {
+      "task_id": "5a8b7dab5542997f31a41d4c",
+      "traj_id": "b716c947d784",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "c2fee32d78c8544adf936fedd8a3fa006015077d2aee0510b55c21d71e877cc1"
+    },
+    {
+      "task_id": "5a8b7dab5542997f31a41d4c",
+      "traj_id": "9d530798c785",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "afe8cd0323dfb83d16603ebbaa7d2cfb500e1b7f628b15dd55f587c4edadbfcd"
+    },
+    {
+      "task_id": "5a778c215542995d831811ba",
+      "traj_id": "21f5410312c0",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "213ee76ab46ee590ba92fe6834a97be99926629cdc6c148b12ffc6601a3f0945"
+    },
+    {
+      "task_id": "5a778c215542995d831811ba",
+      "traj_id": "388dbfb82ed7",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "a9d56d41a766fbbb617d4bdddba6e3909af73f6b957b842afb6181018d38d776"
+    },
+    {
+      "task_id": "5ae33c4d5542992f92d82262",
+      "traj_id": "f18688bb0011",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "847fb84e8156cb867cb2590fd920770ab46184528d0333e277f0db507b60265c"
+    },
+    {
+      "task_id": "5ae33c4d5542992f92d82262",
+      "traj_id": "e718f9184b51",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "589f0d63a8dfffa6182f67171b915fc5d3fce44ec30c5eab769dc10caa6ac715"
+    },
+    {
+      "task_id": "5a7c22bb554299683c1c62d3",
+      "traj_id": "83dc5c5c2a07",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "795f7d04a3b1bd7fba139d405ba1c3dea4152c0dbf28f1021d3a1af09c4d131f"
+    },
+    {
+      "task_id": "5a7c22bb554299683c1c62d3",
+      "traj_id": "f3f0129b85b4",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "be11375ad9020d72afd62eedf918039bcc9dff03fc3e1a48fc0036aa4cbe2be5"
+    },
+    {
+      "task_id": "5a80afcf554299485f5986b9",
+      "traj_id": "75752e01acdf",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "07333a19207f71fc21ebfca5e0428d7d75101afc6f8e458d8c2672a3df75bc89"
+    },
+    {
+      "task_id": "5a80afcf554299485f5986b9",
+      "traj_id": "0e96604ad933",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "af5b98ea12c6936f8bb33415458053925d77beb059130fa7fd55218bbadb5dd5"
+    },
+    {
+      "task_id": "5adf3feb5542993a75d2644c",
+      "traj_id": "5fcacea6944f",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "a08f776ada1c1f5193fa010c9c712c8c46868246364108249ecf18b5d01507dd"
+    },
+    {
+      "task_id": "5adf3feb5542993a75d2644c",
+      "traj_id": "556ce083a0b2",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "1434d3230fede6cc6280343cfeb116c5cfd0db9103809288cdea7d54505de5f3"
+    },
+    {
+      "task_id": "5adbfb6855429944faac23e4",
+      "traj_id": "223091f282e4",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "c2c50dec2d612799945eff75f072eeabfcccef5bd3afba495f4785ae30fba269"
+    },
+    {
+      "task_id": "5adbfb6855429944faac23e4",
+      "traj_id": "cee3fc018353",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "eeb74173a753ee6a4d699e93d6bffcd4026eb8c04830a96090e00f5978a3b457"
+    },
+    {
+      "task_id": "5ae2fa1b55429928c4239583",
+      "traj_id": "2da7f139a038",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "213bfc37d503607f6b25ee268e4abefafe74b734c3a4aac24bd99fdfa58a6366"
+    },
+    {
+      "task_id": "5ae2fa1b55429928c4239583",
+      "traj_id": "5661b6e202db",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "2c48d552ebbe71eb805b40cb281a16a2f6f33bc7fa1f497ebca4a525e82e8ba0"
+    },
+    {
+      "task_id": "5adbfa38554299438c868d00",
+      "traj_id": "c38af8bc8deb",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "685bb2f491a12cb2b21515c0d77a1725657fbeb9b7687e75a7d3deb0a5a482ca"
+    },
+    {
+      "task_id": "5adbfa38554299438c868d00",
+      "traj_id": "1b6e396528fa",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "dcb8f70705eecf57e506c412f777303b4672b15a18b9dc6b8c1f60a4f92130ea"
+    },
+    {
+      "task_id": "5ade279e5542992fa25da6fa",
+      "traj_id": "af0b2b5ac482",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "37dd71f9dcb21277ae8075a8000ffb8497f28373dad90186d425364da8666f08"
+    },
+    {
+      "task_id": "5ade279e5542992fa25da6fa",
+      "traj_id": "c0969dfd2e55",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "d2572bb4aaf697e4150d3ed621f0ff3b3e82d7fa9f01a2af1ce436a33ce7ae9d"
+    },
+    {
+      "task_id": "5ac3dfb15542995c82c4ac71",
+      "traj_id": "171b78621611",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "370f62d83fdabc0094a47ab68df4f59d16378ec8e9c96e3ce1f52cbaeb58cf92"
+    },
+    {
+      "task_id": "5ac3dfb15542995c82c4ac71",
+      "traj_id": "f641ff4ca09e",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "514bcb8d87d55b8c899db61e0476bfaad5f5f21dd4ce573bc96e461e5275c90e"
+    },
+    {
+      "task_id": "5ae55dda5542992663a4f1e9",
+      "traj_id": "579a00c779fd",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "a3284a8977a94c5ff44bcce0e7431e3e6c7626dbe80a29a4aeb9e0ec748e2f6e"
+    },
+    {
+      "task_id": "5ae55dda5542992663a4f1e9",
+      "traj_id": "e1a9fae7b367",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "3fd921a5290149e65d4c58c6ae253da1c95b0191044271e7f4930505596e3b14"
+    },
+    {
+      "task_id": "5a9052765542995651fb513d",
+      "traj_id": "b8e585392791",
+      "label": "solver",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "727849678afb7286fbb672b29ab46af18a3db77ae47c226a84270ca0e2c75bf6"
+    },
+    {
+      "task_id": "5a9052765542995651fb513d",
+      "traj_id": "a13ae186d87c",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "611c9a54f136013bc607cad780185bc12134a37d1aede5146cdbcd25e4dde506"
+    },
+    {
+      "task_id": "5a75083b5542996c70cfae7e",
+      "traj_id": "8fc31db420fc",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "263998b0b88cca8ba03dc668e71b458eb830dc44941f9e05928631ab0c78dae6"
+    },
+    {
+      "task_id": "5a75083b5542996c70cfae7e",
+      "traj_id": "3639a819e3ec",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "b8003a85d38b03982c1a4ef90acd984a16c1df4cf4ecf2272ee5f3063b5c9e87"
+    },
+    {
+      "task_id": "5add4d8f5542997545bbbd25",
+      "traj_id": "f5320d80613f",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "b024b86b071171b263867112e67e60728a20d906e98d949a9c4409038c6ebc13"
+    },
+    {
+      "task_id": "5add4d8f5542997545bbbd25",
+      "traj_id": "5e607a5fb775",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "cad3d92ad581d7ddd1f39a4302a6f411421c8fc629e182dd198ae818c712bde5"
+    },
+    {
+      "task_id": "5ac298f9554299657fa28fc9",
+      "traj_id": "babbe191061b",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "832fde5ce1bb2fb9232745afdbb027bfd393d303197ef4b6a6d7ba300e292e17"
+    },
+    {
+      "task_id": "5ac298f9554299657fa28fc9",
+      "traj_id": "34f22025c802",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "5d786d3537118de16c6703c845206849e3e71444f05e27d9cd44cda6105028d1"
+    },
+    {
+      "task_id": "5a806aca5542996402f6a503",
+      "traj_id": "86d0767af14a",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "52a1f4a13ffca3469902bd9b238a5958e35588457a13e8bc92eb86e7c1e99b50"
+    },
+    {
+      "task_id": "5a806aca5542996402f6a503",
+      "traj_id": "2c9449176169",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "1139de7c6f18dfa84104ff093283efcbc22f5d7954274f9c243f147be0d22a2d"
+    },
+    {
+      "task_id": "5abd0814554299700f9d797a",
+      "traj_id": "32cce5fd7881",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "8a799e03adb1e0031ff87b7041b44e1bc1ee8234d9db9ee9baecba7b150d0fc4"
+    },
+    {
+      "task_id": "5abd0814554299700f9d797a",
+      "traj_id": "94ec5d1241ec",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "68ddeef5b81d55d7cb3d93802f4f9cfb8909d335ffad0bee2bf50a4b354ee396"
+    },
+    {
+      "task_id": "5a74760b55429974ef308c03",
+      "traj_id": "819ff2b3a41a",
+      "label": "solver",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "8348a59774da7f4c18850f2c9778c3d2595fc61e060989cb42de1c97ce90f804"
+    },
+    {
+      "task_id": "5a74760b55429974ef308c03",
+      "traj_id": "ed3a4bb42add",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "214d5ec7bf7857453335148ff3ba621a958aa97a1f1e656bdf38b1ee2e80aa8a"
+    },
+    {
+      "task_id": "5ae4ea2a5542993aec5ec0ee",
+      "traj_id": "fe4354456ef8",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "f7e8aa74074e77066ce668d5dcb86595b53d09e3780d28e1ad46ab42b9943019"
+    },
+    {
+      "task_id": "5ae4ea2a5542993aec5ec0ee",
+      "traj_id": "5f1ce454c133",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "a3d4d4b7f5d042db65f1d7081d86ae71737933f04fc13b040bd3756720cd48d9"
+    },
+    {
+      "task_id": "5ae2b770554299495565db0f",
+      "traj_id": "9d63ab56309a",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "64ad6eecb462c50e9d3bb3bcb3314b6bf85ede10f4f125852b075d23c355f2fa"
+    },
+    {
+      "task_id": "5ae2b770554299495565db0f",
+      "traj_id": "86b609548d80",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "f5475b144236946295888ac11cd15b8ed151d323d584b462815a2920ba1bca10"
+    },
+    {
+      "task_id": "5a8a17685542993b751ca9f3",
+      "traj_id": "38a61ff7ef72",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "206bbfd42cc44e5a3e94a554efb740ae31f57f3558444f59519c3d48c58eeec3"
+    },
+    {
+      "task_id": "5a8a17685542993b751ca9f3",
+      "traj_id": "9b698ad19840",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "c434c86c6dde3030bc20ae50d436dabc3f191f7c90070c8a463fcda43b2ecaaa"
+    },
+    {
+      "task_id": "5a7f3c8f55429930675136c9",
+      "traj_id": "82f628f3d08c",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "a1b4d689f1d0090212051066becd355027278a2ff2f06ab4f91f9aa47ab5db37"
+    },
+    {
+      "task_id": "5a7f3c8f55429930675136c9",
+      "traj_id": "31e5296b6a66",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "0a4819a2ad22f876ad86eba2df785f11d40b17ab6f353ad11f7cde85c4f44ac1"
+    },
+    {
+      "task_id": "5a8a833855429970aeb702fe",
+      "traj_id": "58d05c70c08d",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "55d74e3c6c300d5ba64adc7279311b7042cd98a0e4df5723dbd6deacd82003b0"
+    },
+    {
+      "task_id": "5a8a833855429970aeb702fe",
+      "traj_id": "6f5764a41046",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "0cd3972dc5cb53d73b866ff50747098ea36ed75f0e03bedbabd11ff25b9d6005"
+    },
+    {
+      "task_id": "5a7b89a3554299294a54a9e3",
+      "traj_id": "fb0486cf1c37",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "6b6d35868bee03b6f0cfccf22e3b66bd15891e6e8d046a08c16945df84b196ac"
+    },
+    {
+      "task_id": "5a7b89a3554299294a54a9e3",
+      "traj_id": "a00d537901f2",
+      "label": "editor",
+      "llm_log": "decomposer",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "3e4b43f61cab19ff61ce05352e2f8f83de61a5479fb49e86c028b14c98ca6be4"
+    },
+    {
+      "task_id": "5ae150ab55429901ffe4ae53",
+      "traj_id": "6d39a9fb0e13",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "e95dc5be82f51262744c35f7594ece464ce68aa2f5acecccf15648b3fa048490"
+    },
+    {
+      "task_id": "5ae150ab55429901ffe4ae53",
+      "traj_id": "a8f6367706a5",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "a3f71a7462ecc6a09e4701051b0f4e4949de276bfc651a975f98ad22ef9c007c"
+    },
+    {
+      "task_id": "5ade5e335542992fa25da766",
+      "traj_id": "77e867cb1b74",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "06a46ac7198d055a895360bb60779d361c92a31110f984383671f5a0777486e3"
+    },
+    {
+      "task_id": "5ade5e335542992fa25da766",
+      "traj_id": "348f4122dce3",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "d1f311832da0e7ea186763b4f285e3af875a4b0c5ff47ed836d0824dc436ac58"
+    },
+    {
+      "task_id": "5ab524595542996a3a96a034",
+      "traj_id": "1caf9f613a51",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "4a9a8f21d3afaeb1e82f84c34932b96e37d780ed91ebff4dcc8a61fb4017b83c"
+    },
+    {
+      "task_id": "5ab524595542996a3a96a034",
+      "traj_id": "b4ae2ce800b2",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "f876bb328801a51ad98917cd45855859c3be46622d43abacac8dcb94979be7f6"
+    },
+    {
+      "task_id": "5ab6c47e55429954757d3368",
+      "traj_id": "f176c391cdf3",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "928f4bfda323cd3efb71c65c035bcd10d42454618bbcd1456ab5bc257ca9db83"
+    },
+    {
+      "task_id": "5ab6c47e55429954757d3368",
+      "traj_id": "c382e5a0083d",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "2cc5f24da19ce5a7e6506b02f0cb5aa2219d2c13e8483f8135d803416e6f369f"
+    },
+    {
+      "task_id": "5ab7fbbb5542990e739ec7b0",
+      "traj_id": "cbf6a51cfca1",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "655e4c8b32383286b35ff5960b23865e0505b511551adac6d170c102a250ecab"
+    },
+    {
+      "task_id": "5ab7fbbb5542990e739ec7b0",
+      "traj_id": "0b231e226fa1",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "f7cd483ee9bddf52d2c55ffd4f97521f89db0c27418eb82c06e0c95e895973f5"
+    },
+    {
+      "task_id": "5abd0b6b5542996e802b46b4",
+      "traj_id": "0ba108e9d093",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "5107d10fa0a91ae693098d8c4f454e21d6c915425486ede16e3ff5a7dcf6942f"
+    },
+    {
+      "task_id": "5abd0b6b5542996e802b46b4",
+      "traj_id": "0cfa777ef360",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "5e3876b3307da55bd5d493526ae42c918a1106c6fdd4e067ce6e3b39ab0465f7"
+    },
+    {
+      "task_id": "5adf315c5542995ec70e8f8b",
+      "traj_id": "515911592acf",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "b749e85834f83205857552174f7f7dd629cfeb0f3fe3cf3e51fabdfc66bb4162"
+    },
+    {
+      "task_id": "5adf315c5542995ec70e8f8b",
+      "traj_id": "a9436fd81a3c",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "20249c155342f5686a8d1546405fb9c6830d26cdb462e3093a8bedbed85a9591"
+    },
+    {
+      "task_id": "5a902e755542995651fb50de",
+      "traj_id": "3368559244f8",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "a588e0403e548154a1fc46e19406469e8fc44d3b765322a016c79f3f8d2e3b7c"
+    },
+    {
+      "task_id": "5a902e755542995651fb50de",
+      "traj_id": "25742a575db7",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "76e9488f2677ada5430726f623cb8dbc5ee92fa0281c9bd4cec3cc9ddf911405"
+    },
+    {
+      "task_id": "5ac3d9135542995c82c4ac4c",
+      "traj_id": "0f7843ccea8f",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "202825593957186bb3410592eccc6537425992aa2aa69fc2f1152527b59efd7d"
+    },
+    {
+      "task_id": "5ac3d9135542995c82c4ac4c",
+      "traj_id": "f820721be7e3",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "47a3f84195ec6a02be118f49312e9994fc22f3d1146b66b1a2e3eb8cdfee9835"
+    },
+    {
+      "task_id": "5a8af11a55429950cd6afc21",
+      "traj_id": "5bd34b58c4df",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "8d903f952f9c56c6c97d54ea74e215f42b24265a1a6a1d75da37b6260a70bc32"
+    },
+    {
+      "task_id": "5a8af11a55429950cd6afc21",
+      "traj_id": "b4658ed7c0ed",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "61e14db5bcba2f1d121fe86d521536ef371575853c58b58ef11216f13cee155c"
+    },
+    {
+      "task_id": "5a77c74155429967ab105291",
+      "traj_id": "4817bdfaa4a2",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "7aa8da817a0b63935e75a15c90e32e192dec8df189399b2369a1a700e3841b91"
+    },
+    {
+      "task_id": "5a77c74155429967ab105291",
+      "traj_id": "7cc0c9a629fb",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "d5a097a602b603675f8c1e558ebfe5cbb9be936c274a727cf7a37e803b46101e"
+    },
+    {
+      "task_id": "5ab9d44255429939ce03dc36",
+      "traj_id": "fdba4d970a00",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "acd31c2171bec0b89694257bf68a179c4699951a1d82164fd362292d5861021b"
+    },
+    {
+      "task_id": "5ab9d44255429939ce03dc36",
+      "traj_id": "3a9170ed1537",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "76eeebc74d936e1a82f3c5d6573e8fef50cd19d6519aa43ee04bd0f7a8da370e"
+    },
+    {
+      "task_id": "5a712fca5542994082a3e641",
+      "traj_id": "fd773f0c4a4c",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "51334f421a56a47c774e5a238915b501a1a271936fe6744c0b3f206e6990e521"
+    },
+    {
+      "task_id": "5a712fca5542994082a3e641",
+      "traj_id": "842695803a4e",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "f03ba69ca8f018d020ec6fcf6ce23dc829b4a47ef94f9ab1ce5ba0f2ee843950"
+    },
+    {
+      "task_id": "5a88ca4e55429938390d3fc2",
+      "traj_id": "0ceef93e3217",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "0d0d3671f9b7b8d26786c26f86a6ad78c30a568206ba92548e7e105558557c95"
+    },
+    {
+      "task_id": "5a88ca4e55429938390d3fc2",
+      "traj_id": "27eeedc4d86d",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "d7fd7fbf6538868f33c1cef0761f26fce8cb5db2f6d0b476397a4fcacaf96c82"
+    },
+    {
+      "task_id": "5ac4f33355429924173fb507",
+      "traj_id": "4274b1c8874e",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "8774db5c58cc4d51e877e894f9ed85a26c0f76af9921ce90b94d160f0b758977"
+    },
+    {
+      "task_id": "5ac4f33355429924173fb507",
+      "traj_id": "20cdeda09639",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "e1416d3aba6c9d5b50055d6d065ba9142705116745b8337d0002445f0dbc6257"
+    },
+    {
+      "task_id": "5ac3bff15542995ef918c213",
+      "traj_id": "7d05dace92a4",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "48e6c27af59cbb218885e333964976a217f4eeabc428177f15596e95ea6618ba"
+    },
+    {
+      "task_id": "5ac3bff15542995ef918c213",
+      "traj_id": "950f79fc6809",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "1ca1b6e8f06065a9f809d39b13c3e6dc1aae28c345705cc72888c7ece2f34439"
+    },
+    {
+      "task_id": "5ab9668c55429970cfb8eaba",
+      "traj_id": "c3d71dd6bcd0",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "3c2d8b16750ec9e8a370689eef27b6f9205009276d817a8f480025c810967ced"
+    },
+    {
+      "task_id": "5ab9668c55429970cfb8eaba",
+      "traj_id": "7e072296c6cb",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "ce8171b8c756f33ad4d78569c21342c812f6280ddd0f638eec7cbe128c71b590"
+    },
+    {
+      "task_id": "5a7f7b365542992097ad2f80",
+      "traj_id": "4ccf2c294588",
+      "label": "solver",
+      "llm_log": "editor",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "5c683401c3ca04e6eca9a2835e32bb79072124e6dee25fa84a369111fc1e4ded"
+    },
+    {
+      "task_id": "5a7f7b365542992097ad2f80",
+      "traj_id": "c2e834b525ba",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "6135d87e018c63df611ff9e3cb466d7f79380052a1523c55bba4319e1dab20b2"
+    },
+    {
+      "task_id": "5adf3e835542993a75d26442",
+      "traj_id": "c4e4e3dc74cd",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "3d11025dcd6c97e63593d3d15a2efefe1b16eaf10b39170588777fc416d09e87"
+    },
+    {
+      "task_id": "5adf3e835542993a75d26442",
+      "traj_id": "eaf032209b4c",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "1179d2d9e1964dafc5cc088ed91286c85519219c022b6015147691fd9d5ccfc9"
+    },
+    {
+      "task_id": "5ae63cc55542992ae0d16298",
+      "traj_id": "690805f0193f",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "cafed7de2e1917fa91c6378e4a53ef2b0ab1774dbaf4e8b3bb04d6df9845f31b"
+    },
+    {
+      "task_id": "5ae63cc55542992ae0d16298",
+      "traj_id": "0c38988a71e0",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "5e0c3ba5493ec7725b20283bc0d4d9b4a1d7a9655850f1cd4e798fe97dc36dbb"
+    },
+    {
+      "task_id": "5a89019a5542995153361259",
+      "traj_id": "a3446f34e29e",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "6d9555f7544ce5fbd3b81fe6bc277f47701cd75223f67c8f917d4aa0c2463169"
+    },
+    {
+      "task_id": "5a89019a5542995153361259",
+      "traj_id": "475a0f6e8472",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "4f8f5906299759a2134cf50f5cc76b6a846ec7ab20c29e862e525712a3f77279"
+    },
+    {
+      "task_id": "5a78f26055429970f5fffdeb",
+      "traj_id": "f593405a5ad8",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "7ed0ad45328aa9f4cbacdab5e3833db09f36a0c7aa89146f27389c297de51bef"
+    },
+    {
+      "task_id": "5a78f26055429970f5fffdeb",
+      "traj_id": "e47ac5beaa3a",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "bdc7ef0964996b818344759d466e7ab989eea3a03ea10b51fef24ba9ea5afbab"
+    },
+    {
+      "task_id": "5ab7f0015542992aa3b8c88b",
+      "traj_id": "be7e6d91b78d",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "e9b09546b89874f22706baa9a539d033fcabc7724135dbc97ddbe911fe104007"
+    },
+    {
+      "task_id": "5ab7f0015542992aa3b8c88b",
+      "traj_id": "37df06a16e07",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "1766ce3eb52e8f045df80782e45bf89a22da1c43595cdd430f0246ec6e0ab59a"
+    },
+    {
+      "task_id": "5ae057fd55429945ae959328",
+      "traj_id": "e136e4c0697a",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "7812204a5c91eb7bd4627dba4e5b77821a46d3287c9d48e969c1875c3749c90d"
+    },
+    {
+      "task_id": "5ae057fd55429945ae959328",
+      "traj_id": "1b9f80e41626",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "7538498807eaf7422c69398ff6516b1caa47bfb389d20a0cbd67499703ead8b9"
+    },
+    {
+      "task_id": "5a78e9a2554299148911f995",
+      "traj_id": "e1a44ed2eb84",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "b24f33e6af4ac2b0216c6be0a7f4b2598e4a2b11bfee89126aaec6f5e455b9ea"
+    },
+    {
+      "task_id": "5a78e9a2554299148911f995",
+      "traj_id": "be148bfdd7eb",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "9171de318c1e93aa0ec3e82e7ed000292e6e8370f5961b46f05eb8e4a93507ea"
+    },
+    {
+      "task_id": "5a83eaae55429933447460b4",
+      "traj_id": "784cc6bb7faf",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "e7975322be5dd5c8e3d3fe0d6d6f6c68f5425d26e5d1309ffc8cb9aa258ab5d7"
+    },
+    {
+      "task_id": "5a83eaae55429933447460b4",
+      "traj_id": "19bfd1d28fe7",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "dea671a81ce69713546b8a1df1cc69db832b407c94c3c29d656789f8a356649f"
+    },
+    {
+      "task_id": "5ab53ef1554299488d4d9920",
+      "traj_id": "33e2ccf14d08",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "46ce06aaf78fb3a9413ddfa92c666e52b8a60765fe5546a30baa1fc61cdd4d31"
+    },
+    {
+      "task_id": "5ab53ef1554299488d4d9920",
+      "traj_id": "77d5cad5f1a8",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "fbc038fa407c15723e25ea1dd8e10810229b9d6bf5b5252193d2cac5f8644156"
+    },
+    {
+      "task_id": "5a8468c95542990548d0b2b1",
+      "traj_id": "98bf35588fdd",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "653acc99d50224e561dc6906b79acf1a80e1ee0282f85c37d9d486630e060538"
+    },
+    {
+      "task_id": "5a8468c95542990548d0b2b1",
+      "traj_id": "a5a23f1d1afd",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "f13d9ca46690e8941a00c686ded49c998dacf12a55d6b7197ae452227fa86610"
+    },
+    {
+      "task_id": "5ac2ab9455429967731025f0",
+      "traj_id": "b38c1f71f38c",
+      "label": "solver",
+      "llm_log": "none",
+      "step_correct": false,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "e7ea02739ab6c6ac7215fa19c588cb075705955e889221d5cd7c1220f7786592"
+    },
+    {
+      "task_id": "5ac2ab9455429967731025f0",
+      "traj_id": "4148a3d1d1c8",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "3d6009fb02ac5cd42576d6bd9a2e01f239245c2e14fad039bfeb720a7a137de0"
+    },
+    {
+      "task_id": "5ac2ea1a5542990b17b154a1",
+      "traj_id": "4cf035a600de",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "bfbfbcfe9423ee6dd54edd91dc1a3c7776cade5af7a71ce7551789909dcc2724"
+    },
+    {
+      "task_id": "5ac2ea1a5542990b17b154a1",
+      "traj_id": "f03caa29ae90",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "d6dda2268dd36dd6451f2364c6b8d2bf6cc321481415c1669b7f7055f289ceae"
+    },
+    {
+      "task_id": "5ac0d83a554299294b219038",
+      "traj_id": "1deca4181079",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "6dfce025fce14daf624b5cd16fe2f140e357115cd6aaa3ba454787f9eb928b98"
+    },
+    {
+      "task_id": "5ac0d83a554299294b219038",
+      "traj_id": "2b2b25b15747",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "72c1f393314e071c95ae9afed629af0cfca85531bc0568834d9d9213c8b89f9c"
+    },
+    {
+      "task_id": "5ae1d5a3554299234fd04319",
+      "traj_id": "82229de34957",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "5971f35eeab0f11a5253edbcbc0d898831a63a2e78c367ad0cde1be4e60a2b8f"
+    },
+    {
+      "task_id": "5ae1d5a3554299234fd04319",
+      "traj_id": "757a93fb47ea",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "abfb404ef4d23de45b264da392e5f3b2144fc03d278b8ebaf720e3618dee3223"
+    },
+    {
+      "task_id": "5a7da0de5542990b8f5039d7",
+      "traj_id": "2c2ed3250e7f",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "d8849bfd0ea35d78a8a602a83bc5bc00769eaa42b5012af545aa2e5135a8ea85"
+    },
+    {
+      "task_id": "5a7da0de5542990b8f5039d7",
+      "traj_id": "840ce463d28a",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "12be3e31e89fddfc3776485777dc9e64a3d1c121005bf878e7b9160c7609d842"
+    },
+    {
+      "task_id": "5a84f4c75542997175ce1f31",
+      "traj_id": "5f752fbadd04",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "c30c5ee7b666e91c8c50b0ce743be7cabee79957995aaf7e6c1673e372ab2a1e"
+    },
+    {
+      "task_id": "5a84f4c75542997175ce1f31",
+      "traj_id": "cc30981afbb3",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "ec840de9b1dff6d9692a038c7e90cb3efb94fc4804cf151176511dff89990f16"
+    },
+    {
+      "task_id": "5ab5820e554299488d4d99c3",
+      "traj_id": "74ae6c3580b0",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "9d50dbcab04f0bb0dc27e20aa6062f39b5ecd4ba92b34a13bd70cde0dc0157a6"
+    },
+    {
+      "task_id": "5ab5820e554299488d4d99c3",
+      "traj_id": "242a57bceec9",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "ff962cdcaa7311f2db030d95e7ecf11d55ea4029a34e7e200af06c939f9d0bcb"
+    },
+    {
+      "task_id": "5adf36c55542993344016c3e",
+      "traj_id": "cd22640935fc",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "1debfc3912196288e6a215339075963535f2e012805aeefd013959a09f2faf88"
+    },
+    {
+      "task_id": "5adf36c55542993344016c3e",
+      "traj_id": "c2fc52b2bada",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "c8f63764ab2b13d5c265d4b2520da9e787e87fa3c7e8cdc6a5dd8ef4bb56931a"
+    },
+    {
+      "task_id": "5ae684925542995703ce8b71",
+      "traj_id": "3ba0061d76ea",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "091e4e5a00fa5d3cf94d3b6bd52fb09bed646c946bbd1a78151394ee5b9d74b3"
+    },
+    {
+      "task_id": "5ae684925542995703ce8b71",
+      "traj_id": "0c86459bc473",
+      "label": "editor",
+      "llm_log": "editor",
+      "step_correct": true,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "65c5c30696df42e7aff53715369e2acb598101edafb1e3b8616e41346bf7e8b8"
+    },
+    {
+      "task_id": "5ae096d755429906c02daadf",
+      "traj_id": "c657dd3f92dc",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "fc0684d23b3d4b7d379e98b3862f32a8ca5dee7dd494684549e94fb9ff227e88"
+    },
+    {
+      "task_id": "5ae096d755429906c02daadf",
+      "traj_id": "1107d299a1ec",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "e6df35fe6418b2d6aa65df1e7068f129b8220800739c01c6e8e449aaced9dd4f"
+    },
+    {
+      "task_id": "5ab72a025542992aa3b8c7b8",
+      "traj_id": "e9eaf5deb777",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "f1911331686be23f51b6ab95b73a3689938ca8011c543bbecdfc00ff37862626"
+    },
+    {
+      "task_id": "5ab72a025542992aa3b8c7b8",
+      "traj_id": "6ceb9087f767",
+      "label": "editor",
+      "llm_log": "verifier",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "14a3fabf82e7c851e0404750dc76663b1c7e8ac8958891047ab7fb75243a50ec"
+    },
+    {
+      "task_id": "5a7faa215542995d8a8ddee8",
+      "traj_id": "c7a5da39676c",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "3f99c06b37c9dd58c038b6be945c727df242b1d30ef67578adba457b0a81632d"
+    },
+    {
+      "task_id": "5a7faa215542995d8a8ddee8",
+      "traj_id": "7e78557004a4",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "8eceef56cd1f938e922087976a21dd47cea16b964abb34ce28bf98b7025d7e7b"
+    },
+    {
+      "task_id": "5ade3e69554299728e26c68d",
+      "traj_id": "0843b87a3a1d",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "79c9599bad2e0537a53185885a54dbfd2aa369a8d72c59582337d583c54a8681"
+    },
+    {
+      "task_id": "5ade3e69554299728e26c68d",
+      "traj_id": "cf0ac732d3de",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "43de1e937db55ea376bfe27c79e01e9d526eaa31e81c8f02ac6277a7008aeb04"
+    },
+    {
+      "task_id": "5ae5f1a8554299546bf82fd9",
+      "traj_id": "fbf5af4612b1",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "739e87ea187216cb9586ff5d3271710f3a9198f49c4e0ad644eee760bd422482"
+    },
+    {
+      "task_id": "5ae5f1a8554299546bf82fd9",
+      "traj_id": "611c90d8bf1b",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "504d48e1c09e0d091c8d068c628d641ee0e86998b7d1e27c5518f1ca131a0137"
+    },
+    {
+      "task_id": "5ae0361155429925eb1afc2c",
+      "traj_id": "6a8618a64732",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "c4fba2a9bf4c182b972f77a46460a726dc4c60be950e094c7b4f5d1e9db500d0"
+    },
+    {
+      "task_id": "5ae0361155429925eb1afc2c",
+      "traj_id": "15793bdef795",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "8ff54cdac1c02c0adecf63b783bb34cfa78fe85fbb545a7eb49d865864563249"
+    },
+    {
+      "task_id": "5a8fa2955542992414482b11",
+      "traj_id": "12b9c0bbeec7",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "12d412b2b47ad808e50c87ac161bef2b77eae87ceb13ef57e1d6b18a5f222a2e"
+    },
+    {
+      "task_id": "5a8fa2955542992414482b11",
+      "traj_id": "103dd8babc63",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "9069eeacf62b6ce77b2696170d73a94183fa0b21b4ad8aff430b83846ece62e8"
+    },
+    {
+      "task_id": "5ae75a4c5542997b22f6a6f1",
+      "traj_id": "20e7bf6565ed",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "95d40358378b9e2c3a546cda397c498447dd8a7614807af754ffa300adf2c076"
+    },
+    {
+      "task_id": "5ae75a4c5542997b22f6a6f1",
+      "traj_id": "f927c8da8e5a",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "3bb3fe39be0cc7ee8a4e7f9625421c9f6d66a7e56dd4ef965730979f7ceeef4f"
+    },
+    {
+      "task_id": "5a7df6e65542995f4f402353",
+      "traj_id": "5d5c78c29571",
+      "label": "solver",
+      "llm_log": "solver",
+      "step_correct": true,
+      "changed": "solver",
+      "fixed": "solver",
+      "key": "46e09ade2303a191cdb6b522ab877b96cbff3d99e485400d90b0f1b1f5d73276"
+    },
+    {
+      "task_id": "5a7df6e65542995f4f402353",
+      "traj_id": "f99f3042edca",
+      "label": "editor",
+      "llm_log": "solver",
+      "step_correct": false,
+      "changed": "editor",
+      "fixed": "solver",
+      "key": "bd5f488838f9d716cdcdee4dd78ee6ce306affd812116af67aeec91231f8d71f"
+    }
+  ],
+  "usage": {
+    "api_calls": 144,
+    "unused": 0,
+    "models": {
+      "deepseek-flash": 144
+    },
+    "finish": {
+      "stop": 143,
+      "length": 1
+    },
+    "prompt_tokens": 81966,
+    "completion_tokens": 14400
+  }
+}

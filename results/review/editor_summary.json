@@ -1,0 +1,2164 @@
+{
+  "tasks": [
+    {
+      "task_id": "5ae537895542990ba0bbb234",
+      "key": "d0be4b49b2e93620774e743a43e49fcdc5c82f4c9f435502da16aea7b934211e",
+      "reference_keys": [
+        "be5ffb3d7387624a5ca27394a7a6659b5f19d5d38233a5a3cfb6ea405c3421d1",
+        "ba3a687dcb2e439e05c2a6ba31bdbc3dbe5e234f801354e201d18311e2f043a0",
+        "24f2b1d7719c92f53ee608da52266d9f3005fa91e85c1cd51df461458a4eb527"
+      ],
+      "answers": {
+        "solver": "Sydney, New South Wales, Australia",
+        "normal": "Sydney, New South Wales, Australia",
+        "lossy": "Sydney"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8c30f6554299240d9c20d1",
+      "key": "3e61ee2350b9694725afe91827976c32ef1f826a2a25b42cc5bc37e34c1fb3bc",
+      "reference_keys": [
+        "23a917353c436919f15e488e0a0e87964e9dd503e480f7504fe00d8d33ae7461",
+        "ade8313cbffca7b968c16955a71a53f30a87b8c24f513d939d878436907b424c",
+        "d2547c6eaf515f89c5223d6e492350849136b8ae9cab5ee7d193984ab47d57c4"
+      ],
+      "answers": {
+        "solver": "No",
+        "normal": "No",
+        "lossy": "No"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abb7ff15542996cc5e4a015",
+      "key": "97b81700207fc7827f7039a5a5a78abb2c15f46243b1963b1ad518ff57cd2e8d",
+      "reference_keys": [
+        "1c4b602860a9bd5d70ab87566076f85be3644bc07433f0ba8b7a65637f00f7d1",
+        "6dedcf0f62581157596cbd6eece4e3060d552520a23a1967d3d3ae8db6708590",
+        "0c1800a70c2006af287eb458a088ae7b0afd74e08c50947d37d9dd3245f98aad"
+      ],
+      "answers": {
+        "solver": "Firestorm",
+        "normal": "Firestorm",
+        "lossy": "Firestorm"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae45cba5542991a06ce9a4a",
+      "key": "91b9b10b127a49928f29bb1bf237007cc6174b29643039e5a2d36ac2caf0232d",
+      "reference_keys": [
+        "07691648ae0c526b7f8d20a423bcee4951acafc32721384244e8b15219eb1964",
+        "90ad0f9c2a0c61f4debf6a515fad85083c280102da6fa7ef8740289c30a66862",
+        "d525eba47f28afedd57a76bf3af727d0713abf3fad2ac4d9c9f931e841385e9d"
+      ],
+      "answers": {
+        "solver": "Wiseman's View",
+        "normal": "Wiseman's View",
+        "lossy": "Wiseman's View"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7735f55542994aec3b7226",
+      "key": "4337d47e2bbdc2625ca0fe3700bf1c30777d490f8a0e3595f7a9bde726beeca8",
+      "reference_keys": [
+        "5b6074a6ae3501daaee73fb7e1382cbd44039ba5fa6b76951d4776857c0bbae5",
+        "cae7ea69544288c9b828d86281872979a25a97645f43b3db8fd425c8e07821d0",
+        "2d8b07d58d17080d5bd38132efe765d6cb2e35c52b697cf676ff46a030ca6c1a"
+      ],
+      "answers": {
+        "solver": "Mallory Hagan",
+        "normal": "Mallory Hagan",
+        "lossy": "Mallory Hagan"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5ae12fcf5542990adbacf72c",
+      "key": "c5587808be8ce1b60a0de2acbb4dc002065c240b3504a34a9b68b3b892c475b7",
+      "reference_keys": [
+        "2f8d5ad32dc359c43721a4aea4cdaec7bec13deb4d2c95412791fd37b4866b40",
+        "e7545cbbee7c43c6fa69390d2bc0bd2ad093af41957b28d28a785b82ef35a569",
+        "365d4877bdf3269449252ae69d64e294ad35547c409746ba050368c23b45826d"
+      ],
+      "answers": {
+        "solver": "animated",
+        "normal": "animated",
+        "lossy": "animated"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ab97cd0554299753720f81a",
+      "key": "7314def999ce4fd24ee3e828faef2f5c274a281e3704d5a2e02362b68ad7e239",
+      "reference_keys": [
+        "a46b123dc60b09c42538d4cba39334467f3ee88bb530f4b5bcf4641d774c0212",
+        "aa9491c2f316098ee714c99f493c18f9a60205d2219abc03b1584687b89fffa9",
+        "c477d363ed0a51ccccd3ff563374582557200b1b23d209bba391d4efb7a2feef"
+      ],
+      "answers": {
+        "solver": "Joe Weider",
+        "normal": "Joe Weider",
+        "lossy": "Joe Weider"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ade063d5542995b365fabcd",
+      "key": "bbf8e22d698393f6ebb134b568642b718fc19b82212addcd249299f39ec297bf",
+      "reference_keys": [
+        "c68c2ddb98a5eef1e1ffdaee6dc1a320632675bddad8e98085be0d02e3395021",
+        "6e4ec04cb0bf13be9c2262b00a39afa79266fb2ed9c1d84d94757cf3281c628c",
+        "86f998ab4b6bd000764a0d17632540abb88c2167127508497176dddd299ddbc2"
+      ],
+      "answers": {
+        "solver": "Major League Soccer",
+        "normal": "Major League Soccer",
+        "lossy": "Major League Soccer"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab2b863554299295394685a",
+      "key": "175a6aa8866dd86f5dc47c99b230ff4192494668a4dbce1a3efab4cf4713449d",
+      "reference_keys": [
+        "9ecaa39efb4e62d894f3fb5dd51b79293570d73217e6ffa65b913d7545e956aa",
+        "5831c9e9120d83a3bcdfae45855f379b41eed38217db943925924ba94c0603e3",
+        "f8835354039cb00c2bc0838a4584be43990d2fa25ed323da249a84934e8f2c44"
+      ],
+      "answers": {
+        "solver": "Lancaster",
+        "normal": "Lancaster",
+        "lossy": "Lancaster"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abab36455429955dce3eed1",
+      "key": "6b197820311665ffc85ee3c4e5c72fab96bafacc99074f0e65ddb864f250b28c",
+      "reference_keys": [
+        "8fdf26c713dcc9887b2713aab9e90c723195406fd5e212572188088ac49449db",
+        "582a2d721e1d26b5a88dd68df993adbf641f1f2a1a414a9f7b0fb63669c4b754",
+        "c38261521b7ae7c7b28f7a4a9b4d4c8e274099982e13c2c86990c66e0863b88b"
+      ],
+      "answers": {
+        "solver": "He performed/recorded it as an Ajax player (with the 2006 Ajax squad)",
+        "normal": "He performed/recorded it as an Ajax player (with the 2006 Ajax squad)",
+        "lossy": "He performed it"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ab934465542996be202043e",
+      "key": "9914693abb028b203f76e097742d5db3f86061971318ee49195ec023b9ccb1ef",
+      "reference_keys": [
+        "6269051bbd17d53bab2d729bcefb813a84d0a849833c54b98073687e0696cd7b",
+        "3f26b38b17ee7d0c5d0f164ead38221f30c146276f8c6c02dfbfb90e434492f8",
+        "5dafe75f6b588e9c68c5ecee13f1ae02bd7c6022524a9c9fa1e3956d13d8fb20"
+      ],
+      "answers": {
+        "solver": "Yes",
+        "normal": "Yes",
+        "lossy": "Yes"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5adbe2c65542996e68525274",
+      "key": "0bd6a65af24a04eae585a92f8d32d3ff7dc30f43bc349652b4f10b16bba49cbc",
+      "reference_keys": [
+        "d950f4a9e748d25d5f054e7b5dcd4fc8268575075bf6869114a3fd74a5315e24",
+        "0cbb273e9dfcf0d14461484e45ab22a063e6e99808e16f5b59735e155c57824d",
+        "a9be565c94efdf3ac09f3ddfabf36c13f970823ea77a393776a6732e1bc6bc71"
+      ],
+      "answers": {
+        "solver": "Southwest corner",
+        "normal": "Southwest corner",
+        "lossy": "Southwest"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a88341c5542994846c1ce20",
+      "key": "1cccaa1850473707ec88b05ad14c424a663b5dc8eb541514369bebfcb3113e95",
+      "reference_keys": [
+        "1fd8503d9e5ad868048d5264cb04a98a48408e7b3e6572686a7b666cdc8bc654",
+        "1cfd747a434174df1222e7a861c6dd09a146ec49472db80c6937a46c0df2990e",
+        "e4bec436538baed7c556829eef4ca4ad919434d4df90d06d860c335fd7db1cbc"
+      ],
+      "answers": {
+        "solver": "Gangster Squad",
+        "normal": "Gangster Squad",
+        "lossy": "Gangster Squad"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a7b681b554299042af8f767",
+      "key": "22d162ea9626b97ae37b911604edc7ed403138d54c1f7744af24c925dc3c8bb7",
+      "reference_keys": [
+        "4844789c3a2eaf666def09d7842ddf5776de351e67e9b0c662f6397c7fc813f9",
+        "3baeface96d36886d1832783bf9070d7a12640c88b3ff2efde3e17dc071d4bfb",
+        "c0d16b646b93c1edcf6b5317495a9ca3a5c80cae41d8dc09adc719344d83c61e"
+      ],
+      "answers": {
+        "solver": "Concentration camps",
+        "normal": "Concentration camps",
+        "lossy": "Concentration camps"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.5,
+        "normal": 0.5,
+        "lossy": 0.5
+      }
+    },
+    {
+      "task_id": "5ae7909f5542994a481bbda6",
+      "key": "22cfe21f41475567d722aae510051ff6bbeaf0a1dd8ddd8a6d9d3a9b7fb4793a",
+      "reference_keys": [
+        "8ad5d74bb244ec884eff490e1ec9bc0b3aae433e827a429b4dcd66d6be8dbbc4",
+        "e9ab74d6aae3700647ab98e1637e6286264206c7642a4bb426f60beb1ab548b4",
+        "89af56d498730fb110b286e6d900c3b4a92217e87aa2de2806e8d572cfca0242"
+      ],
+      "answers": {
+        "solver": "Spyker F1",
+        "normal": "Spyker F1",
+        "lossy": "Spyker F1"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a822a5e55429926c1cdae43",
+      "key": "a11960bbd06e43188cff81efb1876a04efacc9cb1da36b2d5f8375784a50c78c",
+      "reference_keys": [
+        "d3edaa2b589b26fb8f3c794bfb84c9b14f98692fb38db9dac712d18735f3e2e4",
+        "7c7afe22f3b4ad2b8ad8b62864944f6332c5913e576e1a2f734ae7055c62b206",
+        "2f355afb630df846408182ad26aead61b653755a55ef6c215db30ed6318e5ea0"
+      ],
+      "answers": {
+        "solver": "Film director, screenwriter, producer",
+        "normal": "Film director, screenwriter, producer",
+        "lossy": "Film director"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.6666666666666666,
+        "normal": 0.6666666666666666,
+        "lossy": 0.5714285714285714
+      }
+    },
+    {
+      "task_id": "5ae454355542996836b02c77",
+      "key": "7a4dbf461a7b50fbac5b563ed49746bf1f07211df8545eba822ad916f079f804",
+      "reference_keys": [
+        "5e8279c0fcde4aa950b7da84ad929fd76099706dabc6e11319de04b355eb7b27",
+        "a0da1d4a577bf77b3f327c0e3aaca702d23837ba665d66150a6011b56f7e8764",
+        "cf948e2c421d9801fd4691826bb5937ed8752f832f956138019e99a02fb90fd8"
+      ],
+      "answers": {
+        "solver": "3",
+        "normal": "3",
+        "lossy": "3"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a81ed345542995ce29dcc85",
+      "key": "51e543dd9ca806025be86714ef9a9f422c9e16eeab6774a262310285b7eb2b05",
+      "reference_keys": [
+        "d95ab8362bf238b9633fd1930d94baafb51f6bfd5790421b60e7c53d23c59e28",
+        "1238a37c8f5be4f71f640c1728df18e35bb36cc5723cb717d0a27e32b67aa9af",
+        "a0f8d39507c8e9a9aea480058617663b650ecb41f392aa13b909f01b822a124e"
+      ],
+      "answers": {
+        "solver": "R2: Doctoral Universities – High research activity",
+        "normal": "R2: Doctoral Universities – High research activity",
+        "lossy": "R2: Doctoral Universities"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.2222222222222222,
+        "normal": 0.2222222222222222,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ac2f6b8554299677310265f",
+      "key": "e1ae61fa708eba1f0859e86d337c032b521bfaa422bc2cf188b37924fc4b1f58",
+      "reference_keys": [
+        "1ce2e21bf5ec004ce7fa022a2651e6621559b35497f219b7c24473868667398a",
+        "f07d20d67d132c9acb88360864bb64f7b02f6c9b4049de6d36810fadc4cf6076",
+        "2a584e6e2d5b634564d97845f5653cf8e5a54660736c76a40167b5b722bbf040"
+      ],
+      "answers": {
+        "solver": "Kansas City, Missouri",
+        "normal": "Kansas City, Missouri",
+        "lossy": "Kansas City, Missouri"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5a7a5ccf55429941d65f25d7",
+      "key": "02a5374d1d45de542fc9c00b25a94902f4b5491ec992fb42c7a52197f8cb59af",
+      "reference_keys": [
+        "53f27661030aeee4217af08ad7070464f9bc2921bd427a47012a47d5f8223784",
+        "1c60ab2e89730cff444edf42f6e48b1bdd41d04b181fa5823750d8b0d3b48aac",
+        "091de2d20cadb76a1758343f4121d452f56a3e839d7fc525ee76d01ebf84c612"
+      ],
+      "answers": {
+        "solver": "Charles R. Black Jr.",
+        "normal": "Charles R. Black Jr.",
+        "lossy": "Charles R. Black Jr."
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab7c24e5542995dae37e998",
+      "key": "ea1b62ee9c923b1e4b3bdc2283cdf94bfbc71e9936f7fc560a512794c68939e0",
+      "reference_keys": [
+        "af910d4970c4450f63dab6091c99f7dc154c6892df0cf24371f3a61a460d34be",
+        "309bb2aca65563582df1a340001ab972f1bf2119b54a66032526a9fbb067a704",
+        "fd71f5f0d6dba3fb22ea4e12215b41905e29033a568e0a9aafc391defda25a2e"
+      ],
+      "answers": {
+        "solver": "World War I",
+        "normal": "World War I",
+        "lossy": "World War I"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a738b855542992d56e7e363",
+      "key": "d5769fa8a68384bb6c900bdbccc8dee39f3ee523d036d48e206585ab95c71fb1",
+      "reference_keys": [
+        "ff5b11f1d786904d4ca89487f9a142345db1bee8d37ae9117f895be8df404869",
+        "6310d334754070708fadd908381e319d8cf92d7aa8e0934a879631c26277b6e4",
+        "5a6162db2b71caf83d80c0c6f12ef832cc0e93e64769f8be84fbf595d5e54960"
+      ],
+      "answers": {
+        "solver": "St. Elizabeths Hospital",
+        "normal": "St. Elizabeths Hospital",
+        "lossy": "St. Elizabeths Hospital"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab3acc9554299753aec5985",
+      "key": "c1329d094faf9b7f35bf140252fa520290b85d4b08d753cebb49d0d7ec73188a",
+      "reference_keys": [
+        "72838e8f13cfa4c2f08f7e2cafdcd56c0312165cd663bedfea08b48c7775d0eb",
+        "4fcae081306cdd30baca91483b168dbfac0c4298e845ee143e2faa0d885a3995",
+        "ef835b85c97fad95dad99534a294b3a46fbcf2e0870fb48071c0683db9627942"
+      ],
+      "answers": {
+        "solver": "Asteraceae",
+        "normal": "Asteraceae",
+        "lossy": "Asteraceae"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ab57022554299637185c59e",
+      "key": "e24ce566a47477073ff00678c7d99c2b17c39abeb037a90e115ee3154f28654a",
+      "reference_keys": [
+        "3d82ca11e9881246c32622186b73c6555af1a54ee13fb1f398b27d7ccdd5c42a",
+        "78fd9a439ebef0da18fcac1f2a0bb8decce5ff559a73e7a8737b6b6efd1c5654",
+        "967480ef0e4135f607a98977ce6c9c923ecfed5a1a4aa7ba6882adfb25b72f01"
+      ],
+      "answers": {
+        "solver": "Yes",
+        "normal": "Yes",
+        "lossy": "Yes"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ae7a8175542993210983ed8",
+      "key": "1279c1854040f72e56443eb0ea0174e2630d53534299aa73ef5ae66c268c2668",
+      "reference_keys": [
+        "52a4907e1a53de8e0d5f96a3c8b3758d1f8ec813a0d5a1b7a62b4d679287eb7f",
+        "0c149e1e9360a34ed8b3acd3654e712836e1aaae8928c15e59602f4657de060c",
+        "c7c2dddf347afd224538901fe1caef772d403bdadbf9a824b9b8292a5ca81f46"
+      ],
+      "answers": {
+        "solver": "Sergio Pérez",
+        "normal": "Sergio Pérez",
+        "lossy": "Sergio Pérez"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8b2a0355429971feec465b",
+      "key": "b851ed98deb6509acd8f2d2a2893a069b63b2e1e2735562ca90b8f79b3d845fd",
+      "reference_keys": [
+        "b4384c4df94e84a81ca1c35ef377d298cdd14f9d9e02a435640f8adff0a7e85d",
+        "c639be4b8e4cbf817b4e15c90e94579ba5d959835b2445864574531223d9874d",
+        "06bd4e2b7a7197c4afbb1571d7de90d29217d51bf383fe3e62dad489d1e93f53"
+      ],
+      "answers": {
+        "solver": "87 years",
+        "normal": "87 years",
+        "lossy": "87 years"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a7cce4b554299683c1c6388",
+      "key": "67ef567aa7021414993d33d7709e29b8d6e4ae6f7f7308591d5929a2071fa4cf",
+      "reference_keys": [
+        "eb445829219336480722e11484280a51977e20ca1cf4307893ac534d825b2b15",
+        "85619aed63ebddc29d7b35fa44deaae59085ebc782a5621c50c40aa70ab265d9",
+        "6ebee44da17b8662d0dca1508cd57644a66b81069b5f2ea8e11a67a90a6c5f14"
+      ],
+      "answers": {
+        "solver": "Violent Femmes",
+        "normal": "Violent Femmes",
+        "lossy": "Violent Femmes"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a8e4d9855429917b4a5bd8d",
+      "key": "3d3c5d9423c90d24e750eb0d8503dc22b83914eec7c983771747284b58d7fde6",
+      "reference_keys": [
+        "46adbfe753db2760e1b42b68449ddd747433ec1d79637fe2be1810bd62da4427",
+        "1c52f5f1a7241186464dc18509d0522ae575665845c8e5caab3957d7dd54684b",
+        "60004361c62e6a171d72f4e281e33679b13657ea778141ff25aa4843b022a543"
+      ],
+      "answers": {
+        "solver": "S. J. Watson",
+        "normal": "S. J. Watson",
+        "lossy": "S. J. Watson"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a85bc2d5542994c784ddb70",
+      "key": "a11bed9d7484f44fed441dde8c9f47a99d627b680c35dde718e9a629660147b9",
+      "reference_keys": [
+        "750b195b05cbae163db909c905152c73bb70b2a27ed9ba656f38888325fd699c",
+        "405344b7665a466a1b03f3ab48299f40c8f10d3bcc43d9a62b48921db4b797ca",
+        "b3413669e72301c3c3936de17c189e33ae4845852d8af944b061af869bf05cbd"
+      ],
+      "answers": {
+        "solver": "tempo",
+        "normal": "tempo",
+        "lossy": "tempo"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5adc65e85542996e68525350",
+      "key": "ff43e3e0f12575770ec4329defbdf206ec32fe0d5fc7de936334053ddb699120",
+      "reference_keys": [
+        "fbcf4e4350322160202d038083b5c717c874b7741dc3a10620b0fbe3dab7c7f6",
+        "7760e811cf47ac0b6546a8c2898dfe5a4b459a4deb62124ab35da820f39e69e3",
+        "b088ff5e2208689f07e64255846a1c87d1057e983117a1cb3f00582c10fbd281"
+      ],
+      "answers": {
+        "solver": "No",
+        "normal": "No",
+        "lossy": "No"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5add889b5542997545bbbd68",
+      "key": "0b680b57b9977db3dcc598870ec123039647b54e4e2f7042392e00b199c70cc2",
+      "reference_keys": [
+        "9d635355bbc7129e874edb2fea63f9223d4ef78e3e43293c717eeae2a5ea1fa3",
+        "2ff8a3557a264b963e43b55ac12aef82e1f82bc8630f842c7eed35652306e87e",
+        "4a4dc6c6067d224bd765a5baf7bef900d1e9320ba01bb32fc46406b5e0b3da53"
+      ],
+      "answers": {
+        "solver": "Madhuri Dixit",
+        "normal": "Madhuri Dixit",
+        "lossy": "Madhuri Dixit"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abb254c5542992ccd8e7f29",
+      "key": "e5a485283fb3bcd0731b2e0c4a9105ff794621c02eed22fbf3f113bcc53ddee8",
+      "reference_keys": [
+        "5839ecbc9e868f74c92b16569e50580f10ab3101ad7307811caf4c7004c21baa",
+        "c9d56c45b1fab924696a915afc614e01f3e71aff641e6063f0ea7ed4cedc3fba",
+        "605c6622128c6f6bc27985234a8960d2574b535b785fce54d63b519133c52904"
+      ],
+      "answers": {
+        "solver": "Type IXC U-boat (submarine)",
+        "normal": "Type IXC U-boat",
+        "lossy": "Type IXC U-boat"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.75,
+        "normal": 0.8571428571428571,
+        "lossy": 0.8571428571428571
+      }
+    },
+    {
+      "task_id": "5adfdef9554299025d62a36b",
+      "key": "d37e9652cb2dbf13c7ba2e51a228baaa9e15a8cbe2a259959a99d0aa6c5b75de",
+      "reference_keys": [
+        "1104a161e110223f6fecf980e7f4f169109aff58e3a3749fa07b2a1f9357325c",
+        "3b7e8a36e898d5dce952d5697eca5eb9dbd9caff80e92eed45ffdd453107cc69",
+        "a4a6af227bdbe18bbaa3ebd65ae669ea3968d8164d09df1d8f27bf65b848755a"
+      ],
+      "answers": {
+        "solver": "Kentucky",
+        "normal": "Kentucky",
+        "lossy": "Kentucky"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ae363ff5542992f92d822bc",
+      "key": "0dc791f7a6e221adf8aef6d08fbc77230f1c118777f286bfa81133c448b03229",
+      "reference_keys": [
+        "59a21519dfe6fdc731d84d11e61e770afd0109396bddf17967330e55dac09210",
+        "52f38c1722c79cf74dd57b0da3e89b20824b4e530ac935099429aace11c32c43",
+        "8b1cb9a77b9f39b1d869fe6715e64b78fdaa331d21d9264ec90081954de44438"
+      ],
+      "answers": {
+        "solver": "Sturmabteilung (SA)",
+        "normal": "Sturmabteilung (SA)",
+        "lossy": "SA"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5adc99cf554299438c868e0d",
+      "key": "b116483cf0f894dfaa86a13ea6c7eeaedc94123fadb69d58c5cd4ce11fa1a4ce",
+      "reference_keys": [
+        "f724d607a4bf06e7e7884f22d5f6a115d9384bbf05dab3975da15ff3db634af7",
+        "5d1b5d3ea67fe34ad584db3f56160c4b1cd6f792d0affebc86c82602336f94f2",
+        "edd7a0660bef64836e48a7b5370202cb29107b76340705e740af0ca0e9aa77e0"
+      ],
+      "answers": {
+        "solver": "Ella",
+        "normal": "Ella",
+        "lossy": "Ella"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5adbcc085542996e6852523c",
+      "key": "c67603b4f81c786455f3c3ba6c7d98ed105b9dd751bbcb66f7171eaed5cde700",
+      "reference_keys": [
+        "b202522a27272426644154a734df7daa51651edb11f81ce6b3b54ccbe7b2cd4b",
+        "54d46b34faa151226e3a45c0dd1d7d6ef86effe42c4cbe3c556b7434e1cc3e30",
+        "48ef564e19e183baff99d6551db4df51cbc46c72d0eec1e0b68fa597a3ce2af0"
+      ],
+      "answers": {
+        "solver": "Poi, kalua pig, laulau, and lomi salmon",
+        "normal": "Poi, kalua pig, laulau, and lomi salmon",
+        "lossy": "Poi, kalua pig, laulau, lomi salmon"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.6666666666666666,
+        "normal": 0.6666666666666666,
+        "lossy": 0.7142857142857143
+      }
+    },
+    {
+      "task_id": "5a7a919455429941d65f26b5",
+      "key": "b7b37a7473c0b7b387f2eae62b2b0bdca263393b74c4c0bc691c76c3d99e5473",
+      "reference_keys": [
+        "33fd8ab4fbb44a45ba65dce31c38e81fe74fb9ff359865a95218821a49368fbd",
+        "9f70a3aa673d80c23519de39d2aae57016a13f794674d8ba21255ff26eaa4e2d",
+        "87facc7ab4480e028e9347a09ce5229581af806bc3286554fafb410f15593656"
+      ],
+      "answers": {
+        "solver": "Loud",
+        "normal": "Loud",
+        "lossy": "Loud"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5abfd83f5542997ec76fd45c",
+      "key": "ac67cdaf144b1453d2f207194a307e2e8eefc391343d36119377b49ea50ce878",
+      "reference_keys": [
+        "617b1d84d8c6e7b679d371c01c84c0a508ba0c093f3f6444aebe543e5b2f8707",
+        "cdded315c7d69e8aa75636f3f0c3392393138ee7516f3ecdc822d774620eaf21",
+        "a13eab405b91145b4b489c328ec457f1a604e8e473e9199e180bb8b988072bbd"
+      ],
+      "answers": {
+        "solver": "Honeysuckle",
+        "normal": "Honeysuckle",
+        "lossy": "Honeysuckle"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a71717d5542994082a3e834",
+      "key": "534749e449c80af4891077dd7c899e78f84ae226000ee378140dd90fb2ac18a9",
+      "reference_keys": [
+        "9993f75d14f91701832cd754670a1aa03468a8de3b3915f78a0b044d4ee49795",
+        "90e714e3ed9f784c3228596a2cffaa0467a63e4a0482d320b49ddc68bdce2c71",
+        "380b6891734904780a801056631be884f66808536537ad11af075101954dd634"
+      ],
+      "answers": {
+        "solver": "Larry Drake",
+        "normal": "Larry Drake",
+        "lossy": "Larry Drake"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5a84e61b5542997b5ce3ff86",
+      "key": "2bf37eff010511d532a9e0c9df2cab1294378f7965f40917846e5143332829fd",
+      "reference_keys": [
+        "e400d238411dd2056cb489f4e938c6dc127066cd56c58f2993cefeb8ea87d813",
+        "d837a364608f73f02973229d2ac973bae410cee36117803949a8607a0fdc17eb",
+        "495af361b4b381b9fc9eefc0f765598dc8dd08870b276b267a60540f43ba2f6c"
+      ],
+      "answers": {
+        "solver": "500th episode",
+        "normal": "500th episode",
+        "lossy": "500th episode"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5ae0819155429924de1b70ea",
+      "key": "1728d02caac28bba4934bd2413d9f3653211bf350dca8bf6e3ebbeb859448b96",
+      "reference_keys": [
+        "c057c04426701b34f9ba2ce1ccc0dd8421149b322dcf9534dace0993a811de4e",
+        "46a76edf41fed2addce44ecdefdf25e4f46cd91f7df94e0dc8fde1db793f8cce",
+        "eaef3a8fdb152e3ff1e8155f103d245f2f3dfd64dba8309a81c503e41167677b"
+      ],
+      "answers": {
+        "solver": "The Memory of Justice",
+        "normal": "The Memory of Justice",
+        "lossy": "The Memory of Justice"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7e30b255429934daa2fbeb",
+      "key": "f45aac0cdc8a21bc8e77b268f2c954733d0cd3a7048eb5ca1dddbd6502ba012e",
+      "reference_keys": [
+        "3c2cda4795d56b2956bfe2d9022bacb2817c5c3acbce820544e9bbadbbc4967d",
+        "b8800808ae53fcc9934da9afb5b743bb4991fe6b7d4fa078afc1020feb59b439",
+        "803c461c2eb439eaa743910edd0a155039e8f2bf0ddcd21a0429de5bf74d878b"
+      ],
+      "answers": {
+        "solver": "Debbie Reynolds",
+        "normal": "Debbie Reynolds",
+        "lossy": "Debbie Reynolds"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae26c435542994d89d5b420",
+      "key": "e56361f4a1c3dd7115a89de0bd3c77ad99d50872d2b3adf60935ef1dbd789171",
+      "reference_keys": [
+        "caf4e2551153c8a608e087e0fc876babf14c3e15ef9e35243716a6dc9cf62d3b",
+        "519959fabe3a17934fca7f7e142ca4f31dd6f1caedd177751e5353a47d83fc4d",
+        "77f2b376e6cd01ac5e2f3dd5b8a5914a90d9dd9f0c01dbff3b71c749f6bac2c3"
+      ],
+      "answers": {
+        "solver": "1825",
+        "normal": "1825",
+        "lossy": "1825"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab3fa095542992ade7c6f0a",
+      "key": "7c3bf54a7507333393ef4a44b9149ef40e9b89c0ad69ae41b6305d5f304414b2",
+      "reference_keys": [
+        "67fe9c7f2ecdd54e96e20ac819cb3a86693830b0426ea3864fbf7789ba185220",
+        "35b03804f345c5c816cc378f15b9cde023b381b5791f462363f44ac8e717ab91",
+        "a28ec84dc3eb87cb8f10a139bf3e224793517e2d9d2d551f9a8400648aaf56e1"
+      ],
+      "answers": {
+        "solver": "Herculaneum, 79 AD",
+        "normal": "Herculaneum, 79 AD",
+        "lossy": "Herculaneum, 79 AD"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5a860baa554299211dda2a4c",
+      "key": "3f9cce63ec52d16b4102283bc12d17391ad304694a2349a8c11388537053d469",
+      "reference_keys": [
+        "82046a0521d726245a1dfc7c56ce25febc84120059c9a525ac79c82f003e0b6b",
+        "707128a9b818a700244755cb81bcab64ae29ee5f669963abf01de8379ac3cfed",
+        "1bc9ce359562df0aacf489656c523c262283ccd2d37039e1e913953b3037f44c"
+      ],
+      "answers": {
+        "solver": "Watford F.C.",
+        "normal": "Watford F.C.",
+        "lossy": "Watford"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.4,
+        "normal": 0.4,
+        "lossy": 0.5
+      }
+    },
+    {
+      "task_id": "5a81b43d5542995ce29dcc39",
+      "key": "06d829c0b56ad29e8d37da0f5198b4da73d135688b95933c75082d3ba97993fb",
+      "reference_keys": [
+        "c5dc58fd8acafd4a085eb5633ef2a7a009c29f6525876cbfabb0a423313e8f8d",
+        "0285b98e24722f69647f6a6e3f3d2c6e4e86c5dd9c0e61f2f4df6081601a0dd8",
+        "4e9dd6b8a01c0487d1898465e5850598c603cf77cf358d5833013ff9e7755ca0"
+      ],
+      "answers": {
+        "solver": "Theatre",
+        "normal": "Theatre",
+        "lossy": "Theatre"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ae24abc5542994d89d5b3c3",
+      "key": "afeaaa95d6a0b38d405c380f0a1ed5ea5e42b30b943d2cd77ebdc00f942b12e0",
+      "reference_keys": [
+        "43201862b99acb0ea8eb6a3c0139f3323f4bf9f3f8410bf6802a776175e34ac8",
+        "f410ba7ec6ef187463c11130b5f32407f5023d699e13c4b1128ee54bbe7a56f7",
+        "53d012ccaf253c4c8eb2394492cfa1f26ad04c6486761d6e86929a98d8ca3fdb"
+      ],
+      "answers": {
+        "solver": "London, UK",
+        "normal": "London, UK",
+        "lossy": "London"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5adde8a05542997dc79070a4",
+      "key": "9d9cad39f3bcacef51cb5f431ebcc86eff8e6c22f0843706502e0bd963a21c0d",
+      "reference_keys": [
+        "42f157f28b875fde222198c38d0743de0639d0aee1bd51dc348de669921cb21a",
+        "341d84337c03d94669eda9ea88927c0226068d5ecea84ffe5b614173ee41e071",
+        "7d832b821f27491da5d2b3bb4da7828f8289ebd47bac09f29caba5a0f8ff0091"
+      ],
+      "answers": {
+        "solver": "MG",
+        "normal": "MG",
+        "lossy": "MG"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.4,
+        "normal": 0.4,
+        "lossy": 0.4
+      }
+    },
+    {
+      "task_id": "5ac05fb55542997d64295a0b",
+      "key": "9223cc86e5025fcf17af3618fc9a5e81f235f50b10dc5f8f09fb0813cf37448c",
+      "reference_keys": [
+        "2f919db4659d82d8dcb090e6ea6d077cd163bf647ed6fcc40b3f135a364ee322",
+        "2d5928ac91ebe728f4912936825bfa13e1499def4fd852dd278ea5b14acde424",
+        "b584b1a44a39893d8a3d0aa59d34a59073cb5485e0b0a8846f9817621d5f9290"
+      ],
+      "answers": {
+        "solver": "Trump Taj Mahal Associates",
+        "normal": "Trump Taj Mahal Associates",
+        "lossy": "Trump Taj Mahal"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ac2c4fe554299218029db3b",
+      "key": "d5e19a5ccc71449d71adaab864b5c1a50511b42f22fdc0636188f4a88cb7467c",
+      "reference_keys": [
+        "a98616d90e406d71ed3bf7a0b8157178ba4ec70aa9343e35b284f41b62695584",
+        "3ef2bbd0098767ef753b724ab00b03904901308dcd1389a1fe9702a313fbcbfd",
+        "25ae6a282a4ef9571a3ba1af595882f41d6b3224d6ff8a7e7ca43940d950202f"
+      ],
+      "answers": {
+        "solver": "Sweden and the Netherlands",
+        "normal": "Sweden and the Netherlands",
+        "lossy": "Sweden and the Netherlands"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.18181818181818182,
+        "normal": 0.18181818181818182,
+        "lossy": 0.18181818181818182
+      }
+    },
+    {
+      "task_id": "5a7a70b355429941d65f2647",
+      "key": "b0844a8fb8e8b40906fa1e4f59353c6b40e59d271ad97e62ea3bcfba38e655d8",
+      "reference_keys": [
+        "0218d3773ee41f3808def1ade6095b05b1ab5ca922663b71a40d46fc7f5f9103",
+        "7c43b69d1db3bb961189a04b04ba68388af18a2ccd32d4ecac9ebda83aa494be",
+        "b21e66ab6343853dd8c56c763bbbb34ccbc2c28f9c831ee8288b514edec6d29e"
+      ],
+      "answers": {
+        "solver": "Joe Gooch",
+        "normal": "Joe Gooch",
+        "lossy": "Joe Gooch"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7a2ec35542990783324eae",
+      "key": "f68013701f6fff71dd47263621a908e2818910cfdab775d1712fcccf91149d8b",
+      "reference_keys": [
+        "5ec810a7428baf625bbcc0ea649dc17a332510d12f7df8ee3e2023c1bec263b6",
+        "77f9c3398e8bdd88df8abcf1b980474095000d810b6482506ad2a7bdcddbd392",
+        "9a4733a02737e085841570dbb5bd1edc6e3d463b2da58f714c408ccd2748883f"
+      ],
+      "answers": {
+        "solver": "Koganei, Tokyo, Japan",
+        "normal": "Koganei, Tokyo, Japan",
+        "lossy": "Koganei, Tokyo"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.5,
+        "normal": 0.5,
+        "lossy": 0.6666666666666666
+      }
+    },
+    {
+      "task_id": "5a895f6155429946c8d6e914",
+      "key": "1251ac98d2982dbaba519cffc389ea0f2d1067f6c2777a29e08d8fdb090ac9bf",
+      "reference_keys": [
+        "26ad30815dd6436842c353dcd88d75ab5a130c942c00afb56c11c40b1aad9f1c",
+        "49eb3a900a81d2bd04a6e311f3cc813dbb90d41066ef4a99ea8a716ea29563ed",
+        "3bc637313eee7c38313adcc1a93be8202930da45dc731ff3aa13c851c951fd61"
+      ],
+      "answers": {
+        "solver": "General-in-Chief",
+        "normal": "General-in-Chief",
+        "lossy": "General-in-Chief"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5aba8d4655429901930fa82b",
+      "key": "0ddd0a84e6d38e5e692ebb24976b3ed4ec691f08d6d2bbbdec4aef6cf2fd9022",
+      "reference_keys": [
+        "2f4f009fba533c59611fc8e99f6ad920a5826add31c690bb2e5898093c99b2bb",
+        "bd6444e28ba2bea3c7ba147d27e5fae0fc5be70e8ccc7e864a67a1dbc0465531",
+        "0a671c130a883c78608abd28514d8caf53d2c35938171cac344c450c501a301f"
+      ],
+      "answers": {
+        "solver": "Karen Blixen",
+        "normal": "Karen Blixen",
+        "lossy": "Karen Blixen"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a7415cf55429979e28828a6",
+      "key": "5de1261795c9dbb4a20e70c28abe0f683b9b0c7d67d76b991642548fdb15df98",
+      "reference_keys": [
+        "a4ed7adc5561b36f5659f8e46c62b59af9ea33d10bcedcb37f3f881aafc832b2",
+        "9326ec2dba873cf337f8c65a93dc126352d2e1cc8b98b68027476e0aab65648c",
+        "d4e7cf7121904e37e1cc2042fd91452ce8993f2e687502c55f074640a73f6961"
+      ],
+      "answers": {
+        "solver": "1948",
+        "normal": "1948",
+        "lossy": "1948"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a7e3117554299495941991b",
+      "key": "ddb19aaa9b4316f5295f286e6db50048f9caa46267c45e204a68d45ad3d23920",
+      "reference_keys": [
+        "59d2f85ec7d84b42fb0a4643139fcd2479e461160d06ebaa28d4b4c59a8209ef",
+        "69d8f08c58664c14319a1ce11eb088a1b0dd867bfad5d56ee419c617343072c3",
+        "db5396089ce94e1c20ec3573c824f9845becc4636047328dcf0467b2ab1fc61f"
+      ],
+      "answers": {
+        "solver": "Yes",
+        "normal": "Yes",
+        "lossy": "Yes"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7cb9b95542990527d55515",
+      "key": "edca807cd514ece7e50738976946f72ddeecdcfab04d734c851ecafb60dea46e",
+      "reference_keys": [
+        "ba8ab5826e3c7471d2660be23934de246281c19d330781cae3102dad38365048",
+        "d39cb55683ba0aea6a944acab3b6e04acf1c489b08a75cc8c3078ba4da131c0b",
+        "65d46b4fec8e0762d449111ae5fc00d4769b778156fbd5dffb772920748ffe52"
+      ],
+      "answers": {
+        "solver": "2013",
+        "normal": "2013",
+        "lossy": "2013"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae0f97a5542997b2ef7d0c1",
+      "key": "46240759df2852161ce338f44ce10c683be069ba1247487c94512e1e07fd9deb",
+      "reference_keys": [
+        "4346e1914b8015195c546344b2760ef70470e24f71df2a51095006a800ca8253",
+        "3e5b941cb101a35c2ef0992dd929532edcf5570a7b93a069a35a75ba28d476ea",
+        "39233d8fb69685f4675270bca58830c65f50475f44c0123d7a42fe356a4e1e5f"
+      ],
+      "answers": {
+        "solver": "Queen's University",
+        "normal": "Queen's University",
+        "lossy": "Queen's University"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7172105542994082a3e837",
+      "key": "b4472d33662df2eb93830c4330945655c28ebad0bcb93baca6648ee9a80e0967",
+      "reference_keys": [
+        "ea4bf32ccd65f3e7b66520838525bc12976f579beb7a793c14a2e2c41ca9429e",
+        "964e8276582a9f8157c3ae7ea6177159c98123321b0fc13429811e3ba40c6e08",
+        "c760066498741ae2e3cc7a8c969b1befb3987dae06000b48ad7074480fe6028b"
+      ],
+      "answers": {
+        "solver": "The Bank Job",
+        "normal": "The Bank Job",
+        "lossy": "The Bank Job"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8591715542994c784ddb27",
+      "key": "d5b75044d8268e2f9c3c2606173f700eacc3eada2e41f2b9297b3cb44ec70038",
+      "reference_keys": [
+        "0da61f51d8093bc31949c13b5055c8bd41d769f7d8286c1fd48b6a3091e1f387",
+        "bf7dab4906436310aa67ee21ed88566e1dd718a29de63c50e6c8f1594d3a0888",
+        "6a03b7328fbdc76196a597c395b613acaadc2e68cc061a09b5dd2d8d4afe59f2"
+      ],
+      "answers": {
+        "solver": "Lassie",
+        "normal": "Lassie",
+        "lossy": "Lassie"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ae74818554299572ea547ad",
+      "key": "c047ec13752cab81d11504d5a0924ca7c69782da5cddb59cf549cc22161f9d86",
+      "reference_keys": [
+        "7ec1a84534fc1dc4d293da77bf0221b3c8662ce3f2a440b0448e0f9fe7fe9367",
+        "aa4040128610de6ee2cec942baf1174e53d27d59c5d45621fcb18c8f2a78e4be",
+        "931ae003d325234af4ae46af4df8f5f5cf739cb85e2a9831b6f140bcefcc2c0b"
+      ],
+      "answers": {
+        "solver": "Boston and Lowell Railroad, later part of the Boston and Maine Railroad",
+        "normal": "Boston and Maine Railroad",
+        "lossy": "Boston and Maine Railroad"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.35294117647058826,
+        "normal": 0.6,
+        "lossy": 0.6
+      }
+    },
+    {
+      "task_id": "5a7ecae055429934daa2fc6a",
+      "key": "e0274a126205d5fb376b8d2246b0c89d73c451fbd8a0f39773572d349366cc8e",
+      "reference_keys": [
+        "bc6884a5d39529898981a81f832eb1af5e26f3fbfec0e077a287cb2db0c3b864",
+        "e54e9ac883a1d373a18b6551135345cb9ce04870a3b185794d4c28d4b69a797f",
+        "5b6ec9ce97db4c6d905afa26fb18362fe65d716984c924f19925d32342767243"
+      ],
+      "answers": {
+        "solver": "Yes",
+        "normal": "Yes",
+        "lossy": "Yes"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a845b2d5542996488c2e520",
+      "key": "84d852972cdba28d8c50fb216d0ccca6d42aaf8e6b92275d72a9e2a4a2681373",
+      "reference_keys": [
+        "4adb6d4cab207b4f87a02001e4ba87c38332793df4ddf39e36684975043eac9e",
+        "9362e65a538362fa87953d48283b0325cb47f9dc6cc4630fb9c0f5dfcbf617e1",
+        "a7f91cf383ce34084316d7484ff57f57ea2b65d5f9abe80fdef0985e6ffd730c"
+      ],
+      "answers": {
+        "solver": "Atlanta",
+        "normal": "Atlanta",
+        "lossy": "Atlanta"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.6666666666666666,
+        "normal": 0.6666666666666666,
+        "lossy": 0.6666666666666666
+      }
+    },
+    {
+      "task_id": "5ab296a6554299194fa93415",
+      "key": "583a4efc7481c6f2246450f00dc302be4894e854d4760ca195f81986d4e5f17c",
+      "reference_keys": [
+        "1a9f44c0477894f3037b59023c430059dd6f5e133afe8260daaa80e18e0f5cf2",
+        "58448a4d74ba1e54fb140319fb6ab286db5e3a7fe0f11185ac0aee7be2e4750e",
+        "50229dceb61f0ee7204f1951c086fe8784063cfff2fc714dcd5ef9fc8b08af80"
+      ],
+      "answers": {
+        "solver": "Chess",
+        "normal": "Chess",
+        "lossy": "Chess"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae25c815542992decbdcccc",
+      "key": "275064a96dbde6ef6e54b77952a985833cb223924b9d4b4cca328a84e2219ff5",
+      "reference_keys": [
+        "f9f67b63ba6297af303eef3815b6e48c8e4518c41f8d025f120d412768a9915c",
+        "fc75f17561b42028291af51f77c4a5a0d69a5b97b7d89dab1e7f1b20027b9efe",
+        "dce9cd16ca1591af1ccf2f820e62e28438b081333a09644efca1b2b09a3d9735"
+      ],
+      "answers": {
+        "solver": "The Willis Brothers",
+        "normal": "The Willis Brothers",
+        "lossy": "The Willis Brothers"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.2,
+        "normal": 0.2,
+        "lossy": 0.2
+      }
+    },
+    {
+      "task_id": "5ab576dc5542997d4ad1f13d",
+      "key": "09d03bf960259ff4abe3d75ff20f7765165fde1e55fdd4784cd378a9e0f097e9",
+      "reference_keys": [
+        "d986c1055de474f35fa7419c95b5ac2ea2699349a2fb419bee83043327934a2b",
+        "c69d19b534dc79c88523e157c74376d91da7a69e6f1b2baa59f1234498e5973b",
+        "bef1a41a15c846fc8cd7a1b6476343491714eef7957aa161321ca9dccb8aa03f"
+      ],
+      "answers": {
+        "solver": "Carnatic music",
+        "normal": "Carnatic music",
+        "lossy": "Carnatic music"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab57fc4554299488d4d99c0",
+      "key": "9d8722bad33f82c9f45239436db49e85d24d334e825ad58edfaace63eb491bf7",
+      "reference_keys": [
+        "668604bf89278c5dca680edf8b18acfa27677f83849805325d0064f7effb1d0a",
+        "3fd2a1e5913348217e100384dabdde4924303258fde06a61ce007b3c0fa0fb71",
+        "11a6a794f6d9dbc32c8c39f8ef48c80c9b5d05a7bfc22ed7631e2f106a4887eb"
+      ],
+      "answers": {
+        "solver": "Vest-Agder",
+        "normal": "Vest-Agder",
+        "lossy": "Vest-Agder"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a7f10e2554299306751360b",
+      "key": "f92b9413831abe8ada7e7252f678dc50a171d5ae4956374ef2cba4f3e9f0e7e2",
+      "reference_keys": [
+        "4dcaaa9f65de2ac2c07e355f965ca0dd5963e8205f7ba8cc10b18c6a3fbd4dee",
+        "08d91d8283a42e2d53ac2085b89574cfd3f6513a9cb7d7568205fa711654a5ab",
+        "99fad7a058dbb0cb50c607523b9e56c328d113769452dc9d2e4cff50863bb156"
+      ],
+      "answers": {
+        "solver": "No",
+        "normal": "No",
+        "lossy": "No"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5adee8ff55429975fa854fb8",
+      "key": "bd5e6bcf638830c5a8911d5c9a5e064d28691c06bcf3634b9e7dfe4efb62adc9",
+      "reference_keys": [
+        "776626cb1961f5e9781624a8b9d3b89dd754c2b48ce059237f54e9af48aae44b",
+        "161b94ce231dc259d2f79648b754580235ea62a869470d4619bf13c332e3e6ba",
+        "ca572403e3c1d3775d5d82044d7623fd19c7328dcacf5c8bb5e0f23b16a6f509"
+      ],
+      "answers": {
+        "solver": "Dancing with the Stars",
+        "normal": "Dancing with the Stars",
+        "lossy": "Dancing with the Stars"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ade7a435542997c77adee3a",
+      "key": "746c411266fb60724b34919addff2dd6a5f6d69dfe51ba6ba69499fa466a7c4c",
+      "reference_keys": [
+        "025a4195d63764a056fc03dfbf38be843862785011bcd9a277de4071e6fe5263",
+        "04b297bd98b210a19cbd67e00d2e299809aa374c966a3b9c3c7916301747b230",
+        "6be9e50aeeb707d248c4ec1839747a8dcc3ea1c21adfff00d301ce588d15106e"
+      ],
+      "answers": {
+        "solver": "House of Windsor (the British royal family)",
+        "normal": "House of Windsor",
+        "lossy": "House of Windsor"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.25,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a82accd55429966c78a6a78",
+      "key": "b6892341f3c54082d6120ea5ff8d021c2c9605bc845ddb1125cbc5f5a8b064b3",
+      "reference_keys": [
+        "9591401878c374d7ef9af8ff77b7c43b53f47a8a1babe02fc224c27ac58fcd45",
+        "3f18514255b8e06ef103c166b7e5692baa1e6ef16acc07d006fbfa9aef614304",
+        "3553c242d5279ffe7e8a28cf69c08f54570fbf0a66aa17dec6fe156bbce59995"
+      ],
+      "answers": {
+        "solver": "No",
+        "normal": "No",
+        "lossy": "No"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7faed65542994857a767b6",
+      "key": "51641dcc2da07fa57cb95e3869fdcb56c9b461b695c2f52298a5ed6d86ec230b",
+      "reference_keys": [
+        "6bb119711b3cc40550fa30c74294275255db0fa485f7b0a80c131707820c4454",
+        "7b605eaf9e25b7f51e6f26da6778521b5534a2ce08b860c1bd1edefaafa195af",
+        "2a0bb801efa7600a70a055d81fffdd76b6afc1f482571ecc54c8a95eb2149364"
+      ],
+      "answers": {
+        "solver": "Starachowice",
+        "normal": "Starachowice",
+        "lossy": "Starachowice"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.5,
+        "normal": 0.5,
+        "lossy": 0.5
+      }
+    },
+    {
+      "task_id": "5ae1367055429901ffe4adf3",
+      "key": "3ccec0f4764eb8a7d7f9ba90f8e165b8a9e7cf2655ac3bb74023638b3be3bcca",
+      "reference_keys": [
+        "1db24d7454d5a7c1bd48312ff40692ad4602c748ec1497fc53a0f767e9676b61",
+        "3e29d288a55d7bfdce892a7152eaf519c181533a6bfcf9c99044041e85ca15dc",
+        "30c7d90263f199d7b67a6d3cc3b452312b0995eb1b48d6771206563b1a7af371"
+      ],
+      "answers": {
+        "solver": "Timothy Dalton",
+        "normal": "Timothy Dalton",
+        "lossy": "Timothy Dalton"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae3287f5542991a06ce993b",
+      "key": "14d3f3a09be17a34376f59e29e27ab7125d966d2089b42d6694b7663ffdba628",
+      "reference_keys": [
+        "aa99e61b9a89368f86c713603038d7526d5577d6ae6d7d36ea58246764daefad",
+        "379b4a9ea0ca85c23488368433030124859c53ca769cedac8cd644d061058d70",
+        "026aa2c032710dcd55f346e5542d07092c1edb7e18881f8c49cfc5300e312d42"
+      ],
+      "answers": {
+        "solver": "2009",
+        "normal": "2009",
+        "lossy": "2009"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8ef1e35542995a26add57a",
+      "key": "22c3bd7bcf83daed982f0a55e18026934051078d1116f41a699e8d7766905f17",
+      "reference_keys": [
+        "1d5ec1eee1fcef433045800064a0f78e5af30a989ab8907b7c6aae4fcb2b7c28",
+        "dc4932309f48c1b222d88d62f9504eaa7b6765bf7216ea8b130df94d1f6c7891",
+        "198dbc40284b8802d7dd9cdc38ed4802cfac35239d34eb3ad7d656aaf7d2e4dc"
+      ],
+      "answers": {
+        "solver": "1954",
+        "normal": "1954",
+        "lossy": "1954"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ade66dd55429975fa854ebe",
+      "key": "5dd11f0aef4f3e15dcd3553581f8296ac64f10ebf87902eb07977d23442f7dd4",
+      "reference_keys": [
+        "16ca2804eb09c0e28bb408b3f7bbfc60ebac97cf40770b01c33038e94412895f",
+        "a52b8a126e74908a3a17c146d1b6d722a68b88379bd86f12cc7a97a2969dadda",
+        "bdf7791c204120f79eae669986cb281a58c1165cdbb6556d02c0dcf311bef40c"
+      ],
+      "answers": {
+        "solver": "Kingdom of Prussia",
+        "normal": "Kingdom of Prussia",
+        "lossy": "Prussia"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": true,
+      "f1": {
+        "solver": 0.5,
+        "normal": 0.5,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ae3a8985542992f92d82329",
+      "key": "ad368f2ffcdd32e7556de5d93dd6243597ea6cfeb916e7535af6c361734a6752",
+      "reference_keys": [
+        "370867b3bd32f29bb965d8888f97e89871ea3d4b9a5ff8880d7d4aa76cdc1d66",
+        "309ddbfd70009da5869549ae69d6d838d254745fe8e6a4bcb2fa6acd6b78ef5a",
+        "7e1723fa8f86209b8eb16e7ae8f17ea72e1230c769cb58de7e7dd63a226d8e3c"
+      ],
+      "answers": {
+        "solver": "Chenango County",
+        "normal": "Chenango County",
+        "lossy": "Chenango"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.5,
+        "normal": 0.5,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ade4da055429939a52fe878",
+      "key": "efb84475ea9bbec2a306eea72399eb2d4e27f0592ac049c6c68b4a252283fbaf",
+      "reference_keys": [
+        "e88dcf9bcdefaff871dbe24a0ccd9318f18b3c625347c00c5e5c1cccf7bece48",
+        "53f870665aa4f3cbe0b995dde572de3e33b2ee7cb41e62ca65bba638ae751393",
+        "4b257ec642f5f4355ab87beaaa9edf9aa8951f6b60c261e55cc59e93071919cd"
+      ],
+      "answers": {
+        "solver": "1985",
+        "normal": "1985",
+        "lossy": "1985"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a9030ef5542995651fb50e4",
+      "key": "4ea0fb03e74d78231dd4392d76aaca0594e7324b01423779939e4621da4ce0a2",
+      "reference_keys": [
+        "2102077f41bae212611a937fe57f7feff0e83eb043e1d2affd3c77ca3c02c8b3",
+        "bc3b1801a4f9060de7bb80674da52460a4feceb6cce7a4d01ed2b5e2be900564",
+        "982765e20befc4b979e08c8c2e094aab9fdcfa50b96d634949eec84150a25000"
+      ],
+      "answers": {
+        "solver": "baseball",
+        "normal": "baseball",
+        "lossy": "baseball"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5adf8c965542993344016cf5",
+      "key": "06d49dca3eeac03e594ad851854ac6b8e901145c2a91018e6b9ed0feb85e52fc",
+      "reference_keys": [
+        "54ae3e37221f9ac3c44cc2608c76e986768ee7dca792aec543eeb8d6271b4ef1",
+        "d987688fb97d1dad48508a3e4df23835a6c311bac84632d13da596dcf0ea8ca7",
+        "9152786a2fe35975f89e469264c5921f44e02cd5a972ad1eb08155bc54724089"
+      ],
+      "answers": {
+        "solver": "Noël Coward",
+        "normal": "Noël Coward",
+        "lossy": "Noël Coward"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abfdfcb5542997d642958fe",
+      "key": "8514c6dd6fba950a65ff57803c28abaa57ff0d894300b2cd4b77c829419a4b29",
+      "reference_keys": [
+        "4c52f34c3b3d5a2426766ad667f1a147a57a842963d672804db5a8b584f2ff4d",
+        "abc3d452aaa291fcd33a2d4cd35953539824af8999d64966085b4ce0578d7dd8",
+        "68d6a47bdee4e43f1b14af7ce1f90248b9aa6c094a7b71eb559efb188d198f37"
+      ],
+      "answers": {
+        "solver": "Mark Dacascos played Mani",
+        "normal": "Mani",
+        "lossy": "Mani"
+      },
+      "solver": false,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 0.4,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a7d1e685542995ed0d165f7",
+      "key": "d6829e5e8d216341b113c039d72d349658dd1d903173357a20afbb570e2cbd05",
+      "reference_keys": [
+        "a24e7a933724e38e296f25f25aabdae11f39204ccaf64c15b1e8056c29ea4657",
+        "4d9b15232a6304b552b5d5a434c6282617e8fb479e11e86373893034d8aee619",
+        "7386f382c3a7883ec3c700ee8102a47a2df8295ba440aa31b823f2478988a918"
+      ],
+      "answers": {
+        "solver": "No Asian Games were held that year",
+        "normal": "No Asian Games were held that year",
+        "lossy": "None"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8b7e9c5542995d1e6f13c1",
+      "key": "d21e9a481bf769ba294db27a304dcb7ecb233f457be10a2355d2c36c619796fc",
+      "reference_keys": [
+        "e527cd1f822c24252b1b281c07f46342f4c966ff682cd84ec4df5298f83267d5",
+        "4cac99cf2c1ae41f1470e01b5aa1d585375b13371d44fbf81055520880c2413e",
+        "93c2f64d58d3b91cdfbb2b4d0a62fd9ec169757087079f3970517835e934626c"
+      ],
+      "answers": {
+        "solver": "flowering plants",
+        "normal": "flowering plants",
+        "lossy": "flowering plants"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5a82fe5055429966c78a6ad3",
+      "key": "ec4762caa079853ba2877ca22dda7efa758524ef6ac5d5a4ae03feb71f8a4a4c",
+      "reference_keys": [
+        "3296cb6819251ed3d0ecd42d1e66e0522df49a7b11c7f55a6af25305347f0878",
+        "f3c3ef7ab0be764b79ba47e25adf915f7ef711ba9a5d79b788bb036c89026276",
+        "84a9b2fcc85d32fa923ea16a6dd826347c03c6a9b99c07a72dc5a2ed19f94521"
+      ],
+      "answers": {
+        "solver": "Christian (evangelical Christian / Church of God, Anderson)",
+        "normal": "Christianity (Church of God, Anderson)",
+        "lossy": "Christianity"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.4444444444444444,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abfce075542994516f454f7",
+      "key": "a8b10b03e2c5bee3d55852f39bfb89569101116b950aeea78acb74f97a633eac",
+      "reference_keys": [
+        "4f0fcafeadd21293965b8bfddd03e2b5376c65a48d066329bd4751ab356a30f5",
+        "811a1490b94bf549da98846969ccda9d871d01b218ce490ac818c5f8d53d87fc",
+        "b042828330881da39d91e4f5d5b7fd9a3c2cd08645d404fdbe80049375196af5"
+      ],
+      "answers": {
+        "solver": "Margaret Thatcher",
+        "normal": "Margaret Thatcher",
+        "lossy": "Margaret Thatcher"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.6666666666666666,
+        "normal": 0.6666666666666666,
+        "lossy": 0.6666666666666666
+      }
+    },
+    {
+      "task_id": "5a78d38455429970f5fffd94",
+      "key": "104342d031890d637d416cec75149719d643a466e4e66ee682b75f487116f998",
+      "reference_keys": [
+        "b6de3a68a23b1ab2ab6dbc39ec8ef97b4d5378d959c551d01081323fb3f9d5c3",
+        "1af2ae8ec5fa7a0cf25c82d0ef4dd5bbfb438b4fe019e359c2e8dd9b6e051144",
+        "8d0326a9702889d2d66cc3b96f12b1dd1c4dc935d10552a9e292c1bef90a28ca"
+      ],
+      "answers": {
+        "solver": "No other client identified",
+        "normal": "No other client identified",
+        "lossy": "None identified"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ae33cf45542990afbd1e0ea",
+      "key": "51d833857ecb02d5560ce4bfe3fa2d81cb982b0d236400baf99df7f02dbebe27",
+      "reference_keys": [
+        "8cabd5393f8f70f2b8a4c1a975997a63ca67c744135914d908a4552b90e46467",
+        "dd45c282cfabe04a62d40d04f9ded8864e0ef2f8ecfaef7350e5fa752a348490",
+        "bd8cfeb32e97d55ae3d7c2c2f3324005e398470bb0a7429ec1e09656770d9bd6"
+      ],
+      "answers": {
+        "solver": "24 hours a day",
+        "normal": "24 hours a day",
+        "lossy": "24 hours a day"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.6,
+        "normal": 0.6,
+        "lossy": 0.6
+      }
+    },
+    {
+      "task_id": "5a76641e5542992d0ec060d8",
+      "key": "d886dbd23e91eb1e53277b3fed639ebcffc974f0af45cf910e33c1c243e98033",
+      "reference_keys": [
+        "45a532f1d0d20025e89c1dc04c93a5e59c2c7dc926de2e16c06883022f795c30",
+        "7be6ad597a42ade2f3c6d182d21a2de67c07e5df0ef4a0da670c485f001b1792",
+        "b25c5938938c54db41878ee8195050ac0eef30a5c7f80679017669d144c2da4f"
+      ],
+      "answers": {
+        "solver": "Jill Clayburgh",
+        "normal": "Jill Clayburgh",
+        "lossy": "Jill Clayburgh"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ac0805f5542992a796ded29",
+      "key": "751e15d110a98f038413fc545926c5e5bd6edd4e7e885c7acc377e18850d1484",
+      "reference_keys": [
+        "97c7e3c81d450246a167ef2c830a05932d97ee4e3df2a1d61e381951d94baf6f",
+        "8337c531af77d1459743c0734fb68e90c5907f8ccd57be77b22445e790ed7bb3",
+        "ec29592197500fe96bf55ac55ae8dc23811f140503372d5df3ac895016027b74"
+      ],
+      "answers": {
+        "solver": "2001",
+        "normal": "2001",
+        "lossy": "2001"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ab7bae95542993667793ff4",
+      "key": "733ca9c2f1030acbdb54485a7ce6abea2b817925c3a936e2d284c8ce4ef3bf84",
+      "reference_keys": [
+        "b990d2070a5c07fe1015cdd9c4feff96cffe912f4d3c47a7eff7f083427ff176",
+        "a67a9dd5944380dbb1d8bcd8456f685f5d43896d7e118d20662f6f3256c83e0f",
+        "a1316da331ccfc8ef2adc94279e56542c1b8aed8ca6e9a115e1c625aa4a36b79"
+      ],
+      "answers": {
+        "solver": "Knowsley United",
+        "normal": "Knowsley United",
+        "lossy": "Knowsley United"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.8,
+        "normal": 0.8,
+        "lossy": 0.8
+      }
+    },
+    {
+      "task_id": "5ae1fced5542997283cd230e",
+      "key": "978c383f259929b1a4fb46361db425db899687e8340ff0ea6a315445c17bbc8d",
+      "reference_keys": [
+        "fe3e0741347eb15ccc68f8e0b8f9d70bcfdcd4bae73eb18da07459a90e3515b4",
+        "c540a41874d0d01a920ce3bdca4d4132bc18012c04392cb5e61ce757691f88d3",
+        "a50a10f297b6bed0bf124e1eb6588807cc0a087351cee9af55c2695b26994272"
+      ],
+      "answers": {
+        "solver": "Naguib Mahfouz",
+        "normal": "Naguib Mahfouz",
+        "lossy": "Naguib Mahfouz"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    },
+    {
+      "task_id": "5ab465095542991751b4d75a",
+      "key": "681420ba8426254b8c72f0b0198ad34a885ec7df522d36d8a07de062bb64f92b",
+      "reference_keys": [
+        "ff089f9ea93b680ed58409640bb21695cc19e02162ae42317ea36f6a557987d8",
+        "6a1459baf0baf63e0dedd4b4c60d422805621beb73dfd4102242196f45c35107",
+        "804edb84f061120574b64e02cf2fcbf8fea8824c4650709a6457cc7caac93c57"
+      ],
+      "answers": {
+        "solver": "2004–2012",
+        "normal": "2004–2012",
+        "lossy": "2004–2012"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ac1767a5542994d76dcce48",
+      "key": "92004f0991bbcefdbd6ab9a85fe5e820f5a9a8e37f391f03f520945918b8c8af",
+      "reference_keys": [
+        "159a2d58a425ba447313663c2a02fa05048612e7b6b533f48b82a7512288d38d",
+        "5e5a530920f35d28da53c1e9d27338828c05fa6c7c3d56414080fe38ce80f0bf",
+        "e35b02410d4e2749aaca0bae635492f8e0b6f50f6294d2cf154d0847b3271dd5"
+      ],
+      "answers": {
+        "solver": "43,979",
+        "normal": "43,979",
+        "lossy": "43,979"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5ab2acbc55429929539467d2",
+      "key": "c6428e026e8b60900d4785ebcc57790cbfeb0fb5e27a9ab4f185a4b52a506108",
+      "reference_keys": [
+        "1067dbf75e50ad3ea02e9c5ef9c0f2b966cd4604842c964391446e8e124c6376",
+        "506186367299523508a328cf52b07d0aa28ab40f3c09741b29b52c4563b8f1e2",
+        "bc1469206f6c96d9a2fa065495113817b6d0d0d864a25fe87c4010850bb7b2d0"
+      ],
+      "answers": {
+        "solver": "Midway Atoll",
+        "normal": "Midway Atoll",
+        "lossy": "Midway Atoll"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5abc25b6554299700f9d77f9",
+      "key": "7b8e122225f1830c64fc53c7094d07a0023c06e90f8106b9ee52a25e6ebe773b",
+      "reference_keys": [
+        "966512dff01c77341012d84e43c264b4c704230e6f7fb495331d675bbcddfa12",
+        "6fbe63f6ccb68e2087f5c1b1e19844967e75e28cb5958c87557015813090efa0",
+        "7fea805c439cb26baff0c2ce4f1ea6cc51a5a0c430ce15548a7db4c35dbb9380"
+      ],
+      "answers": {
+        "solver": "Third Eye Blind",
+        "normal": "Third Eye Blind",
+        "lossy": "Third Eye Blind"
+      },
+      "solver": false,
+      "normal": false,
+      "lossy": false,
+      "f1": {
+        "solver": 0.0,
+        "normal": 0.0,
+        "lossy": 0.0
+      }
+    },
+    {
+      "task_id": "5a8727dd5542991e771816f8",
+      "key": "00c59822c5c686d13e018f0fae338e6d216ce4206eb18703dd1d52f5edb74208",
+      "reference_keys": [
+        "00bd0ef1b9b52f96b10b45706dee0e3e94e0a5b2c2b729cef1cd052696893fac",
+        "184fd9cfe96a5a16d1b4fece0f2057bfb84b04afc10cf50d2b880520cd9b5c2e",
+        "5cf0dc9db483517fa4e0045a784f349531bac5d8a83275e47f37045eec4213fb"
+      ],
+      "answers": {
+        "solver": "Florida Panthers",
+        "normal": "Florida Panthers",
+        "lossy": "Florida Panthers"
+      },
+      "solver": true,
+      "normal": true,
+      "lossy": true,
+      "f1": {
+        "solver": 1.0,
+        "normal": 1.0,
+        "lossy": 1.0
+      }
+    }
+  ],
+  "scores": {
+    "solver": {
+      "hits": 32,
+      "f1": 0.48092,
+      "rescued": 0,
+      "lost": 0
+    },
+    "normal": {
+      "hits": 33,
+      "f1": 0.48362,
+      "rescued": 1,
+      "lost": 0
+    },
+    "lossy": {
+      "hits": 34,
+      "f1": 0.48359,
+      "rescued": 2,
+      "lost": 0
+    },
+    "paired": {
+      "n": 96,
+      "reference": "normal",
+      "candidate": "lossy",
+      "reference_hits": 33,
+      "candidate_hits": 34,
+      "improved": 1,
+      "regressed": 0,
+      "delta_pp": 1.0417,
+      "ci95_pp": [
+        0.0,
+        3.125
+      ],
+      "p": 1.0
+    },
+    "changed": 16
+  },
+  "usage": {
+    "api_calls": 96,
+    "unused": 0,
+    "models": {
+      "deepseek-flash": 96
+    },
+    "finish": {
+      "stop": 96
+    },
+    "prompt_tokens": 8897,
+    "completion_tokens": 766
+  }
+}

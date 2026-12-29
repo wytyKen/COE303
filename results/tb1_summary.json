@@ -1,0 +1,52 @@
+{
+  "gradients_targets": [
+    "solver",
+    "verifier"
+  ],
+  "before": {
+    "success": {
+      "n": 20,
+      "n_success": 10,
+      "rate": 0.5,
+      "by_difficulty": {
+        "hard": {
+          "n": 20,
+          "rate": 0.5
+        }
+      }
+    },
+    "usage": {
+      "api_calls": 80,
+      "prompt_tokens": 29047,
+      "completion_tokens": 55655,
+      "avg_calls_per_task": 4.0
+    }
+  },
+  "after": {
+    "success": {
+      "n": 20,
+      "n_success": 10,
+      "rate": 0.5,
+      "by_difficulty": {
+        "hard": {
+          "n": 20,
+          "rate": 0.5
+        }
+      }
+    },
+    "usage": {
+      "api_calls": 80,
+      "prompt_tokens": 29111,
+      "completion_tokens": 50516,
+      "avg_calls_per_task": 4.0
+    }
+  },
+  "config": {
+    "solver_version": "v_bp1",
+    "verifier_version": "v_bp1"
+  },
+  "val": {
+    "n": 20,
+    "seed": 99
+  }
+}

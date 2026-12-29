@@ -1,0 +1,56 @@
+{
+  "notes": {
+    "all": 13,
+    "solver_only": 14
+  },
+  "config": {
+    "val_seeds": [
+      77,
+      404
+    ],
+    "val_n": 60,
+    "top_k": 3
+  },
+  "per_seed": {
+    "77": {
+      "A_none": 0.567,
+      "B_all_notes": 0.583,
+      "C_retrieved": 0.55,
+      "D_fasa_selective": 0.533
+    },
+    "404": {
+      "A_none": 0.433,
+      "B_all_notes": 0.467,
+      "C_retrieved": 0.433,
+      "D_fasa_selective": 0.45
+    }
+  },
+  "mean": {
+    "A_none": 0.5,
+    "B_all_notes": 0.525,
+    "C_retrieved": 0.4915,
+    "D_fasa_selective": 0.4915
+  },
+  "paired_mcnemar_vs_A": {
+    "B_all_notes": {
+      "improved": 4,
+      "regressed": 1,
+      "p": 0.375
+    },
+    "C_retrieved": {
+      "improved": 2,
+      "regressed": 3,
+      "p": 1.0
+    },
+    "D_fasa_selective": {
+      "improved": 3,
+      "regressed": 4,
+      "p": 1.0
+    }
+  },
+  "C_vs_D": {
+    "improved": 3,
+    "regressed": 3,
+    "p": 1.0
+  }
+}

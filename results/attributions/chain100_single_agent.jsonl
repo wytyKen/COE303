@@ -1,0 +1,46 @@
+{"traj_id": "68130dac3ba5", "task_id": "5abd02605542992ac4f381a2", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, which the downstream steps failed to correct."}
+{"traj_id": "6248c5bae768", "task_id": "5ae406245542995dadf242e2", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Failed to catch or correct the incorrect final answer during verification."}
+{"traj_id": "0bbe9994bba3", "task_id": "5ab2c5e255429916697740ba", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Solver produced the incorrect final answer 'right wing'."}
+{"traj_id": "b65d70307b2d", "task_id": "5ab6cce1554299710c8d1f67", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Generated the incorrect answer that led to task failure."}
+{"traj_id": "55f2c7cc2006", "task_id": "5ab9c3e1554299753720f852", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Verifier failed to catch the incorrect final answer before completion."}
+{"traj_id": "4dca5c95e9c5", "task_id": "5a9057795542990a984935f7", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The incorrect final answer was produced during the solve step and was not corrected afterward."}
+{"traj_id": "3ae176e6e4f8", "task_id": "5a8ce55f554299441c6b9f62", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced the incorrect final answer 'Austin'; downstream editing/verification did not correct it."}
+{"traj_id": "49ea8ceb90ee", "task_id": "5a800ddd5542992097ad2fd0", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Incorrect final answer likely originated during solving."}
+{"traj_id": "0d6132df228d", "task_id": "5aba971a55429955dce3ee94", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Failed to catch the incorrect final answer before completion."}
+{"traj_id": "837ab94c32bd", "task_id": "5a7dec305542995ed0d16679", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, which was not corrected by later agents."}
+{"traj_id": "edeaaa652707", "task_id": "5a81a63c5542990a1d231e45", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Solver produced the incorrect answer that led to task failure."}
+{"traj_id": "7e48acee22d0", "task_id": "5a721bbc55429971e9dc9279", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Solver generated the incorrect final answer."}
+{"traj_id": "f2dd415ca74d", "task_id": "5ac3b07055429939154138b8", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect final answer"}
+{"traj_id": "65e0c2673f45", "task_id": "5a90629855429916514e749e", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "solver produced the incorrect final answer 'Market risk'"}
+{"traj_id": "ef6724a324d5", "task_id": "5ab7ba4155429928e1fe38b2", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect final answer"}
+{"traj_id": "d3a29022e23c", "task_id": "5ab4475c5542996a3a969f6c", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, which subsequent steps did not correct."}
+{"traj_id": "01e3177392da", "task_id": "5ab322b1554299194fa93570", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect final answer 'magical nanny' instead of the required answer"}
+{"traj_id": "6e55312c6c70", "task_id": "5a72f3a85542992359bc31e5", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced incorrect final answer"}
+{"traj_id": "ee3144c10ed0", "task_id": "5aba77be55429955dce3ee44", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Incorrect final answer suggests solving error"}
+{"traj_id": "f8180e5d1083", "task_id": "5a774e9c55429972597f14f3", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced the incorrect final answer."}
+{"traj_id": "52af54e044cc", "task_id": "5abacac45542996cc5e49e94", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver generated the incorrect final answer."}
+{"traj_id": "6a8b49d4bc9d", "task_id": "5a87d8215542994775f60800", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced incorrect answer"}
+{"traj_id": "73987aa34b37", "task_id": "5a8901a2554299515336125a", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect answer that was carried to the final output."}
+{"traj_id": "534c89628184", "task_id": "5a79186f55429907847277af", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, which later steps did not correct."}
+{"traj_id": "1e481cb7ed23", "task_id": "5a8b2f2b5542995d1e6f12fa", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced an incorrect or insufficient answer, leading to task failure."}
+{"traj_id": "302efef2c57f", "task_id": "5abcedb355429959677d6b4f", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Verification failed to produce or accept a successful final answer."}
+{"traj_id": "0e1af4dc4966", "task_id": "5ae0a74e554299603e41842f", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the final answer, which is incorrect, causing task failure."}
+{"traj_id": "4cd942b74a73", "task_id": "5a8481ba5542997175ce1ed4", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Verifier incorrectly rejected a correct answer."}
+{"traj_id": "bc7d1ed3dbda", "task_id": "5a79258a55429974737f79a8", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced incorrect final answer"}
+{"traj_id": "5216d4c41fc5", "task_id": "5ae7c5ef5542993210983f44", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, Gainesville, which then propagated through editing and verification."}
+{"traj_id": "60901dd25627", "task_id": "5a7e4414554299495941995c", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Solver generated the incorrect final answer 51."}
+{"traj_id": "39bd71ec6f27", "task_id": "5ac406c155429919431738fc", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced the incorrect answer 'musicians' that led to task failure."}
+{"traj_id": "b5e4c15bc101", "task_id": "5add63845542992ae4cec541", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "Final answer is factually correct; verifier erroneously marked the task failed."}
+{"traj_id": "204358ab6d4b", "task_id": "5a82c51055429966c78a6a8d", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Solver likely produced the incorrect answer that propagated to the final output."}
+{"traj_id": "a2bc2d630a99", "task_id": "5ac3c1805542995ef918c21f", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect final answer"}
+{"traj_id": "f60b9e1b7809", "task_id": "5ac2cdaa554299657fa29070", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced the incorrect final answer 'South America', causing task failure."}
+{"traj_id": "798e5ac502e7", "task_id": "5a824e0b554299676cceb254", "method": "single_agent", "agent": "verifier", "step_id": 3, "reason": "It failed to correctly validate/accept the plausible final answer, causing the task to be marked failed."}
+{"traj_id": "dcc3f38dea3a", "task_id": "5a86b13f55429960ec39b6c3", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer."}
+{"traj_id": "4c7efd09ed3f", "task_id": "5ab4147a5542996a3a969f1e", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced incorrect final answer 9"}
+{"traj_id": "e65bac0e7536", "task_id": "5ac2c22e5542990b17b15485", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced incorrect final answer"}
+{"traj_id": "3f1fbd31e7d5", "task_id": "5a7b2144554299042af8f6f7", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect final answer, Charlestown"}
+{"traj_id": "e8aa5e39972a", "task_id": "5adf73a45542992d7e9f9378", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect factual answer Edward II"}
+{"traj_id": "67b492d7afb3", "task_id": "5ae4627d5542991a06ce9a4d", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Produced the incorrect final answer."}
+{"traj_id": "f3bf3b8a90b9", "task_id": "5a8ced46554299441c6b9f82", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "produced the incorrect answer that led to task failure"}
+{"traj_id": "507197ad5fd7", "task_id": "5a886c0c55429938390d3f51", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "Incorrect solution produced the wrong final answer."}
+{"traj_id": "f4b794a7676a", "task_id": "5ae06ee755429945ae959352", "method": "single_agent", "agent": "solver", "step_id": 1, "reason": "The solver produced the incorrect final answer, Carbondale, which led to task failure."}

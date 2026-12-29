@@ -1,0 +1,96 @@
+{
+  "selector": {
+    "attribution_tally": {
+      "solver": 37,
+      "verifier": 3,
+      "none": 5
+    },
+    "non_null": 45,
+    "threshold": 0.3,
+    "selected": [
+      "solver"
+    ]
+  },
+  "fasa_updated": [
+    "solver"
+  ],
+  "arms": {
+    "A_no_adapt": {
+      "success": {
+        "n": 20,
+        "n_success": 10,
+        "rate": 0.5,
+        "by_difficulty": {
+          "hard": {
+            "n": 20,
+            "rate": 0.5
+          }
+        }
+      },
+      "usage": {
+        "api_calls": 80,
+        "prompt_tokens": 9487,
+        "completion_tokens": 39593,
+        "avg_calls_per_task": 4.0
+      },
+      "config": {
+        "solver": "v0",
+        "verifier": "v0"
+      }
+    },
+    "B_full_update": {
+      "success": {
+        "n": 20,
+        "n_success": 11,
+        "rate": 0.55,
+        "by_difficulty": {
+          "hard": {
+            "n": 20,
+            "rate": 0.55
+          }
+        }
+      },
+      "usage": {
+        "api_calls": 80,
+        "prompt_tokens": 29007,
+        "completion_tokens": 69441,
+        "avg_calls_per_task": 4.0
+      },
+      "config": {
+        "solver": "v_bp1",
+        "verifier": "v_bp1"
+      }
+    },
+    "C_fasa_selective": {
+      "success": {
+        "n": 20,
+        "n_success": 11,
+        "rate": 0.55,
+        "by_difficulty": {
+          "hard": {
+            "n": 20,
+            "rate": 0.55
+          }
+        }
+      },
+      "usage": {
+        "api_calls": 80,
+        "prompt_tokens": 11982,
+        "completion_tokens": 48462,
+        "avg_calls_per_task": 4.0
+      },
+      "config": {
+        "solver": "v_fasa1",
+        "verifier": "v0"
+      }
+    }
+  },
+  "paired_flips_A_vs_C": {
+    "A→C improved": 1,
+    "A→C regressed": 0
+  },
+  "val": {
+    "n": 20,
+    "seed": 99
+  }
+}

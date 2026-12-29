@@ -1,0 +1,38 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Secrets & local env
+.env
+code/.env
+
+# Local backups & generated submission archives
+archive/
+output/*.zip
+
+# Third-party paper PDFs (links are indexed in papers/README.md)
+papers/**/*.pdf
+
+# Exploratory probe/smoke runs in results/ (keep formal reproducible results tracked)
+results/*_probe*
+results/*_smoke*
+results/smoke_*
+results/hp50*
+results/hp_*
+results/attributions/*_probe*
+results/attributions/*_smoke*
+results/attributions/smoke_*
+results/attributions/hp50*
+results/attributions/hp_*
+results/controls/*_probe*
+results/traces/*_probe*
+results/traces/*_smoke*
+results/traces/smoke_*
+results/traces/hp50*
+results/traces/hp_*
