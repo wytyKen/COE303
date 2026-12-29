@@ -1,0 +1,194 @@
+{
+  "scores": {
+    "stream_by_type": {
+      "bridge": {
+        "n": 62,
+        "arms": {
+          "A": {
+            "hits": 14,
+            "n": 62,
+            "em": 0.2258,
+            "f1": 0.4107
+          },
+          "S": {
+            "hits": 16,
+            "n": 62,
+            "em": 0.2581,
+            "f1": 0.4353
+          },
+          "V": {
+            "hits": 16,
+            "n": 62,
+            "em": 0.2581,
+            "f1": 0.4667
+          },
+          "B": {
+            "hits": 16,
+            "n": 62,
+            "em": 0.2581,
+            "f1": 0.4562
+          },
+          "selected": {
+            "hits": 16,
+            "n": 62,
+            "em": 0.2581,
+            "f1": 0.4353
+          },
+          "random": {
+            "hits": 17,
+            "n": 62,
+            "em": 0.2742,
+            "f1": 0.4584
+          },
+          "frozen": {
+            "hits": 15,
+            "n": 62,
+            "em": 0.2419,
+            "f1": 0.3977
+          },
+          "growing": {
+            "hits": 15,
+            "n": 62,
+            "em": 0.2419,
+            "f1": 0.387
+          }
+        }
+      },
+      "comparison": {
+        "n": 18,
+        "arms": {
+          "A": {
+            "hits": 14,
+            "n": 18,
+            "em": 0.7778,
+            "f1": 0.7778
+          },
+          "S": {
+            "hits": 14,
+            "n": 18,
+            "em": 0.7778,
+            "f1": 0.7778
+          },
+          "V": {
+            "hits": 15,
+            "n": 18,
+            "em": 0.8333,
+            "f1": 0.8333
+          },
+          "B": {
+            "hits": 15,
+            "n": 18,
+            "em": 0.8333,
+            "f1": 0.8333
+          },
+          "selected": {
+            "hits": 14,
+            "n": 18,
+            "em": 0.7778,
+            "f1": 0.7778
+          },
+          "random": {
+            "hits": 15,
+            "n": 18,
+            "em": 0.8333,
+            "f1": 0.8333
+          },
+          "frozen": {
+            "hits": 15,
+            "n": 18,
+            "em": 0.8333,
+            "f1": 0.8333
+          },
+          "growing": {
+            "hits": 14,
+            "n": 18,
+            "em": 0.7778,
+            "f1": 0.8
+          }
+        }
+      }
+    },
+    "attribution_by_type": {
+      "bridge": {
+        "n": 116,
+        "llm_log_hits": 68,
+        "llm_log_solver": 57,
+        "llm_log_editor": 11,
+        "errorprobe_hits": 66,
+        "errorprobe_solver": 57,
+        "errorprobe_editor": 9
+      },
+      "comparison": {
+        "n": 28,
+        "llm_log_hits": 13,
+        "llm_log_solver": 11,
+        "llm_log_editor": 2,
+        "errorprobe_hits": 15,
+        "errorprobe_solver": 12,
+        "errorprobe_editor": 3
+      }
+    },
+    "n_cases": 4
+  },
+  "cases": [
+    {
+      "id": "case_editor_distortion",
+      "title": "求解器答对但编辑器改丢精确匹配：ErrorProbe 精准定位并单步挽回",
+      "task_id": "5a778c215542995d831811ba",
+      "question": "When was the folk dance style Johannes Brahms' Liebeslieder Waltzes were written for most popular?",
+      "gold": "end of the 18th century",
+      "qtype": "bridge",
+      "solver_orig": "end of the 18th century",
+      "editor_orig": "19th century",
+      "llm_log": "solver",
+      "errorprobe": "editor",
+      "mast_mode": "FC2",
+      "errorprobe_reason": "Editor changed solver's plausible 'end of the 18th century' to '19th century', dropping the qualifier and shifting the century, causing the final mismatch.",
+      "ans_fix_solver": "Waltz, 19th century",
+      "ans_fix_editor": "end of the 18th century"
+    },
+    {
+      "id": "case_retry_regression",
+      "title": "验证器误拒正确答案：补跑重试把答对的题改错",
+      "task_id": "5ae5c8cf554299546bf82f5f",
+      "question": "Fiske O'Hara was born in what city Knox County, Maine, that had a population of 2,297 as of the 2010 census?",
+      "gold": "Rockland",
+      "qtype": "bridge",
+      "arm": "B",
+      "before_retry": "Rockland",
+      "after_retry": "Union, Maine",
+      "last_verdict": "OK"
+    },
+    {
+      "id": "case_mnl_shift",
+      "title": "追加失败笔记改变检索输入并翻转答案（冻结组 vs 逐批追加组）",
+      "task_id": "5ab3fa095542992ade7c6f0a",
+      "batch": 2,
+      "question": "Louis XVI style sought to evoke the artistic styles that were just then being rediscovered in  Pompeii and this ancient Roman town that was destroyed in what year",
+      "gold": "79 AD",
+      "qtype": "bridge",
+      "frozen_answer": "Herculaneum, 79 AD",
+      "frozen_correct": false,
+      "growing_answer": "79 AD",
+      "growing_correct": true
+    },
+    {
+      "id": "case_natural_solver_rescue",
+      "title": "自然失败中的真实可挽回样本：盲目改编辑无效，重做求解成功救回",
+      "task_id": "5ae7a8175542993210983ed8",
+      "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+      "gold": "Pedro Rodríguez",
+      "qtype": "bridge",
+      "solver_orig": "Sergio Pérez",
+      "editor_orig": "Sergio Pérez",
+      "ans_fix_solver": "Pedro Rodríguez",
+      "ans_fix_editor": "Sergio Pérez"
+    }
+  ],
+  "usage": {
+    "api_calls": 0,
+    "unused": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  }
+}

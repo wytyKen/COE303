@@ -16,7 +16,7 @@ sys.dont_write_bytecode = True
 CODE = Path(__file__).resolve().parents[1]
 ROOT = CODE.parent
 sys.path.insert(0,str(CODE))
-from scripts import audit_results, review
+from scripts import audit_results, review, run_extensions
 
 
 def check(condition, label):
@@ -40,6 +40,13 @@ def offline_replay():
     args = SimpleNamespace(out=review.REVIEW,live=False,workers=2,probe=False)
     studies = {}
     for func in (review.repair, review.matched, review.stream, review.editor):
+        with contextlib.redirect_stdout(io.StringIO()):
+            result = func(args)
+        saved = review.REVIEW/(func.__name__+"_summary.json")
+        check(result == json.loads(saved.read_text(encoding="utf8")), saved.name)
+        check(not result["usage"]["unused"], "no unused recordings")
+        studies[func.__name__] = result
+    for func in (run_extensions.errorprobe, run_extensions.recoverability, run_extensions.deep_dive):
         with contextlib.redirect_stdout(io.StringIO()):
             result = func(args)
         saved = review.REVIEW/(func.__name__+"_summary.json")
@@ -92,15 +99,26 @@ def report_checks(studies):
         row = (f'| {name} | {r["hits"]} | {r["official_f1"]*100:.1f}% | {extra} | '
                f'{r["total_calls"]:,} | {r["total_tokens"]:,} |')
         check(row in report, name)
-    totals = {field:sum(v["usage"][field] for v in studies.values())
-              for field in ("api_calls","prompt_tokens","completion_tokens")}
-    check(all(f"{v:,}" in report for v in totals.values()), "reported usage")
+    core_totals = {field:sum(studies[k]["usage"][field] for k in ("repair","matched","stream","editor"))
+                   for field in ("api_calls","prompt_tokens","completion_tokens")}
+    ext_totals = {field:sum(studies[k]["usage"][field] for k in ("errorprobe","recoverability","deep_dive"))
+                  for field in ("api_calls","prompt_tokens","completion_tokens")}
+    all_calls = core_totals["api_calls"] + ext_totals["api_calls"]
+    check(all(f"{v:,}" in report for v in core_totals.values()), "reported core usage")
+    check(all(f"{v:,}" in report for v in ext_totals.values()), "reported extension usage")
+    check(f"{all_calls:,}" in report, "reported combined usage")
     check(studies["matched"]["scores"]["llm_log"]["correct"]==81 and "81/144" in report,
           "paired attribution")
+    check(studies["errorprobe"]["scores"]["errorprobe"]["correct"]==81 and "69/72" in report,
+          "errorprobe attribution")
+    check(studies["recoverability"]["scores"]["policies_on_matched"]["answer_changed_routed"]["recovered"]==53
+          and "53/144" in report, "recoverability routing")
+    check(studies["deep_dive"]["scores"]["stream_by_type"]["bridge"]["n"]==62 and "22.6%" in report,
+          "deep dive type split")
     check(studies["editor"]["scores"]["changed"]==16 and studies["editor"]["scores"]["lossy"]["hits"]==34,
           "editor control")
     check(studies["repair"]["scores"]["B"]["hybrid_total"]==145, "repair")
-    print("Replayed four studies:", totals)
+    print("Replayed core + extension studies:", {"core": core_totals, "extension": ext_totals, "total_calls": all_calls})
 
 
 def main():

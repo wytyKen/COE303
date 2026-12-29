@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="503.27559055118115" height="124" preserveAspectRatio="xMinYMin meet" viewBox="0 0 503 124" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="503.27559055118115" height="124"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-124)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="112" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.8px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,224) scale(1,-1)">平衡双故障（144 条）等预算挽回率</text>
+			<text x="0" y="89" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,178) scale(1,-1)">固定修求解</text>
+			<rect x="78" y="87" width="170" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="78" y="87" width="2.8108465608465565" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,39%,45%); fill-rule: evenodd;"/>
+			<text x="253" y="89" style="font-family: Microsoft YaHei; font-size: 8.0px;fill: rgb(29%,39%,45%); stroke:none;" transform="translate(0,178) scale(1,-1)">1/144 (0.7%)</text>
+			<text x="0" y="70" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,140) scale(1,-1)">ErrorProbe路由</text>
+			<rect x="78" y="68" width="170" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="78" y="68" width="33.730158730158735" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,29%,16%); fill-rule: evenodd;"/>
+			<text x="253" y="70" style="font-family: Microsoft YaHei; font-size: 8.0px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,140) scale(1,-1)">12/144 (8.3%)</text>
+			<text x="0" y="51" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,102) scale(1,-1)">日志判官路由</text>
+			<rect x="78" y="49" width="170" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="78" y="49" width="36.54100529100529" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,29%,16%); fill-rule: evenodd;"/>
+			<text x="253" y="51" style="font-family: Microsoft YaHei; font-size: 8.0px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,102) scale(1,-1)">13/144 (9.0%)</text>
+			<text x="0" y="32" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,64) scale(1,-1)">固定修编辑</text>
+			<rect x="78" y="30" width="170" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="78" y="30" width="146.16402116402116" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="253" y="32" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.0px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,64) scale(1,-1)">52/144 (36.1%)</text>
+			<text x="0" y="13" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,26) scale(1,-1)">答案变化规则</text>
+			<rect x="78" y="11" width="170" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="78" y="11" width="148.97486772486775" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="253" y="13" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.0px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,26) scale(1,-1)">53/144 (36.8%)</text>
+			<path d="M 318,6 L 318,118 Z" style="stroke: rgb(78%,85%,86%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="330" y="112" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.8px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,224) scale(1,-1)">自然失败（52 条）挽回率</text>
+			<text x="330" y="81" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,162) scale(1,-1)">固定修求解</text>
+			<rect x="392" y="79" width="68" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="392" y="79" width="49.03846153846155" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,18%,26%); fill-rule: evenodd;"/>
+			<text x="483.69355930118115" y="81" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.0px;fill: rgb(6%,18%,26%); stroke:none;" transform="translate(0,162) scale(1,-1)">6/52</text>
+			<text x="330" y="57" style="font-family: Microsoft YaHei; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,114) scale(1,-1)">固定修编辑</text>
+			<rect x="392" y="55" width="68" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="483.69355930118115" y="57" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.0px;fill: rgb(65%,29%,16%); stroke:none;" transform="translate(0,114) scale(1,-1)">0/52</text>
+			<text x="330" y="33" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.2px;fill: rgb(9%,21%,29%); stroke:none;" transform="translate(0,66) scale(1,-1)">答案变化规则</text>
+			<rect x="392" y="31" width="68" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="392" y="31" width="49.03846153846155" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="483.69355930118115" y="33" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 8.0px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,66) scale(1,-1)">6/52</text>
+			<text x="330" y="14" style="font-family: Microsoft YaHei; font-weight: bold; font-size: 7.8px;fill: rgb(0%,43%,40%); stroke:none;" transform="translate(0,28) scale(1,-1)">答案变化规则在两分布均达上限</text>
+		</g>
+	</g>
+</svg>

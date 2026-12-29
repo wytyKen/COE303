@@ -131,7 +131,51 @@ def online():
     return d
 
 
-figures={"paired":forest(),"replay":batch(),"roles":roles(),"online":online()}
+def recoverability_fig():
+    rec = trial("recoverability")["scores"]
+    pol = rec["policies_on_matched"]
+    nat = rec["policies_on_natural"]
+    d = Drawing(T, 124)
+    # Left panel: 144 dual-fault policies (rate out of 40% scale)
+    label(d, 0, 112, "平衡双故障（144 条）等预算挽回率", 8.8, navy, bold)
+    items = [
+        ("固定修求解", pol["always_fix_solver"]["recovered"], 144, slate),
+        ("ErrorProbe路由", pol["errorprobe_routed"]["recovered"], 144, copper),
+        ("日志判官路由", pol["llm_log_routed"]["recovered"], 144, copper),
+        ("固定修编辑", pol["always_fix_editor"]["recovered"], 144, navy),
+        ("答案变化规则", pol["answer_changed_routed"]["recovered"], 144, teal),
+    ]
+    for i, (txt, hit, n, tint) in enumerate(items):
+        y = 92 - i * 19
+        label(d, 0, y - 3, txt, 8.2, ink, bold if i == 4 else regular)
+        x, w = 78, 170
+        d.add(Rect(x, y - 5, w, 10, strokeColor=None, fillColor=fog))
+        bw = max(2.0, w * (hit / n) / 0.42)
+        d.add(Rect(x, y - 5, bw, 10, strokeColor=None, fillColor=tint))
+        label(d, x + w + 5, y - 3, f"{hit}/{n} ({100*hit/n:.1f}%)", 8.0, tint, bold if i >= 3 else regular)
+    # Divider
+    d.add(Line(318, 6, 318, 118, strokeColor=rule, strokeWidth=0.6))
+    # Right panel: 52 natural stream failures
+    label(d, 330, 112, "自然失败（52 条）挽回率", 8.8, navy, bold)
+    n_items = [
+        ("固定修求解", nat["always_fix_solver"], 52, navy),
+        ("固定修编辑", nat["always_fix_editor"], 52, copper),
+        ("答案变化规则", nat["answer_changed_routed"], 52, teal),
+    ]
+    for i, (txt, hit, n, tint) in enumerate(n_items):
+        y = 84 - i * 24
+        label(d, 330, y - 3, txt, 8.2, ink, bold if i == 2 else regular)
+        x, w = 392, 68
+        d.add(Rect(x, y - 5, w, 10, strokeColor=None, fillColor=fog))
+        bw = max(1.5, w * (hit / n) / 0.16) if hit else 0
+        if bw:
+            d.add(Rect(x, y - 5, bw, 10, strokeColor=None, fillColor=tint))
+        label(d, T - 1, y - 3, f"{hit}/52", 8.0, tint, bold, "end")
+    label(d, 330, 14, "答案变化规则在两分布均达上限", 7.8, teal, bold)
+    return d
+
+
+figures={"paired":forest(),"replay":batch(),"roles":roles(),"online":online(),"recoverability":recoverability_fig()}
 for key, drawing in figures.items():
     target=ROOT/f"analysis/{key}.svg"
     renderSVG.drawToFile(drawing,str(target))
@@ -180,7 +224,8 @@ def table(c,y,md,page,sz):
     ratios={1:[.285,.37,.345],2:[.25,.225,.205,.16,.16],4:[.28,.21,.245,.265],
             5:[.235,.125,.125,.17,.17,.175],6:[.24,.16,.15,.15,.15,.15],
             7:[.18,.13,.13,.18,.18,.2],8:[.216,.14,.155,.148,.148,.193],
-            9:[.216,.14,.155,.148,.148,.193]}[page]
+            9:[.216,.14,.155,.148,.148,.193],10:[.25,.14,.12,.14,.16,.19],
+            11:[.24,.16,.14,.14,.16,.16]}[page]
     fs=min(sz-.75,9.45)
     while any(width(v,bold if j==0 else regular,fs)>T*ratios[k]-12
               for j,row in enumerate(cells) for k,v in enumerate(row)):
@@ -266,7 +311,7 @@ def flow(c,p,section,size,space):
 
 def main():
     sections=(ROOT/"REPORT.md").read_text(encoding="utf8").strip().split("\n\n---\n\n")
-    names=["研究设计","原始归因","配对归因","选择性更新","持久化回放","同题对照","路由与修复","新题实测","记忆更新","结论与复核"]
+    names=["研究设计","原始归因","配对归因","选择性更新","持久化回放","同题对照","路由与修复","新题实测","记忆更新","归因改进与挽回","题型与案例","结论与复核"]
     assert len(sections)==len(names)
     c=canvas.Canvas(str(PDF),pagesize=A4,invariant=1)
     c.setTitle("面向持久化大语言模型多智能体系统的失败感知选择性适配")
@@ -283,7 +328,7 @@ def main():
         c.line(X,H-47,W-X,H-47)
         c.line(X,45,W-X,45)
         line(c,X,28,"FASA     /     机制级复现与配对实验",regular,8.6,slate)
-        line(c,W-X-63,28,"2026.12.18",regular,8.6,slate,"right")
+        line(c,W-X-63,28,"2026.12.29",regular,8.6,slate,"right")
         line(c,W-X,28,f"{p}    /    {len(sections)}",bold,8.6,teal,"right")
         best=None
         for fs in [11,10.8,10.6,10.4,10.2,10,9.8,9.6,9.4]:

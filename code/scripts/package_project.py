@@ -24,15 +24,16 @@ def verify(root):
 
 def include():
     files = {"README.md","REPORT.md","output/pdf/COE303_FASA.pdf","analysis/evidence.json",
+             "docs/index.html",
              "code/requirements.txt","code/README.md","data/README.md","code/.env.example",
              "results/tb1_prompts.json","results/fasa1_prompts.json","results/mnl1_notebooks.json",
-             "results/review/split.json"}
-    files.update(f"analysis/{name}.svg" for name in ("paired","roles","online","replay"))
+             "results/review/split.json","results/review/deep_dive_summary.json"}
+    files.update(f"analysis/{name}.svg" for name in ("paired","roles","online","replay","recoverability"))
     files.update(p.relative_to(ROOT).as_posix() for p in (ROOT/"code").rglob("*.py")
                  if p.relative_to(ROOT/"code").parts[0] in {
                      "common","eval","failure_attribution","mas","tasks","scripts","tests",
-                     "baseline_maas","baseline_mnl","baseline_textual_bp"} and not p.is_symlink())
-    for name in ("repair","editor","stream","matched"):
+                     "baseline_errorprobe","baseline_maas","baseline_mnl","baseline_textual_bp"} and not p.is_symlink())
+    for name in ("repair","editor","stream","matched","errorprobe","recoverability"):
         files.add(f"results/review/{name}.jsonl")
         files.add(f"results/review/{name}_summary.json")
     for name in ("chain100","chain50_lossy","tb1","maas60","fasa1","mnl1","power1","mnlB_power","ctl"):

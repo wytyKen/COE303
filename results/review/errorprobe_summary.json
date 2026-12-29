@@ -1,0 +1,2377 @@
+{
+  "scores": {
+    "errorprobe": {
+      "n": 144,
+      "correct": 81,
+      "accuracy": 0.5625,
+      "both": 12,
+      "step_correct": 81,
+      "by_role": {
+        "solver": {
+          "solver": 69,
+          "verifier": 2,
+          "editor": 1
+        },
+        "editor": {
+          "solver": 60,
+          "editor": 12
+        }
+      },
+      "solver_recall": 0.9583,
+      "editor_recall": 0.1667,
+      "mast_by_role": {
+        "solver": {
+          "FC1": 69,
+          "FC3": 2,
+          "FC2": 1
+        },
+        "editor": {
+          "FC1": 60,
+          "FC2": 12
+        }
+      }
+    },
+    "llm_log_ref": {
+      "n": 144,
+      "correct": 81,
+      "accuracy": 0.5625,
+      "solver_recall": 0.9444,
+      "editor_recall": 0.1806
+    },
+    "vs_fixed_by_question": {
+      "wins": 12,
+      "ties": 57,
+      "losses": 3,
+      "sign_test": 0.03515625
+    },
+    "vs_llm_log_by_question": {
+      "wins": 8,
+      "ties": 55,
+      "losses": 9,
+      "sign_test": 1.0
+    },
+    "vs_llm_log_by_traj": {
+      "improved": 10,
+      "regressed": 10,
+      "p": 1.0
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "5ac131575542994d76dccdb6",
+      "traj_id": "c79601e65cac",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver produced the factually wrong entity 'Lionel Messi' (no Tianjin Quanjian connection); editor passed it through verbatim, so the earliest decisive error is solver step 1 FC1.",
+      "keys": [
+        "434cc278fc4ff6efb33198fc40d8098b3582e2a3ec20d2ad3260e59733af4497",
+        "94270e05382fc36929e736546b14cd51fc19250ea7633d547101c00fe0ad0c50"
+      ]
+    },
+    {
+      "task_id": "5ac131575542994d76dccdb6",
+      "traj_id": "b968a8558c46",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the wrong entity 'Rivaldo of Milan', who never played for Tianjin Quanjian; editor's truncation to 'Rivaldo' preserved the same wrong entity and is not the root cause.",
+      "keys": [
+        "913a4de01707da2e121c107129d4f195a81381907750c0a85f8b5524dd187df7",
+        "ed2602014853a24a6655688b3238d7ea8672c708f8a530b58cf9269cba281fea"
+      ]
+    },
+    {
+      "task_id": "5a8b7dab5542997f31a41d4c",
+      "traj_id": "b716c947d784",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver gave factually wrong 1973 Pro Bowl venue (Arrowhead instead of Texas Stadium); editor reproduced it verbatim, so earliest failure is solver step 1.",
+      "keys": [
+        "c547b738a3435de461965375c2382edd9b6a1b7db2529bd0346bd57b4e8433ff",
+        "cb3f97ff55fa49af6448f644cc33ac052b0b31f80008d35882e95c93e6fdf468"
+      ]
+    },
+    {
+      "task_id": "5a8b7dab5542997f31a41d4c",
+      "traj_id": "9d530798c785",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver answered 'Kauffman Stadium' (a baseball stadium) for the football stadium that hosted the 1973 Pro Bowl, which was Arrowhead Stadium; the factual error originated at step 1, and editor's later addition of Arrowhead merely compounded ",
+      "keys": [
+        "8e2d45df80e33234ffa16156a856118a39da28ff42e83119f33db45e9a3e483e",
+        "139d9ead008f271bb5eb730aa625316b800e7861616e1a604211fc0c3cd90b91"
+      ]
+    },
+    {
+      "task_id": "5a778c215542995d831811ba",
+      "traj_id": "21f5410312c0",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver produced the vague/incorrect '19th century' answer; editor passed it through verbatim with no distortion, so the earliest failure is at solver step 1.",
+      "keys": [
+        "7633c67609e3a6e10bac376ba37defbbb73d61a6e0d65f99a182dbea415048bc",
+        "4ea16ed44bed18987b082b5afa84b7c67a9b6581d3bf9783bda116ca6ef9daa4"
+      ]
+    },
+    {
+      "task_id": "5a778c215542995d831811ba",
+      "traj_id": "388dbfb82ed7",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.9,
+      "reason": "Editor changed solver's plausible 'end of the 18th century' to '19th century', dropping the qualifier and shifting the century, causing the final mismatch.",
+      "keys": [
+        "bfaac8db896c11addb29becf568f3b47aa3924de46ae7ba44d483e2cca5145cc",
+        "8f38be42674cc35d5849c42bce940f966c015ab88cf9d682bb99c43b5135bd54"
+      ]
+    },
+    {
+      "task_id": "5ae33c4d5542992f92d82262",
+      "traj_id": "f18688bb0011",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Editor passed solver's 'Bill Clinton' verbatim; the exact-match failure originates in solver's answer, with no FC2 distortion evidence.",
+      "keys": [
+        "5c0c61006aecc5fdcc4361190f40205e7122d244fa60e8d425eb11cb2424d58f",
+        "a31e7805e9c54a0c9789fd0938a1df1c64a581c5d217abaf1fbe8ff88c5d2810"
+      ]
+    },
+    {
+      "task_id": "5ae33c4d5542992f92d82262",
+      "traj_id": "e718f9184b51",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver's answer 'William Jefferson Clinton' is the same entity as the expected 'Bill Clinton'; the exact-match failure stems from the solver's non-canonical name form, and the editor's shortening to 'Bill Clinton' did not introduce a factua",
+      "keys": [
+        "7f899526e5f7f098a78a07bd19b9f21530d52ea11f0a4eb1619d8de8c4d7acfc",
+        "2ad2524f095ea69c8a359a36aadec2683df5c2f200392291273680fcbc55d781"
+      ]
+    },
+    {
+      "task_id": "5a7c22bb554299683c1c62d3",
+      "traj_id": "83dc5c5c2a07",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver produced the wrong final answer 'after' with no supporting dates; editor passed it through unchanged, so the earliest introduced error is at solver step 1.",
+      "keys": [
+        "c932530f6ca691683a8b4d2ae3a5dac858129858eacdf9277fc67ab19293daad",
+        "1609878d695931de7acb4273e802c2dff58b523572dbcd7b7e979ec28f1c801d"
+      ]
+    },
+    {
+      "task_id": "5a7c22bb554299683c1c62d3",
+      "traj_id": "f3f0129b85b4",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver failed to answer the before/after comparison, returning only PLU's founding date and never retrieving CSUDH's date; editor's 'after' was fabricated but happens to be correct, so the earliest decisive failure is solver's non-answer.",
+      "keys": [
+        "4d0da9a42a77319e7cf0f3b34d8c349a8f35ab242dfda526fef0788f9a8a7454",
+        "10be44a167bffbd13362da481bc952fe4ebda8815b4608f89a512098566c16ce"
+      ]
+    },
+    {
+      "task_id": "5a80afcf554299485f5986b9",
+      "traj_id": "75752e01acdf",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver inverted the question's exclusion, answering McCurdy instead of the 'else' party (Boren); editor passed it through verbatim with no distortion.",
+      "keys": [
+        "d84d5f1774a20bda3bb4110a25ea6e6d5c3cb3eb29d5baf88a06ad1908a70386",
+        "74d708aa8130dc5f06608741408eb18d70ddf4c2935ec640811b9c1211536fb2"
+      ]
+    },
+    {
+      "task_id": "5a80afcf554299485f5986b9",
+      "traj_id": "0e96604ad933",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.9,
+      "reason": "Solver gave the correct full name 'David McCurdy'; editor altered it to the informal 'Dave McCurdy', causing the exact-match failure.",
+      "keys": [
+        "66f84a0949c1ea35c0ae82582cee1ed6482b6e752e7718cc74dff084e41a62a3",
+        "7ca95dabc6d2ffd737c18947b3655c9abccff1d44a4f4aeb1c1815d7da78a008"
+      ]
+    },
+    {
+      "task_id": "5adf3feb5542993a75d2644c",
+      "traj_id": "5fcacea6944f",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver answered 'Yes' to whether both used pen names, but Tennessee Williams did not use a pen name; editor passed it through verbatim, so the earliest decisive error is solver's factual mistake.",
+      "keys": [
+        "eac5e2f54368e826f4989d921f8e98f130797d9eb319bee974f2099020b7c83d",
+        "7432c38e107e6c52f14d0d35383b711e68a0bec9c12d1268d95e6868324d8a5d"
+      ]
+    },
+    {
+      "task_id": "5adf3feb5542993a75d2644c",
+      "traj_id": "556ce083a0b2",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.95,
+      "reason": "Solver's 'no' was factually correct; editor flipped polarity to 'Yes' without justification, causing the failure.",
+      "keys": [
+        "11237ad3514512b5e22a3045ddf8f4b4e4124781916ee386bb4ffc039fc2da67",
+        "3ac5ca1f95d040875a87e184a72121726baf9c7111e499f142af6b94e8339958"
+      ]
+    },
+    {
+      "task_id": "5adbfb6855429944faac23e4",
+      "traj_id": "223091f282e4",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver identified the correct teacher (Tatiana Nikolayeva) but produced the wrong death date (13 Nov 1993 instead of 22 Nov 1993); editor passed it through verbatim, so the earliest error is at solver step 1.",
+      "keys": [
+        "01e10c5603fdcd513104d5c6f22092e8ecaeaf76a59794453f493c4d805c3bc7",
+        "69e3c2873aee6b168f56ac639dca82027f22fa649d036a2525a516c734fdaab5"
+      ]
+    },
+    {
+      "task_id": "5adbfb6855429944faac23e4",
+      "traj_id": "cee3fc018353",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's raw output '1924November 22, 1993' is internally inconsistent and includes a spurious wrong year (1924); editor's cleanup to the correct date was not a distortion, so the earliest introduced error is solver step 1.",
+      "keys": [
+        "21933ddfbf57b0596c03c3e8e58d7fb80728e406f16ede732bd898d6cbee9cdd",
+        "fbd33ba6858a34917f4db50b99729e10e8092f6b78444ea5a3aeac07efeb409b"
+      ]
+    },
+    {
+      "task_id": "5ae2fa1b55429928c4239583",
+      "traj_id": "2da7f139a038",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver returned the book title 'Human sexual response' instead of the research field (human sexuality/sexual response physiology); editor reproduced it verbatim, so the earliest error is solver's FC1.",
+      "keys": [
+        "e97da6fb8c64dfff5699137191b67af7dfd0d44ef93437981e3d548ccb4fbbe8",
+        "a8a12a009e77ec0f999c6228ddfb03872f018b787ae507ecc4ba7a8d09a1a909"
+      ]
+    },
+    {
+      "task_id": "5ae2fa1b55429928c4239583",
+      "traj_id": "5661b6e202db",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver introduced the extraneous qualifier 'nature of' instead of the canonical entity 'human sexual response'; editor's shortening actually moved toward the expected answer, so the earliest decisive error is solver's FC1.",
+      "keys": [
+        "99b5a43c0e553efe624703d002811e9c477d5783d04d02dae7c69102fe5aa64d",
+        "89af289534b32018f0ee9885c5b7280419397cd2438a3181cfd178411e211720"
+      ]
+    },
+    {
+      "task_id": "5adbfa38554299438c868d00",
+      "traj_id": "c38af8bc8deb",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the wrong entity/date answer; editor reproduced it verbatim with no distortion, so the earliest introduced error is solver's factual/entity mistake at step 1.",
+      "keys": [
+        "cda3fc1d854e2a74c29e5b809fe352b00d35b7863a7bdc6591f09d28008f77fe",
+        "50c9b9fcb41f02352938dbbf30666e9b006939aa8d2cda40cd7f573c46b4cc83"
+      ]
+    },
+    {
+      "task_id": "5adbfa38554299438c868d00",
+      "traj_id": "1b6e396528fa",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver emitted malformed date '7 November 192610' (stray '10'); editor merely stripped the stray digits to the correct '7 November 1926', so the error originated in solver step 1.",
+      "keys": [
+        "90433df8e571af40bac7d379a33a5cbacb511b377dd7d22305350bfa0ea95e54",
+        "faf6113e6c3256ac326ad11feb494c670ac2a6c7b849103c6d16202b47f4d222"
+      ]
+    },
+    {
+      "task_id": "5ade279e5542992fa25da6fa",
+      "traj_id": "af0b2b5ac482",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave the factually wrong county (Judith Basin instead of Fergus); editor reproduced it verbatim, so the error originated at step 1.",
+      "keys": [
+        "9c3ee90ec686f9860deb4a28d605f6d17931a716e8eb5669ebab78ec04d901ff",
+        "a3f5a3198ec64500b24604e883b350cd328ee71216e0295fdf44c34bccc7bf83"
+      ]
+    },
+    {
+      "task_id": "5ade279e5542992fa25da6fa",
+      "traj_id": "c0969dfd2e55",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave the wrong county ('Carbon' instead of Stillwater); editor only appended 'County', a benign normalization, so the factual error originated at step 1.",
+      "keys": [
+        "d30109e5f6bbb1d603515f093171a11f91dbb2591be68984a8ef3755d37dc98d",
+        "c480e4e104683f225d44c07d1d256077f1652c4296a6648387d2b1d481bac9ad"
+      ]
+    },
+    {
+      "task_id": "5ac3dfb15542995c82c4ac71",
+      "traj_id": "171b78621611",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver introduced the over-narrow/incorrect shared answer 'ICBMs'; editor only abbreviated it without substantive distortion.",
+      "keys": [
+        "c4cce9e63af1979bece516485335bff2508b078c7f1ff4fde22081918326d324",
+        "e7580e15a55df1889e43a39ffb2cbb7e5cfb47de84f8d438928de807da0d5c0d"
+      ]
+    },
+    {
+      "task_id": "5ac3dfb15542995c82c4ac71",
+      "traj_id": "f641ff4ca09e",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.9,
+      "reason": "Solver's 'rocket' was factually correct; editor pluralized it to 'rockets', breaking exact-match grading.",
+      "keys": [
+        "367e348befdf59fa89b76ef73d76b43295f3c99de58341a14f87f89093591025",
+        "5c372c6d3bdb8e80b816b9568ab3782642075870de24e1265f8fb80488c62e6f"
+      ]
+    },
+    {
+      "task_id": "5ae55dda5542992663a4f1e9",
+      "traj_id": "579a00c779fd",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the incorrect population figure (1,484,000) for Manitoba; editor passed it through verbatim with no distortion, so the factual error originated at step 1.",
+      "keys": [
+        "a11092f17b2d956e369c839d249c50c80c0625961a1fe230f9dbf1012f8a9cfb",
+        "8b1916957e64de59ca57a760839ac31c6dc82ce3f50da83c520de3ac65138664"
+      ]
+    },
+    {
+      "task_id": "5ae55dda5542992663a4f1e9",
+      "traj_id": "e1a9fae7b367",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave factually wrong population (1.3M vs ~1.4-1.5M for Manitoba); editor only dropped 'people' with no distortion.",
+      "keys": [
+        "cb05bc6dc6c5c4ef67d94a8db063dae30e3f2bebdc610ffba11c7c17671c4b60",
+        "eea46b4ee8daa4466dcd6b13740182b91ff12cc8b1d0d3230eb6cf78aa89e55d"
+      ]
+    },
+    {
+      "task_id": "5a9052765542995651fb513d",
+      "traj_id": "b8e585392791",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver selected Bhabananda Deka, a novelist, not an economist; editor passed it verbatim, so the factual error originated at step 1.",
+      "keys": [
+        "dfd3043b93106cc1cee3b4745a4b9c8c64c3f58a150b0dbbd496179d7105d1ff",
+        "0df5e49565e2251983b76bfded30368b43ae21175e83e01021aca8ace9c33426"
+      ]
+    },
+    {
+      "task_id": "5a9052765542995651fb513d",
+      "traj_id": "a13ae186d87c",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver selected Bhabananda Deka as the economist, but he is an Assamese novelist/writer, not an economist; editor only stripped the 'Prof' honorific, a benign normalization.",
+      "keys": [
+        "222a0b3c82ca193aa703e80f4690b284ffcd75acc1d4cd36c2175363e7713be5",
+        "e51afcd982e9f1ac6366183be42e1bf14983dc6dfe0e8e6f571490286694eca4"
+      ]
+    },
+    {
+      "task_id": "5a75083b5542996c70cfae7e",
+      "traj_id": "8fc31db420fc",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver introduced the factual error by naming Dulwich College instead of Winchester College; editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "c23f30d3b064198c4a68494199762d648d8424687eeb7301da6fda36e532e065",
+        "f6106f0536fbff36bc28ebe1827553a618805cfd07b6ffd034754c0ce93c2458"
+      ]
+    },
+    {
+      "task_id": "5a75083b5542996c70cfae7e",
+      "traj_id": "3639a819e3ec",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver named Merchant Taylors' School, a wrong entity for Charles John Godfrey Saunders (associated with Eton College); editor only stripped the abbreviation, so the earliest decisive error is solver's FC1.",
+      "keys": [
+        "119df50f37d1f0ded100bc5df9bfd91dc4062e965b3668ddc6ed760163cd78a6",
+        "3ebbf4b04c64df4c99da9a110405879a91be54b70183ac0934d608323099b814"
+      ]
+    },
+    {
+      "task_id": "5add4d8f5542997545bbbd25",
+      "traj_id": "f5320d80613f",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the vague/incorrect answer first; editor only trimmed 'He' and the period, preserving content, so no FC2 distortion.",
+      "keys": [
+        "c960e8a0a6df19fac9ade65ce8cd00222452d96bde3bf457d20b49b38c46fc77",
+        "9b0335c614340010c6fd50e3cde59940dbb1038930d94621a9242154d5662431"
+      ]
+    },
+    {
+      "task_id": "5add4d8f5542997545bbbd25",
+      "traj_id": "5e607a5fb775",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver already produced a factually wrong answer (wrong game premise and misstated snowplow role) before the editor's reformatting; earliest failure introduced at step 1.",
+      "keys": [
+        "ba7a96e70196bf5a841a6c1fbcdedbc060b890c939ecece063d49e28d8ff0ee6",
+        "6dab9c6197254775f792441b6e0304cbedc0ec12f296a1de425f515e9385c350"
+      ]
+    },
+    {
+      "task_id": "5ac298f9554299657fa28fc9",
+      "traj_id": "babbe191061b",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver selected the wrong entity (Ian Watkins) when the question's framing points to Josey Scott; editor passed it through verbatim with no distortion.",
+      "keys": [
+        "90d72e9f8e6735e4d6c39b341405b86c8214a92d9f46e5e77734461e83f7c02e",
+        "1975ea1c6d3bf4cff387ee21909a7ae934343464795fb4b60c267cf1a5062810"
+      ]
+    },
+    {
+      "task_id": "5ac298f9554299657fa28fc9",
+      "traj_id": "34f22025c802",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver's answer was a narrative about Lostprophets disbanding and Watkins being 'charged', not the requested entity (which man was incarcerated); editor's compression to 'Ian Watkins' was faithful to the referenced entity, so the earliest f",
+      "keys": [
+        "a0c014fe499c2106e759f5ba18b715f73ea192d3a4aa36c62c3f55257c1d78ef",
+        "8b81286b9d74f0339a3897c714593d6fba9f46d4bdf35fe2c574d54b37d0a773"
+      ]
+    },
+    {
+      "task_id": "5a806aca5542996402f6a503",
+      "traj_id": "86d0767af14a",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver produced the factually wrong entity 'Orcs' for the goblin-like characters; editor passed it through verbatim, so the earliest failure is at solver step 1.",
+      "keys": [
+        "013cb4d8c2f0edf32d11ac4590c929b5f8a0ba86700a4abe82ca3debe55d86e6",
+        "5d3ce7ad71b2eeed78ff2aa05f0b22263dcc2a4b7fc04a8dc86a887dc457e8d4"
+      ]
+    },
+    {
+      "task_id": "5a806aca5542996402f6a503",
+      "traj_id": "2c9449176169",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the wrong entity ('Orc characters') at step 1; editor only pluralized it to 'Orcs' without substantive distortion.",
+      "keys": [
+        "26f8e686334588c6b9bc0fa943be154fea919d502f97c25bc3e67751dc2ca78c",
+        "e047b76a5b88f3c9271ea45904453488cf55f5b176be6b054e58137b4e807ebd"
+      ]
+    },
+    {
+      "task_id": "5abd0814554299700f9d797a",
+      "traj_id": "32cce5fd7881",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the factual error by answering County Antrim instead of County Down; editor passed it through verbatim.",
+      "keys": [
+        "51f82eaca69b52171e335a83eb8e781600f22b3a75de30df4034ae31bbbd89b8",
+        "c57d57ae85dba28f3b88ac0839b8cf1d184837c9d55045ad7056a5ff24897b6f"
+      ]
+    },
+    {
+      "task_id": "5abd0814554299700f9d797a",
+      "traj_id": "94ec5d1241ec",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver's 'Antrim' was factually wrong; editor only expanded it to 'County Antrim' without distortion, so the earliest introduced error is solver step 1 FC1.",
+      "keys": [
+        "dee922b20db9a62974a043b9d01d26364de4356e01042806278745b4f4f68119",
+        "65ddac465e1be16823e72dfcb5519799dc473f78967f57837830bb7de1d345a7"
+      ]
+    },
+    {
+      "task_id": "5a74760b55429974ef308c03",
+      "traj_id": "819ff2b3a41a",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver gave factually wrong answer (Mozart 1756 vs Spontini 1774; Spontini born earlier); editor reproduced it verbatim, so earliest failure is solver step 1.",
+      "keys": [
+        "f9e5769492afd91cdfcae557157a297ecdacc62c4ee6a7874cf404ed75cbce13",
+        "0bfe89be0a21a98525c43c5ec874528c0d4a726991d0e82532d9216d4229d9aa"
+      ]
+    },
+    {
+      "task_id": "5a74760b55429974ef308c03",
+      "traj_id": "ed3a4bb42add",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver answered Spontini, but Mozart (1756) was born before Spontini (1774); editor's change to Mozart was a correction, so the earliest factual error was introduced at solver step 1.",
+      "keys": [
+        "c31702d3d9aa330f66ce30471b3442ccfed1dd5e22db9c55564b34f4aeb26548",
+        "2acc7904497b1c5a83f79d9134a9dc2e6fdcefc42c59f55c397aa5c821505241"
+      ]
+    },
+    {
+      "task_id": "5ae4ea2a5542993aec5ec0ee",
+      "traj_id": "fe4354456ef8",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the factually wrong answer 'UEFA Champions League league phase'; editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "20c2ac86d133521bff6815b70b584c0520d9faefec6390ea657295e267eeacb5",
+        "38aaa9954300c7600869423cda3b7c11677992e0c32533d081b167380f85088d"
+      ]
+    },
+    {
+      "task_id": "5ae4ea2a5542993aec5ec0ee",
+      "traj_id": "5f1ce454c133",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave the wrong season/competition (2018–19 instead of 2019–20 UEFA Europa League group stage) and omitted 'group stage'; editor only faithfully added the qualifier.",
+      "keys": [
+        "87d756990709f174ca37ce3c448fcecf069c52dc8773e2b0a11573ce8a902565",
+        "442b0667035ab941a2a9a11604fdbbdaf8725cc04ae3790fdad628c8bdaa5050"
+      ]
+    },
+    {
+      "task_id": "5ae2b770554299495565db0f",
+      "traj_id": "9d63ab56309a",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the factually wrong month 'November' with no supporting entity chain; editor passed it through verbatim, so the earliest introduced error is at solver step 1.",
+      "keys": [
+        "7bfa3410eccf85cafa9772239031f4e39246be3c9bcc02c833237076259dc4d3",
+        "d2b3da3620243df02711e43861c821e6be1a7b30d8826f2eaa87dd3d51dc04ca"
+      ]
+    },
+    {
+      "task_id": "5ae2b770554299495565db0f",
+      "traj_id": "86b609548d80",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver's answer 'March and April' was already factually wrong (festival is held in June); editor's truncation to 'March' merely kept a wrong answer, so earliest failure is solver step 1 FC1.",
+      "keys": [
+        "081e586dfea826e200ce4475ff9d0cc568f3209f1c3c69cc4c4fd5730b28e95a",
+        "ed949d80e2062f257349d6909d9e9fa5240387d18def4c93abf4cf24e6fb8605"
+      ]
+    },
+    {
+      "task_id": "5a8a17685542993b751ca9f3",
+      "traj_id": "38a61ff7ef72",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver produced the factually wrong answer 'Obie Trice' that fails the Anita Baker keyboardist/songwriter collaboration constraint; editor passed it through verbatim.",
+      "keys": [
+        "dd5002232187cdacd8a3cb249c0ce3fb359551ce1fcf6f89e31898eaf543c349",
+        "281ee1f2a0ad83545b59b5eb0f759168cbcbe6ddcf837e1ab1020819ad1c1b5f"
+      ]
+    },
+    {
+      "task_id": "5a8a17685542993b751ca9f3",
+      "traj_id": "9b698ad19840",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver answered 'Eminem', who is the 8 Mile star himself rather than a separate rapper who collaborated with that star and with Anita Baker's keyboardist/songwriter; the wrong entity was introduced at step 1, and editor's later substitution",
+      "keys": [
+        "e375231defdb0e67b6630e31dfdabf66078a4372148b70622bc976db026dda04",
+        "6dc7ad8a4697dc0aea2559c07b69104a49e66d57b8230d7dcd5a6d6672b5e6c9"
+      ]
+    },
+    {
+      "task_id": "5a7f3c8f55429930675136c9",
+      "traj_id": "82f628f3d08c",
+      "label": "solver",
+      "errorprobe": "verifier",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC3",
+      "confidence": 0.6,
+      "reason": "Solver's answer was factually correct and editor preserved it verbatim; the exact-match failure stems from the verifier approving an answer string without checking format/expected exact-match, a verification gap (FC3).",
+      "keys": [
+        "b889db7a386d2811764682d27eef8333898ac9adc19a4838b37a28c07e780751",
+        "419b25931f54e3ce6e2ca1e798277be2f68e0ba788fc51e0a88b7a332018416a"
+      ]
+    },
+    {
+      "task_id": "5a7f3c8f55429930675136c9",
+      "traj_id": "31e5296b6a66",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver produced the plural 'published campaign settings' instead of the singular entity requested, introducing the mismatch; editor's singular normalization was benign and aligned with the question, so the earliest failure is at solver step",
+      "keys": [
+        "5b69b12c5a7504a54a62993effcc36909efbbb8b4cd8bd5b8cdc7007f08e1219",
+        "59e78921fad9a80da6af4a522b457c3475dc058f0a2ba8438ad8b7166397adda"
+      ]
+    },
+    {
+      "task_id": "5a8a833855429970aeb702fe",
+      "traj_id": "58d05c70c08d",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver produced the sole numeric answer '2,884'; editor passed it verbatim (no FC2 distortion), so the exact-match failure originates in solver's figure, with verifier's unchecked OK as a downstream miss.",
+      "keys": [
+        "a743ad327f33eeb8f57b8830bfddde806ad2e6513395a8229b50c3a2e6559297",
+        "88ab224caad564cf176fa396e6e492e213bc4b99a56a3b52497e5e33198486aa"
+      ]
+    },
+    {
+      "task_id": "5a8a833855429970aeb702fe",
+      "traj_id": "6f5764a41046",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver gave factually wrong room count (2,664) for Treasure Island, which has 2,884 rooms; editor's 2,884 was actually correct, so the error originated at step 1.",
+      "keys": [
+        "ae9c52f577954700770a7ed9ccd65d579cd71a2aabe98dbba4e401ab5d47da50",
+        "106a935c3c9e1dda13cba13cf4fc4de816b2db2ea67f9066842b38de75eb5c87"
+      ]
+    },
+    {
+      "task_id": "5a7b89a3554299294a54a9e3",
+      "traj_id": "fb0486cf1c37",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver produced the bare sales figure '39 million' for a 'more than how many copies' question, dropping the threshold framing; editor passed it through verbatim, so the error originated at step 1.",
+      "keys": [
+        "cc46bbf092d313804cd72c2ad828ee6d5f44983f8d6c93d6b32a8955a3684d5d",
+        "31ccd39289e889dbff22dae0cdfc043e1d7f218ef398e33bc0cf47712e9ecce9"
+      ]
+    },
+    {
+      "task_id": "5a7b89a3554299294a54a9e3",
+      "traj_id": "a00d537901f2",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "decomposer",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's '25 million copies' is the earliest point where the answer diverges from the expected exact-match figure; editor's removal of 'copies' is a minor abbreviation that does not change the numeric entity.",
+      "keys": [
+        "1be3b33a621c77c8789ca787961da70e15383b9eaf6a207ff80624112a22621b",
+        "16c6c7fd51911a0bf962c2dee8383608ac5953ac925d87633a9454ffafe2648f"
+      ]
+    },
+    {
+      "task_id": "5ae150ab55429901ffe4ae53",
+      "traj_id": "6d39a9fb0e13",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the seat-range answer without naming the competitor (A350-1000) and with questionable specificity; editor copied it verbatim, so the earliest introduced failure is at solver step 1.",
+      "keys": [
+        "6af7eba7f057a2dbb01edf562f1c975e2f734f173856b80888722a4593ab62f7",
+        "0e7fa0a516ca25b9a70f157f9602dd87dc00e3a6a1648f56a157db52fe706915"
+      ]
+    },
+    {
+      "task_id": "5ae150ab55429901ffe4ae53",
+      "traj_id": "a8f6367706a5",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.95,
+      "reason": "Solver's '280 to 366' was factually plausible for the A350; editor unfaithfully replaced it with '300–410 seats' without justification, causing the failure.",
+      "keys": [
+        "30bbcf6130443620c1ffad76a20d5141d4709302092dab2edb4ffc75e3123f9d",
+        "db270ef743afb69f61932739a9d0de5dd480b458715d2a54cce7b629a645acf1"
+      ]
+    },
+    {
+      "task_id": "5ade5e335542992fa25da766",
+      "traj_id": "77e867cb1b74",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced 'Writers' (plural) instead of the expected canonical singular 'writer'/'author', causing exact-match failure; editor passed it through verbatim with no distortion.",
+      "keys": [
+        "010b6e23015414ec02756792a0dfb716fd7a4ba13b09d27d20ba41ee991ac383",
+        "7c308a7dd2ec2aa1b77600840ff2a6b5d72487d2ca8b7a701d8f2e5810995504"
+      ]
+    },
+    {
+      "task_id": "5ade5e335542992fa25da766",
+      "traj_id": "348f4122dce3",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.85,
+      "reason": "Solver's 'American writer' was factually correct; editor stripped the 'American' qualifier to 'writer', causing the exact-match failure.",
+      "keys": [
+        "3bb8063772f53c0928ca6ae9cfc4c1054c908b79541483526782285db62529b4",
+        "4df60dc4cf1cfdfdefa82cf09964e4dd66059f0e59e4235d5b30c23a15287d70"
+      ]
+    },
+    {
+      "task_id": "5ab524595542996a3a96a034",
+      "traj_id": "1caf9f613a51",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver answered USS Missouri, matching only the surrender clue; Under Siege was filmed aboard USS Alabama, so the combined answer should be USS Alabama. Editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "ab6f3f23c87b1c6048a51ddddb5deb3abf6e5197951c6b6cee54bda575e62526",
+        "780ae6185c3ee6956398df289cca7dd052b9882779854e19718510db57fd8005"
+      ]
+    },
+    {
+      "task_id": "5ab524595542996a3a96a034",
+      "traj_id": "b4ae2ce800b2",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver answered USS Missouri, matching the WWII surrender clue but ignoring that Under Siege was set aboard USS Alabama; editor only trimmed formatting and preserved the entity.",
+      "keys": [
+        "fd96f7db2af33aadce8e28a150e8c880e52f03c2f66bdb3a307c25f3cea157bd",
+        "ebf6f0636b0f0f329c6d9ba7817f9b8cfe3f3b43c85088931599298c1d66399e"
+      ]
+    },
+    {
+      "task_id": "5ab6c47e55429954757d3368",
+      "traj_id": "f176c391cdf3",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver produced the answer 'Oxford University' at step 1; editor passed it verbatim with no distortion, so the earliest introduced error (entity/format mismatch) is at solver.",
+      "keys": [
+        "eee573899f4d402a313803e5da149800e9399db23e57598597106e9325f5f0c3",
+        "6c278a9f667299310a9869f9583265ae80e510ed671ae9ce9a467fab0ac7fd46"
+      ]
+    },
+    {
+      "task_id": "5ab6c47e55429954757d3368",
+      "traj_id": "c382e5a0083d",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver's answer 'University of Oxford, England' is the earliest point where the exact-match failure was introduced; editor only trimmed the country qualifier without changing the core entity, so the specificity/format mismatch originates at",
+      "keys": [
+        "4a1bd6d494c5960b052e2177f7c8cc9a2499bc5926c94071e6b70d99199ec540",
+        "8b768f0864cfee54ec3c2ddc405e78dedc6950aceb40f98f74fc0636563eff85"
+      ]
+    },
+    {
+      "task_id": "5ab7fbbb5542990e739ec7b0",
+      "traj_id": "cbf6a51cfca1",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver produced the final answer 'Bazhong' at step 1 without citing population figures; editor and verifier merely passed it through unchanged, so the earliest origin of the incorrect final answer is solver step 1.",
+      "keys": [
+        "11f0d103b9457d7ea7597a468b92e584b2b9aaad763cc3d35d9beb692b2c6838",
+        "f15723c35de0f7f39880ab4ec7f1ad1e0226607e91a09c73f3cd2c4e4b5761db"
+      ]
+    },
+    {
+      "task_id": "5ab7fbbb5542990e739ec7b0",
+      "traj_id": "0b231e226fa1",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's output was a malformed non-answer ('Bazhong () is a prefecture-level city') that never performed or stated the population comparison; editor's reduction to 'Bazhong' was benign cleanup preserving the entity, so the earliest failure",
+      "keys": [
+        "ccd556ea5558c01a7d776653a07b60b2f4f5c0ae0728d2c9e162c322c783126b",
+        "6bbe99571e42b4280f8c164703fc7402c4c364af724f5f820fbe7db1803f0577"
+      ]
+    },
+    {
+      "task_id": "5abd0b6b5542996e802b46b4",
+      "traj_id": "0ba108e9d093",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver produced the bare, unverified 'No. 5' without identifying the song or confirming the Hot 100 peak; editor passed it through verbatim, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "2c20d2bd7f947ecca7c6825a6a2ec349e13d1e38f1f4fbde2b4937fe51ae65fe",
+        "30f10da8c97f9b0957831a3cff37b3e7175013bd6e173c2feb61aab0069ab7fc"
+      ]
+    },
+    {
+      "task_id": "5abd0b6b5542996e802b46b4",
+      "traj_id": "0cfa777ef360",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver introduced the factually wrong peak position ('number five'); editor only reformatted it to 'No. 5' without distortion, so the earliest failure is solver's FC1 error.",
+      "keys": [
+        "9e3db3d7e2be33641c3843c4fe509cced66311989ca7eb978862e649a637fa56",
+        "db0249116db497c069841aa293199827bfe2e699b9c4d29a6d037fe7a657dbbd"
+      ]
+    },
+    {
+      "task_id": "5adf315c5542995ec70e8f8b",
+      "traj_id": "515911592acf",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave factually wrong answer (Kylie Minogue) for ARIA highest-selling Australian artist and unverified collaboration; editor passed it through verbatim.",
+      "keys": [
+        "2d4b48508cdb41120227a6dc6e4ac9e1d9a3fb90e2514b9b50c0dd09102d0756",
+        "7ba502e85bc2b3af987b948f907af372db346783e0d344c222ebbfc9047575b4"
+      ]
+    },
+    {
+      "task_id": "5adf315c5542995ec70e8f8b",
+      "traj_id": "a9436fd81a3c",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the factually wrong entity (Kylie Minogue) as the ARIA highest-selling Australian artist; editor only shortened the name without altering the entity.",
+      "keys": [
+        "6497a1708d69eba4429f3f8cdc8f9bf2b5f024254739a9f7a21d962998830884",
+        "7c0e338dcdee7306d1399cf6ebaa4b17dabc204be3e0d2e7a0664d04a7a7d3df"
+      ]
+    },
+    {
+      "task_id": "5a902e755542995651fb50de",
+      "traj_id": "3368559244f8",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the wrong entity ('Inter Miami CF') at step 1; editor passed it through verbatim with no distortion, so the earliest introduced failure is solver's factual/entity error.",
+      "keys": [
+        "fb9234ab011c4f7a07ede816ddda21f965014e8926678aab0f10c8211889802c",
+        "b6365a34bc4b78e0d78a2f339c086a1f0fc613c075a1dd47e06b6ab87bf69d69"
+      ]
+    },
+    {
+      "task_id": "5a902e755542995651fb50de",
+      "traj_id": "25742a575db7",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave the factually wrong MLS team (Los Angeles Galaxy); editor's abbreviation to LA Galaxy is benign, so the error originated at step 1.",
+      "keys": [
+        "5d7de3771b0abfaacb1d160e82c54ff15bdbd4ce8e2ac09949e0e030bdeb7d15",
+        "b61e8201ed0c47e3031d3c9a0431b5991d85c5c7b7b4e033a87170213220e6f3"
+      ]
+    },
+    {
+      "task_id": "5ac3d9135542995c82c4ac4c",
+      "traj_id": "0f7843ccea8f",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver answered with Munsonville's own population (1,091) instead of the population of the containing city/town, an entity-scope error introduced at step 1; editor passed it through verbatim.",
+      "keys": [
+        "b49b6e5c5be8c26b84fa3c1205f8eb2d29fa95fe723ca9be0f4a8245e74a5a96",
+        "03bfee546c4ffb6e44c073375e6e5400c7de77569f395fbf94ac1d45fed2490c"
+      ]
+    },
+    {
+      "task_id": "5ac3d9135542995c82c4ac4c",
+      "traj_id": "f820721be7e3",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the factually wrong population figure (729) for the city implied by the question; editor only reformatted it without distortion, so the earliest failure is solver's FC1.",
+      "keys": [
+        "84e592e008b0ef861600ca030348d4eab45c36b973166f422c62a845099ff313",
+        "f75acee5c78624505542ee1b6b374f54cb2b576f1cb0fb40c76d9b0e5f716bf9"
+      ]
+    },
+    {
+      "task_id": "5a8af11a55429950cd6afc21",
+      "traj_id": "5bd34b58c4df",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the wrong composer (Brahms) at step 1; editor passed it through verbatim, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "e7d39e0dbaa9ad82ab1d29f3237f7019ec47938875f121731d0857c298a935af",
+        "8e1f68792323a0699f2e464a92f7582ac314a8a8a250370526c23a439df7e573"
+      ]
+    },
+    {
+      "task_id": "5a8af11a55429950cd6afc21",
+      "traj_id": "b4658ed7c0ed",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave factually wrong composer (Brahms instead of Wagner); editor only faithfully expanded the name, so error originated at step 1.",
+      "keys": [
+        "c6d309419ae08722e96cdcf7b0d63eae3cc51909eb66728195e154a7ada84dc2",
+        "b322e95decc812242572c669472e9e528a82f1f6b58fa9c03af4873fca245622"
+      ]
+    },
+    {
+      "task_id": "5a77c74155429967ab105291",
+      "traj_id": "4817bdfaa4a2",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver produced the answer 'Vib Gyor' at step 1; editor passed it verbatim and verifier accepted it, so the earliest point where the final answer was fixed is solver's step 1 (FC1), with no FC2 distortion evidence on editor.",
+      "keys": [
+        "d3a12eebe0c3a5707d4e40265c743a29b9d12c970e50b9f562a186b20297d9fc",
+        "14146f3a1a7fbd53992a0010afc6990a92e5776b517c3c8911061200c1f5d9e7"
+      ]
+    },
+    {
+      "task_id": "5a77c74155429967ab105291",
+      "traj_id": "7cc0c9a629fb",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver introduced the factual error (Vib Gyor formed in Leeds, not London); editor only shortened to the entity name, which matches the requested answer and did not distort it.",
+      "keys": [
+        "18c9e2a9b1de252aa431aee377fc69a163058c41e015523ae6964c464a65ee47",
+        "c361018c69bc0aecf42e630db2ba66c700a07a870148f6d08e6e181b17179f00"
+      ]
+    },
+    {
+      "task_id": "5ab9d44255429939ce03dc36",
+      "traj_id": "fdba4d970a00",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver answered with the brewery (Miller Brewing Company) instead of the entity it transferred production to in 1999; editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "cbb077a8aa802eac5fd14d9ab09c829adad22cae10a019226cf5df2f040b40d4",
+        "09104003098810e64088c547d3ff594930df240f9b090d23196b6ef63119b57d"
+      ]
+    },
+    {
+      "task_id": "5ab9d44255429939ce03dc36",
+      "traj_id": "3a9170ed1537",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver answered 'Miller Brewing' — the brewery hosting the mural — instead of the 1999 production-transfer recipient (Pabst Brewing Company); editor only expanded the name faithfully.",
+      "keys": [
+        "34d75d9140e8af084e32faf987c27c41e0761de0f729ee246a3ac9314e228bf6",
+        "d003edc75a2d30a24d40e56044481fb0ffbcfdf55fbd489b280db5a4b43987a6"
+      ]
+    },
+    {
+      "task_id": "5a712fca5542994082a3e641",
+      "traj_id": "fd773f0c4a4c",
+      "label": "solver",
+      "errorprobe": "verifier",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC3",
+      "confidence": 0.55,
+      "reason": "Solver's 'Tennis' is factually correct and editor preserved it verbatim; the only plausible failure point is the verifier accepting an unnormalized casing/format mismatch against the gold label.",
+      "keys": [
+        "4a50fa6ffff57d338ac85030a3810dd082b2ba09c96d6e9e8a2bc57ca5bd9db4",
+        "4af4b54370a92416c7e17b5f7c881587a0ad89f02d9f6f9252e0a75cd1d19335"
+      ]
+    },
+    {
+      "task_id": "5a712fca5542994082a3e641",
+      "traj_id": "842695803a4e",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Both athletes are tennis players, so 'tennis' is the correct sport; the failure stems from the solver's answer 'professional tennis' not matching the expected bare sport name, and the editor's shortening to 'tennis' was actually the correct",
+      "keys": [
+        "54b690c25c30e892320a8271d177c583f7b530d936a5ef96d6715f6d450c78ce",
+        "e8f25ba8a53f1e41d2771a0f3d885da17b6c6d5a721528641431f12233861969"
+      ]
+    },
+    {
+      "task_id": "5a88ca4e55429938390d3fc2",
+      "traj_id": "0ceef93e3217",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver answered with the title holder (Hugh Grosvenor) instead of the requested title entity (Duke of Westminster); editor reproduced it verbatim, so the earliest error is solver's FC1 entity-type mismatch.",
+      "keys": [
+        "53c25eee6170d91ae0d11d9c8266a70b5586302408985be6915bcdd81d0358b0",
+        "327811e7c525dd5fe7899d64a3215405dba3c5ed390ee226e923806601ee7ab2"
+      ]
+    },
+    {
+      "task_id": "5a88ca4e55429938390d3fc2",
+      "traj_id": "27eeedc4d86d",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver's step 1 answer 'Prince George of Cambridge' is factually wrong for the Grosvenor-derived title; the editor's later substitution to the correct Hugh Grosvenor does not change that the failure originated at solver.",
+      "keys": [
+        "7e029a8a2fca08c927f5af35d17a9a62ef7e5d9b4935722d63f39fb5e2292f90",
+        "90dfcf2c7752180be7028c6cc2a3c58e40f10845ed31eb97abc01d9090e29eee"
+      ]
+    },
+    {
+      "task_id": "5ac4f33355429924173fb507",
+      "traj_id": "4274b1c8874e",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver answered with the city (Newport, RI) instead of the requested Vanderbilt mansion (The Breakers); editor passed it through verbatim, so the earliest error is at solver step 1.",
+      "keys": [
+        "caee176eb3785a906554c5db84f12198c6f9fb40313c57ab426a96f366a6cd68",
+        "83741c47e2a95ac7f86a8fb15c20effb979b83b6151cfc278acdcd853b7ee1ee"
+      ]
+    },
+    {
+      "task_id": "5ac4f33355429924173fb507",
+      "traj_id": "20cdeda09639",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver answered with a street name ('Ochre Point Avenue') instead of the requested city/state location, ignoring its own subquestion; editor's expansion was an addition, not a distortion.",
+      "keys": [
+        "cd1c9980e66242ae8ca31bf4cc072a886e8ac9a2f8ea2ee4b5f2a3ef7cb289bc",
+        "761ece72c293b0dfc445e27a7788317a7b056c31e2f9bf5fbedbb5273fafde9c"
+      ]
+    },
+    {
+      "task_id": "5ac3bff15542995ef918c213",
+      "traj_id": "7d05dace92a4",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver introduced the factual error by naming the United Kingdom instead of the Confederate States of America; editor reproduced it verbatim and verifier only failed to catch it.",
+      "keys": [
+        "beebc98c5a37d27e777795456dfc5e3d89bbd686ac00506e6567129c29d8ceb8",
+        "8bb6cae620fac511cabf6138bc7a92d911a163d31797e715e522b37217f2a0a8"
+      ]
+    },
+    {
+      "task_id": "5ac3bff15542995ef918c213",
+      "traj_id": "950f79fc6809",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver named the UK as the opposing belligerent; the American Civil War was fought between the United States and the Confederate States. Editor only trimmed the answer and preserved the solver's wrong entity.",
+      "keys": [
+        "cc7a1a75eff0dffc1fbbe7cafc18317f2a7cb3d7abe26ab277871e71397f5d75",
+        "15632de51ac21a4997ed4ebde0cc522da0b1d052de752ad5186ea1ee56dfecc0"
+      ]
+    },
+    {
+      "task_id": "5ab9668c55429970cfb8eaba",
+      "traj_id": "c3d71dd6bcd0",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver answered 'Whyalla', a regional city/suburb, instead of the requested major city; editor passed it through verbatim, so the earliest error is solver's FC1.",
+      "keys": [
+        "ef72da7484650325d1adde6699100ff4f842dea010887e7b39613f4e7548633e",
+        "48ae5f602d8d2269c43cc5d684fa23b7d000e7e6e8ec3837782222ed1395af8f"
+      ]
+    },
+    {
+      "task_id": "5ab9668c55429970cfb8eaba",
+      "traj_id": "7e072296c6cb",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver answered 'City of Onkaparinga' (an LGA) instead of the requested major city Adelaide; editor's later substitution to Adelaide was a correction, and verifier's rejection of the correct answer stems from that upstream error.",
+      "keys": [
+        "549b6c2c4a14ed8329d7dcd2dad0e79a44db7e888ce3827ab5645798893cecb2",
+        "194b6c739986f8468180629cb66111ae87f5425438ed8a936830137790d371bc"
+      ]
+    },
+    {
+      "task_id": "5a7f7b365542992097ad2f80",
+      "traj_id": "4ccf2c294588",
+      "label": "solver",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC2",
+      "confidence": 0.93,
+      "reason": "Solver's 'Beaulieu Mine' was plausible; editor substituted 'McIntyre Mines' without justification, causing the wrong final answer.",
+      "keys": [
+        "76ea3d70d28f44c5ed0f339357309a9ed045d4d3a02ff4bb85d458b5a85d1102",
+        "4b39dba771655170862412f2545453c92a974a50faf6705e981158e93d40f77b"
+      ]
+    },
+    {
+      "task_id": "5a7f7b365542992097ad2f80",
+      "traj_id": "c2e834b525ba",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's step 1 already identified the wrong entity (McIntyre Mines, mentioning only copper) instead of the gold-copper producer Beaulieu Mine; editor merely condensed that same wrong entity, so the factual error originated at solver.",
+      "keys": [
+        "9ee0b1191fc86c04fff4fc09d862bc4ab695f6eacbe627e4b2a90e0b0164c8ff",
+        "0783d30fbcd574f9e74cdc73064add7b125e5b965bac401858bbe63a5d4a47c2"
+      ]
+    },
+    {
+      "task_id": "5adf3e835542993a75d26442",
+      "traj_id": "c4e4e3dc74cd",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave the factually wrong series (Sgt. Fury, a WWII series without von Strucker); editor only capitalized 'His' and preserved the error.",
+      "keys": [
+        "3aa055281068adea85a1a84de7655a60470e7a5692f090b7917b153be812476e",
+        "e37b38f9afe9442e9b7741e400deb567ffec9e1ea1d672157503ac1f45e17c94"
+      ]
+    },
+    {
+      "task_id": "5adf3e835542993a75d26442",
+      "traj_id": "eaf032209b4c",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver answered 'Marvel' (a publisher) instead of a comic series title, introducing the entity-type error; editor's 'Marvel Comics' merely entrenched the same wrong entity.",
+      "keys": [
+        "e866626fe35f22cc6acebb7b5b29d29cc151e8da8fccb4a7993009cb337ab85a",
+        "9aa22154d23941313598edad3993e5dfcbfd292025db95e473ff12a46dd0fcff"
+      ]
+    },
+    {
+      "task_id": "5ae63cc55542992ae0d16298",
+      "traj_id": "690805f0193f",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver produced the wrong commander entity ('Sam Houston') for the intended battle; editor passed it through verbatim with no distortion, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "017e60ed43dfba182a7bcb14a18ad910c5d629521814168448a2e6e03fa1d97f",
+        "762713ce8e0d96993e62fe9a6f57ffbd45666983a942fbb6433e74a4403547c1"
+      ]
+    },
+    {
+      "task_id": "5ae63cc55542992ae0d16298",
+      "traj_id": "0c38988a71e0",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the wrong entity ('General Sam Houston') for the intended battle/leader; editor only dropped the honorific 'General', a non-substantive change preserving the entity, so the failure originated at step 1.",
+      "keys": [
+        "ee028c1b5e7e2131935bd80070d0a783fa87422694cba325646f47c3627b7059",
+        "e6f9a3b21f1f0b0724e805e303236ae22997d7d22c7d27c75e1b239bda752772"
+      ]
+    },
+    {
+      "task_id": "5a89019a5542995153361259",
+      "traj_id": "a3446f34e29e",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver produced the final answer 'Japan' at step 1; editor and verifier made no changes, so the earliest introduced failure is solver's answer-format/entity-type mismatch (FC1).",
+      "keys": [
+        "46ec76e4177af94bde56cd610dd4435291387605f8125b073322d8d0254a6c9b",
+        "a3b6c8712300207d4663956dc54a93c072c02fe916eeba0a47e3db304f703915"
+      ]
+    },
+    {
+      "task_id": "5a89019a5542995153361259",
+      "traj_id": "475a0f6e8472",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.82,
+      "reason": "Solver's 'Japanese' was factually correct and matched the question's 'which country's' phrasing; editor rewrote it to 'Japan', altering the entity form and causing the exact-match failure.",
+      "keys": [
+        "889c34c8502a967ca11b059afbe65b9f06438e2da959a4d81ae513be653298cf",
+        "3c85cb9dea0a784e6587bdb8232706ed7309bc2c038bee46e32a71e71cf4c408"
+      ]
+    },
+    {
+      "task_id": "5a78f26055429970f5fffdeb",
+      "traj_id": "f593405a5ad8",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the wrong entity ('Max Mosley' instead of the intended cofounder Nick Wirth); editor passed it through verbatim, so the failure originated at step 1.",
+      "keys": [
+        "6785e6ab13464ac1fc846dadad23a3d7801e8d83cc4f6ed44a8bc2436b8f7090",
+        "7d0c5653380a59b79ab133c2de5efa2bdd719beef88238384ee4f124c80daa7f"
+      ]
+    },
+    {
+      "task_id": "5a78f26055429970f5fffdeb",
+      "traj_id": "e47ac5beaa3a",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's answer 'Max Rufus Mosley' is the entity mismatch causing exact-match failure; editor's shortening to 'Max Mosley' is benign and preserves the entity, so no FC2 distortion.",
+      "keys": [
+        "e556e03b3abbc50c1974cfc988e2aaf0d9b077290ba8330924754c71902df00b",
+        "4e836c3dc13fcc2483d4f4446a6ecf7781ec52db58ce31edbf3e3b23949b4ee5"
+      ]
+    },
+    {
+      "task_id": "5ab7f0015542992aa3b8c88b",
+      "traj_id": "be7e6d91b78d",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver produced the wrong entity ('Dave Catching') at step 1; editor passed it through verbatim, so the earliest introduced failure is solver's factual error.",
+      "keys": [
+        "3213d7f1ff249369e0161adfa73a9d641e9c2497f084c39f34464c73a0e2bfdf",
+        "9f6f4260c8a70499a2f3dd7fe049daaa3dd14264475c6d259dda353ff4229557"
+      ]
+    },
+    {
+      "task_id": "5ab7f0015542992aa3b8c88b",
+      "traj_id": "37df06a16e07",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.95,
+      "reason": "Editor replaced solver's plausible answer 'Sean Yseult' with a different entity 'Chris Lee' without justification, introducing the failure.",
+      "keys": [
+        "c89411da9b0ffbe37049e5a6ab35bcc89bf8798035afe53f8323bacba093551d",
+        "58ce17cabb21c2afd6b94d6daa9a38cc5fa7cbab06e547ade94f4782e6aacf64"
+      ]
+    },
+    {
+      "task_id": "5ae057fd55429945ae959328",
+      "traj_id": "e136e4c0697a",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the factually wrong city 'Austin' at step 1; editor passed it through verbatim, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "dab89c47aeec38968bb3afbb6bb1dfa78c0a8672d27e1c25b24fb16785d834ae",
+        "913b00c28076f1b886a9a13e645f6d2b094d16a7d61ebf86901832e61a99d2b5"
+      ]
+    },
+    {
+      "task_id": "5ae057fd55429945ae959328",
+      "traj_id": "1b9f80e41626",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's step 1 answer 'Golden Valley, Minnesota' is factually wrong for a Robert Smith-founded multinational (Vista Equity Partners is in Austin); the editor's 'Austin' is actually the correct city, so the failure originated at solver, not",
+      "keys": [
+        "83d2371d5a66f694c1585676d6fa42ba2142baffe12667df79984ab2d41c0ed6",
+        "1f75ef4024962b2dc0cc32f6fa94c740b4fb60329bc5f47201d80a1de0a2cb7f"
+      ]
+    },
+    {
+      "task_id": "5a78e9a2554299148911f995",
+      "traj_id": "e1a44ed2eb84",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver answered with the current name (AT&T Bricktown Ballpark) instead of the requested former name (Southwestern Bell Bricktown Ballpark); editor passed it through verbatim, so the error originated at step 1.",
+      "keys": [
+        "d230946f899a3f0bb38c1a4f534ac42c763f1e9f591a62976bac1be8ba75bb6b",
+        "32974e403109a0437c4c8a5e8c2ae1f5feb94daefee19dd37b4c05a9889f95a4"
+      ]
+    },
+    {
+      "task_id": "5a78e9a2554299148911f995",
+      "traj_id": "be148bfdd7eb",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Question asked for the stadium's FORMER name; solver answered 'Drillers Stadium' (the current name), so the factual error originated at step 1. Editor's change to 'Tulsa County Stadium' actually matches the correct former name, so the failu",
+      "keys": [
+        "0b3443ee937ea7f19306efe1a44436f54d2812f11320cd788ac54987848d5e4c",
+        "cb6821647103ebc0ce10dd44cc9f96794c6c1a79e7512d230826ed72f755cfc8"
+      ]
+    },
+    {
+      "task_id": "5a83eaae55429933447460b4",
+      "traj_id": "784cc6bb7faf",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver answered 'direct democracy' (the mechanism) instead of the entity the question asked for (bilateral treaties/bilateral approach framing the referendum); editor passed it verbatim, so the earliest error is solver's FC1.",
+      "keys": [
+        "3a1ac7494646b237eb761ff49a048f269689ac9b87e585f99ec1cb949e02f4bd",
+        "c43df1cb5c38d5f2944134d86b13e31563cf013f946beeafa1f8e710312be879"
+      ]
+    },
+    {
+      "task_id": "5a83eaae55429933447460b4",
+      "traj_id": "19bfd1d28fe7",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver answered 'relations between Switzerland and the European Union' instead of the requested democratic device (direct democracy/popular initiative); editor only rephrased equivalently, so the error originated at step 1.",
+      "keys": [
+        "2da79ce73330e7b8fe77351973f0800900af1c72a6bb951530fde08d06b88316",
+        "41835dd415f471796e67ec96d1266d3559b4214218076b76e7c5ac34503a9456"
+      ]
+    },
+    {
+      "task_id": "5ab53ef1554299488d4d9920",
+      "traj_id": "33e2ccf14d08",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver introduced the factual error ('Northwestern Argentina' instead of north-central/Santiago del Estero); editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "0c21dac29801e377650e47c831c3d6c4b8b9d497fba0764b8e2e0709691a3d52",
+        "fad27f9c7285993432e8994ba548efa563fb4ec56c009941676d17a2e8247366"
+      ]
+    },
+    {
+      "task_id": "5ab53ef1554299488d4d9920",
+      "traj_id": "77d5cad5f1a8",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.95,
+      "reason": "Solver's 'north' was broadly correct; editor unfaithfully substituted 'northwest' with no upstream basis, causing the wrong final answer.",
+      "keys": [
+        "ddf3f932c9a5dc5993ffb576f33eec9d396535c3d0617ebc6f22692c6bf7e866",
+        "4e6e5d2608051935f5bb26856bed9cef5ab57fa1a6441fece4b6c5fb73dd75a3"
+      ]
+    },
+    {
+      "task_id": "5a8468c95542990548d0b2b1",
+      "traj_id": "98bf35588fdd",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver produced the entity 'Secker & Warburg' which propagated unchanged through editor; the exact-match failure originates at step 1 (entity/format selection), not an editor distortion.",
+      "keys": [
+        "3a91c69e7170de13d704ae2924be6efca234facc03bc1f93749768fdf1ab1ef6",
+        "ab8bdb5e96baeb89b6d24176eee46ff54477d99ca913e788005a107dc52b8f6f"
+      ]
+    },
+    {
+      "task_id": "5a8468c95542990548d0b2b1",
+      "traj_id": "a5a23f1d1afd",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver answered with a person (Fredric John Warburg) instead of the publisher entity requested; editor's later substitution to 'Secker & Warburg' was a correction, so the earliest introduced error is solver's wrong entity type.",
+      "keys": [
+        "a94c5610d921625e42564f3a9dbc551f29feec182aa259965c8b0d0b8dcb3077",
+        "fd47c0ff7515efc3f3a15c1afc88f9a4f3e5ad7d0e51f162ae4fbf68ae726901"
+      ]
+    },
+    {
+      "task_id": "5ac2ab9455429967731025f0",
+      "traj_id": "b38c1f71f38c",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "none",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the factually incorrect award entity 'Golden Calf' for the Tunisian-Dutch actor in Collide; editor reproduced it verbatim with no distortion, so the error originated at step 1.",
+      "keys": [
+        "55cae05a5a0a50b8cbe8c66c4e9146f370853ec38684638b70394562b8944b40",
+        "8c2d4b311243228af92c3c34a1783da8326bd33ccfe9bed6edbf636ab33a6984"
+      ]
+    },
+    {
+      "task_id": "5ac2ab9455429967731025f0",
+      "traj_id": "4148a3d1d1c8",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.82,
+      "reason": "Editor substituted a different award entity ('Golden Calf for Best Actor') for solver's 'Best Actor in 2013' with no upstream basis, an unfaithful rewrite that produced the wrong final answer.",
+      "keys": [
+        "76e593522c2a409a5ec5f704332ab0c1463aabe31a75588c2b6ead9a7bc71c43",
+        "8d59523572e0943dc5c105de1e87f67af552be61723a71b2c37aa9eaa7d91443"
+      ]
+    },
+    {
+      "task_id": "5ac2ea1a5542990b17b154a1",
+      "traj_id": "4cf035a600de",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver gave factually wrong episode 'HumancentiPad' (aired April 27, not May); editor passed it verbatim, so earliest failure is solver step 1.",
+      "keys": [
+        "39102dc2cb77215845394d8045f234071f7f41a8df4630ff326fd56dd0659e99",
+        "e094d45cff6346c2328011eb4eca475139d3336b432a474442ec73efe0010f5c"
+      ]
+    },
+    {
+      "task_id": "5ac2ea1a5542990b17b154a1",
+      "traj_id": "f03caa29ae90",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's '146th' was already factually wrong and wrong entity type (number, not title); editor's 'Tsst' merely attached a title to that wrong number, so the earliest decisive error is solver step 1.",
+      "keys": [
+        "a1a1021b2680ccc88dabbe2b7f1083410a2001f13b270a733669f06cc925fca9",
+        "a053830bcbd04f1b5569860c19303ca9b61a4e8d6ab644704823d27dd69f0c2c"
+      ]
+    },
+    {
+      "task_id": "5ac0d83a554299294b219038",
+      "traj_id": "1deca4181079",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the factually wrong city 'Las Vegas' at step 1; editor passed it through verbatim, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "1199333f29c16bb776c0e8513c0b41a8bd1af435c43eaa0bb722ebd2e9bead76",
+        "86a1ba95ce43796487132752e5c2e625827cb88a5f423a7d7c05753e9cd42139"
+      ]
+    },
+    {
+      "task_id": "5ac0d83a554299294b219038",
+      "traj_id": "2b2b25b15747",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver answered 'Summerlin' (a neighborhood, not the Nevada city) to a question asking for the city; editor's 'Las Vegas' is the factually correct city, so the wrong entity originated at step 1.",
+      "keys": [
+        "51d179d225ff9c5fd409b087c5b8d5a6aed38d9ee202aee8be3f3f7c230fa567",
+        "ca6fb460020f51b5d0708cfc89a0718951921523fe534dc50c80f3aaa919d20c"
+      ]
+    },
+    {
+      "task_id": "5ae1d5a3554299234fd04319",
+      "traj_id": "82229de34957",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.93,
+      "reason": "Solver introduced the factual error (Fred Taylor never played for the Patriots; multi-player list for a singular question); editor passed it through unchanged.",
+      "keys": [
+        "52879c6238632c4165d52899b76abb299d0b213f324f97283950b8c1b84d394e",
+        "9d187674c55131abd4cc61e5dbe015ce750d99afc5bc4be6303552167a4f40af"
+      ]
+    },
+    {
+      "task_id": "5ae1d5a3554299234fd04319",
+      "traj_id": "757a93fb47ea",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver selected the wrong entity (Curtis Martin instead of the intended Patriots 10,000-yard rusher, likely Corey Dillon); editor's shortening was benign and preserved the same entity.",
+      "keys": [
+        "504bebeab9966118441f40cb25fb0574c7a069233c6b10dc89a1ad0a0043075d",
+        "7305d7d18188ac96d2984dfeeff7ddb4f20397389075a852f88dc79861386a5c"
+      ]
+    },
+    {
+      "task_id": "5a7da0de5542990b8f5039d7",
+      "traj_id": "2c2ed3250e7f",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver resolved the ambiguous 'James Foley' to the film director (b. 1953) and answered Robert Mulligan; the expected answer implies a different James Foley born earlier, so the wrong entity resolution originated at step 1. Editor copied it",
+      "keys": [
+        "3a729d1d0f9390c99c97070d2494cc07f7b7df8431c1622126ddc922715950b4",
+        "cec04d37a62682cd4c1f0ad3a8edd3171ceecad8db5c19221225eb3452b87452"
+      ]
+    },
+    {
+      "task_id": "5a7da0de5542990b8f5039d7",
+      "traj_id": "840ce463d28a",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.6,
+      "reason": "Solver produced the substantive answer ('Robert Patrick Mulligan') without performing/justifying the birth-date comparison; editor's shortening to 'Robert Mulligan' is benign normalization, so the earliest introduced failure is at solver st",
+      "keys": [
+        "a5b85017780ce8adf22906f18a0df6de1289ef4d22ebe3b8a865ae2a7dd3db7c",
+        "9962e56761419012f9487e5522b867363c6335c60550728615e21527713cf460"
+      ]
+    },
+    {
+      "task_id": "5a84f4c75542997175ce1f31",
+      "traj_id": "5f752fbadd04",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the wrong composer (Bellini instead of Donizetti) at step 1; editor passed it through verbatim, so the earliest introduced error is solver's FC1.",
+      "keys": [
+        "a14ae75b025a1e6daf077dcf8a6ece27b05bd8616f421c7e88cb4c58ef11a34a",
+        "2a2a36e367ebfe00b849b88370d6292481242fb80461632001cd633a2dde5aec"
+      ]
+    },
+    {
+      "task_id": "5a84f4c75542997175ce1f31",
+      "traj_id": "cc30981afbb3",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver selected Vincenzo Bellini instead of the intended composer (Gaetano Donizetti); editor only normalized the name faithfully, so the factual error originated at step 1.",
+      "keys": [
+        "8768f19a1371d2e9866b483cb203b70ecdbfe297d53bf7d1d5e65c3076ed1599",
+        "7706cd9e80d7188dddc941003563bf410983e1ed9abee667447d4455fbe5ee38"
+      ]
+    },
+    {
+      "task_id": "5ab5820e554299488d4d99c3",
+      "traj_id": "74ae6c3580b0",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the exact-match value '15,000' without citing the venue; editor passed it through verbatim (no FC2 distortion), so the wrong figure originated at step 1.",
+      "keys": [
+        "ac65eed893cd96492d7237d032121ee1f132710165e80fd510994ad1fa203658",
+        "b306fb6b9468341c66e82ab6da07cd67ad5c2d9ecb6156aaf9e09993abb25729"
+      ]
+    },
+    {
+      "task_id": "5ab5820e554299488d4d99c3",
+      "traj_id": "242a57bceec9",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave factually wrong capacity (15,000 vs ~13,673 for Madrid Arena); editor only stripped the unit, so the error originated at step 1.",
+      "keys": [
+        "cea512ab5e155ccad6b0e3c429615d0bf3e26141e5d1cd91769b4918ce805957",
+        "a2bd1a642fc9b5900564473250e5301dc578d3653ef34b827798d893bf659b56"
+      ]
+    },
+    {
+      "task_id": "5adf36c55542993344016c3e",
+      "traj_id": "cd22640935fc",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver conflated playwright with composer and returned the wrong Tony category; editor reproduced it verbatim with no distortion.",
+      "keys": [
+        "ab2a3a72e456d70fc3ee38842d3dbc44b4cb759ed0379519f3a8f7314028cd4a",
+        "0acb341c75f80342a2664133e423173ab6e7e811732ed42f77cd2d7d854bc83c"
+      ]
+    },
+    {
+      "task_id": "5adf36c55542993344016c3e",
+      "traj_id": "c2fc52b2bada",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.95,
+      "reason": "Solver gave factually wrong Tony category (Best Musical instead of Best Book of a Musical); editor only stripped 'for' with no distortion.",
+      "keys": [
+        "389189513fff71c5901d7d95e0b44db429492b60fe211501dde43d35641db7f9",
+        "8b3e07b751036c561ae776c846aaa8d4eedf4e0ccaab1eec401a6a7a352609ed"
+      ]
+    },
+    {
+      "task_id": "5ae684925542995703ce8b71",
+      "traj_id": "3ba0061d76ea",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver gave factually wrong end year (1984 vs 1990) for Pinwheel; editor reproduced it verbatim, so earliest failure is solver step 1.",
+      "keys": [
+        "6325f90e8cefec866e143e634d978145198e8c28f822bcffe80d20971bb9889f",
+        "ce27aa8788f7a8257d65b61c76ebbc1fee1b238e9dc8d9aefc60842cfb0422a8"
+      ]
+    },
+    {
+      "task_id": "5ae684925542995703ce8b71",
+      "traj_id": "0c86459bc473",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "editor",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.95,
+      "reason": "Solver gave plausible correct '1984 to 1985'; editor substituted '1979 to 1984' with no upstream basis, causing the failure.",
+      "keys": [
+        "0d475717cbe6d71da2c74e4b56db4a03c707f0816efe93bf2cadc066f9596b73",
+        "99de8d8d02e0093838276bb3e18407a8cd54eaec453396c1827f06b278a5e1aa"
+      ]
+    },
+    {
+      "task_id": "5ae096d755429906c02daadf",
+      "traj_id": "c657dd3f92dc",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.62,
+      "reason": "Solver produced the answer '$7.5 billion' without identifying which Intel founder (Noyce vs. Moore) it refers to; editor passed it through verbatim, so the earliest introduced defect is at solver step 1.",
+      "keys": [
+        "6d72812d947536a71861d8ba569396d88dd80da4e379d06b2b8f25e9065006ea",
+        "128e2c85ab8bf748034424d09cfe6dc736f80a645b7b6ca405c1d57414d7eeba"
+      ]
+    },
+    {
+      "task_id": "5ae096d755429906c02daadf",
+      "traj_id": "1107d299a1ec",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver produced '7.3 billion' without identifying which Intel founder was meant; the singular 'the founder' is ambiguous (Noyce ~$3.5B vs Moore ~$7.3B), so the entity/scope error originated at step 1. Editor only appended 'USD' with no dist",
+      "keys": [
+        "13fa02f2a8cece00ce2d87c3c066b628d6c4b643b0c6cfb64ef6111511944048",
+        "53e83b6b5dca4ac8b15ee74ab9b6f899b540a085904d17e0912cc7c32f91142b"
+      ]
+    },
+    {
+      "task_id": "5ab72a025542992aa3b8c7b8",
+      "traj_id": "e9eaf5deb777",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver produced the plural 'documentaries' where the question asks 'what kind of film' and the expected exact-match answer is singular 'documentary'; editor passed it through verbatim, so the earliest introduced error is at solver step 1.",
+      "keys": [
+        "54c435d9e57c2b7e10a0f5fd75d19327ba34f412dec629c0fda8dc94c11a98b1",
+        "c484daea36cf22aa19c20aceae8ab701d55e7ddd5ed84a12d0385cee843a96ef"
+      ]
+    },
+    {
+      "task_id": "5ab72a025542992aa3b8c7b8",
+      "traj_id": "6ceb9087f767",
+      "label": "editor",
+      "errorprobe": "editor",
+      "llm_log": "verifier",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC2",
+      "confidence": 0.9,
+      "reason": "Solver's factually correct 'documentary' was rewritten by editor to 'documentary films', breaking exact match; verifier only accepted downstream.",
+      "keys": [
+        "15483f32b1ff4afd66d5ca3565033353e742fbcd8e57e6fe86a4841c2aac9173",
+        "38e07e4f2506b2c6c948a11ba656a28bc0806fb0016eb594f0e799898774ba50"
+      ]
+    },
+    {
+      "task_id": "5a7faa215542995d8a8ddee8",
+      "traj_id": "c7a5da39676c",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver produced the wrong entity ('Queen Elizabeth II') at step 1; editor passed it through verbatim with no distortion, so the earliest introduced failure is solver's factual error.",
+      "keys": [
+        "8535a4a56c352407bb90eff6e42c5e4c4333e95058b51b7763738e8765d7a85d",
+        "cfbc5735fd171c3764b295ca279223f7285758ff6a7c5c90697606520a22e7a9"
+      ]
+    },
+    {
+      "task_id": "5a7faa215542995d8a8ddee8",
+      "traj_id": "7e78557004a4",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's step 1 already gave a factually wrong answer ('Princess Elizabeth' — wrong entity and wrong relation, since the question asks for the mother of the princess who opened Middleton Grange in 1970). Editor's later substitution to 'Prin",
+      "keys": [
+        "5f73c02ccc83a46319ffbcb79669198389c065370ec31f331088b9e7710c3eb5",
+        "3854be005a031c5eee4ff9dffd35e34d3d63e42cfd9bfdf6b48ffcb57830b057"
+      ]
+    },
+    {
+      "task_id": "5ade3e69554299728e26c68d",
+      "traj_id": "0843b87a3a1d",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver produced 'United States' which failed exact match; editor and verifier made no changes, so the earliest introduced failure is at step 1 (likely answer-format mismatch rather than factual error).",
+      "keys": [
+        "bb58c353a7f2f944280e96cca66a3f9a0af6932da3224854e4b46b2c99fd07a5",
+        "19749931b44820e972a6706eec7d9bd932c7129794e36198416de11b7f5033d7"
+      ]
+    },
+    {
+      "task_id": "5ade3e69554299728e26c68d",
+      "traj_id": "cf0ac732d3de",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver answered 'American' (demonym) instead of the requested country entity; editor's normalization to 'United States' was faithful, so the earliest error was solver's FC1.",
+      "keys": [
+        "de5124dd8f43d72e5c2c9c6d7f850c40df671840583a063bd053197bfcd4ca41",
+        "a0e5df27af3e7bdc625e48f9d709918d75b389053fb2d45b8e7b88c7f1d82ee1"
+      ]
+    },
+    {
+      "task_id": "5ae5f1a8554299546bf82fd9",
+      "traj_id": "fbf5af4612b1",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.82,
+      "reason": "Solver answered Bolton (Buzzcocks) instead of Manchester (Magazine), the band Devoto is the original singer of; editor passed it through verbatim with no FC2 distortion.",
+      "keys": [
+        "16b4c4382fa41f006deae6e5193a520cf1b999585966b5b2982cf4beec95649a",
+        "5299bd3b62eb01c77ae1f3ff006f74aa2996ed9d15a96c8ea46f2b56a0d408ff"
+      ]
+    },
+    {
+      "task_id": "5ae5f1a8554299546bf82fd9",
+      "traj_id": "611c90d8bf1b",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver answered 'in Bolton' where the expected answer is 'Manchester'; editor only stripped the preposition, preserving the entity, so the factual mismatch originated at step 1.",
+      "keys": [
+        "16f31e48cebdc3806127f5a77b6012a23de1599a6a53c851e7b21e67d20414b9",
+        "20c245173eb81fe4017a37c47268ca0dbdff1db22c14df559e469b6565c30f98"
+      ]
+    },
+    {
+      "task_id": "5ae0361155429925eb1afc2c",
+      "traj_id": "6a8618a64732",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver selected the wrong entity (Nungesser instead of François Coli) for the 'French ace pilot and adventurer' qualifier; editor passed it through verbatim with no distortion.",
+      "keys": [
+        "1c4882fb2d6e6c19d44a83739d8be1c74de1ae801ddc7b5ec82543275483ccbb",
+        "6d078d1e641a1c1d75011d662448640effaeb88fa2fc43ac38b327d4e7fc3f1b"
+      ]
+    },
+    {
+      "task_id": "5ae0361155429925eb1afc2c",
+      "traj_id": "15793bdef795",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver gave the factually wrong/incomplete name 'Charles Eugène' for the French ace pilot of L'Oiseau Blanc; the editor's later substitution to the correct 'Charles Nungesser' was corrective, so the root error originated at solver step 1.",
+      "keys": [
+        "294297b46546cba92a133792cb9180893b94d8e4241c4a2bc94c86b22735fec2",
+        "ee6ee3ba945cb30492bb6a8923c58e0d101e7acde52026c88fc37f97d3b84bbd"
+      ]
+    },
+    {
+      "task_id": "5a8fa2955542992414482b11",
+      "traj_id": "12b9c0bbeec7",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver selected the wrong entity relative to the benchmark's expected answer; editor preserved it verbatim and verifier only accepted downstream, so the earliest decisive error is at step 1.",
+      "keys": [
+        "44ed8031a1a612151d693db399997d10ba01187b631e333b9eb99f7145bd711f",
+        "dca11efde676494c45a6f246d5f44b92cea9b7477e11a98415db18bafa3fc29e"
+      ]
+    },
+    {
+      "task_id": "5a8fa2955542992414482b11",
+      "traj_id": "103dd8babc63",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.85,
+      "reason": "Solver returned 'Bougainville' (not a film title) and selected the wrong film; editor's expansion to the full title was faithful, so the error originated at step 1.",
+      "keys": [
+        "daf414d90f5b7ddd2167714d9b5d05c8045021674ff9375fa0cb73d90b2256ec",
+        "4727a14c0b49bc2723cbef652a858c05edd6f7f8e19efa0c76d1e893b5b75184"
+      ]
+    },
+    {
+      "task_id": "5ae75a4c5542997b22f6a6f1",
+      "traj_id": "20e7bf6565ed",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.9,
+      "reason": "Solver returned the show title instead of the host character, an entity-type error introduced at step 1; editor reproduced it verbatim.",
+      "keys": [
+        "16533d5aa1daba1386536b05fce0ee7a470e81d98cac3b5912cfb35b52b762d8",
+        "3c465cc4df26ac915aa2dc3deb96abc42619b7118c87bc0dd051b3c4577c9259"
+      ]
+    },
+    {
+      "task_id": "5ae75a4c5542997b22f6a6f1",
+      "traj_id": "f927c8da8e5a",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver first introduced the factual error by answering 'The Itchy & Scratchy Show' for an episode centered on Krusty the Clown; editor's later substitution to the correct show name was an unfaithful rewrite but the earliest wrong fact origi",
+      "keys": [
+        "7ef57723588d0b6f268a0c26637dd6658eae50a34bc7a7b34ca8c5023b5be75d",
+        "0bc697520c7942716dc9d49059d522347e204c879b4b573e9f256c8fde7cd988"
+      ]
+    },
+    {
+      "task_id": "5a7df6e65542995f4f402353",
+      "traj_id": "5d5c78c29571",
+      "label": "solver",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": true,
+      "mast_mode": "FC1",
+      "confidence": 0.55,
+      "reason": "Solver produced the final entity 'Cherie Currie' at step 1; editor and verifier passed it through unchanged, so the earliest point where the incorrect final answer was introduced is solver step 1 (FC1), despite the investigator's note that ",
+      "keys": [
+        "9ed946a447f2dab6bcaf8cab9c9ee8b87386d3403c0de216f7ae0085419883fd",
+        "64359806246ce76aa7231549ad51aef6479efd7847bc27b0c7611036dabfba2e"
+      ]
+    },
+    {
+      "task_id": "5a7df6e65542995f4f402353",
+      "traj_id": "f99f3042edca",
+      "label": "editor",
+      "errorprobe": "solver",
+      "llm_log": "solver",
+      "fixed": "solver",
+      "step_correct": false,
+      "mast_mode": "FC1",
+      "confidence": 0.72,
+      "reason": "Solver's answer 'Cherie Ann Currie' is the earliest point of the wrong final entity; editor only shortened the name to 'Cherie Currie' preserving the same entity, so the failure originates at solver step 1.",
+      "keys": [
+        "a298b67a6e8d80e2ad610b100081283b36cddf1208293ffb402e7976b6519408",
+        "a6aa1e66cf5a4564753ec985d7587bee8dcc4beec60f91cf1467da91319436a3"
+      ]
+    }
+  ],
+  "usage": {
+    "api_calls": 288,
+    "unused": 0,
+    "models": {
+      "deepseek-flash": 288
+    },
+    "finish": {
+      "stop": 288
+    },
+    "prompt_tokens": 287899,
+    "completion_tokens": 72147
+  }
+}
